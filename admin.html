@@ -40,7 +40,7 @@
 <div class="wrap">
     <a class="volver" href="/Agenda/novedades.html">⟵ Volver a la Agenda</a>
     <h1>Panel de cuentas</h1>
-    <p class="sub">Solo el administrador ve esta página. Aquí creas usuarios, los bloqueas, revisas quién entró en la semana y cambias contraseñas.</p>
+    <p class="sub">Solo el administrador ve esta página. Aquí creas usuarios, los bloqueas y cambias contraseñas.</p>
 
     <h2>Crear usuario</h2>
     <div class="card">
@@ -66,11 +66,10 @@
         <table>
             <thead>
                 <tr>
-                    <th>Usuario</th><th>Nombre</th><th>Rol</th><th>Estado</th>
-                    <th class="ocultar-movil">Último acceso</th><th class="ocultar-movil">Entradas (7 días)</th><th>Acciones</th>
+                    <th>Usuario</th><th>Nombre</th><th>Rol</th><th>Estado</th><th>Acciones</th>
                 </tr>
             </thead>
-            <tbody id="tablaUsuarios"><tr><td colspan="7">Cargando…</td></tr></tbody>
+            <tbody id="tablaUsuarios"><tr><td colspan="5">Cargando…</td></tr></tbody>
         </table>
         <div style="display:flex; justify-content:space-between; align-items:center; margin-top: 12px; flex-wrap: wrap; gap: 8px;">
             <button class="btn btn-gris" id="btnPagAnt" onclick="moverPagina(-1)">‹ Anterior</button>
@@ -78,23 +77,6 @@
             <button class="btn btn-gris" id="btnPagSig" onclick="moverPagina(1)">Siguiente ›</button>
         </div>
         <p id="msgUsuarios" class="msg"></p>
-    </div>
-
-    <h2>Estadísticas</h2>
-    <div class="card">
-        <button class="btn btn-azul" id="btnEstadisticas" onclick="toggleEstadisticas()">Estadísticas de uso esta semana</button>
-        <div id="panelEstadisticas" style="display:none; margin-top: 14px;">
-            <h3 style="margin: 4px 0 8px; color:#032A60; font-size:1rem;">Quién entró esta semana</h3>
-            <table>
-                <thead><tr><th>Usuario</th><th>Nombre</th><th>Entradas</th><th>Última entrada</th></tr></thead>
-                <tbody id="tablaAccesos"><tr><td colspan="4">Cargando…</td></tr></tbody>
-            </table>
-            <h3 style="margin: 18px 0 8px; color:#032A60; font-size:1rem;">Resumen por semana</h3>
-            <table>
-                <thead><tr><th>Semana</th><th>Entradas totales</th><th>Usuarios que entraron</th></tr></thead>
-                <tbody id="tablaSemanas"><tr><td colspan="3">Cargando…</td></tr></tbody>
-            </table>
-        </div>
     </div>
 
     <h2>Mi contraseña</h2>
@@ -114,11 +96,6 @@
     var token = localStorage.getItem("aglucem_token");
 
     function cab() { return { "Content-Type": "application/json", Authorization: "Bearer " + token }; }
-    function fecha(s) {
-        if (!s) return "—";
-        var d = new Date(s.replace(" ", "T") + "Z");
-        return d.toLocaleString("es-MX", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
-    }
     function msg(id, texto, ok) {
         var el = document.getElementById(id);
         el.textContent = texto;
@@ -152,7 +129,7 @@
         var visibles = lista.slice(desde, desde + POR_PAGINA);
         var tb = document.getElementById("tablaUsuarios");
         tb.innerHTML = "";
-        if (!visibles.length) tb.innerHTML = "<tr><td colspan='7'>Sin resultados.</td></tr>";
+        if (!visibles.length) tb.innerHTML = "<tr><td colspan='5'>Sin resultados.</td></tr>";
         visibles.forEach(function (u) {
                     var tr = document.createElement("tr");
                     var foto = u.foto ? "<img src='" + u.foto + "' style='width:30px;height:30px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:7px'>" : "";
@@ -160,9 +137,7 @@
                         "<td>" + foto + "<b>" + u.usuario + "</b></td>" +
                         "<td>" + (u.nombre || "") + "</td>" +
                         "<td><span class='tag " + (u.rol === "admin" ? "tag-admin" : "tag-user") + "'>" + u.rol + "</span></td>" +
-                        "<td><span class='tag " + (u.activo ? "tag-on" : "tag-off") + "'>" + (u.activo ? "Activo" : "Bloqueado") + "</span></td>" +
-                        "<td class='ocultar-movil'>" + fecha(u.ultimo_acceso) + "</td>" +
-                        "<td class='ocultar-movil'>" + u.accesos_semana + "</td>";
+                        "<td><span class='tag " + (u.activo ? "tag-on" : "tag-off") + "'>" + (u.activo ? "Activo" : "Bloqueado") + "</span></td>";
                     var td = document.createElement("td");
                     var b1 = document.createElement("button");
                     b1.className = "btn " + (u.activo ? "btn-rojo" : "btn-verde");
@@ -199,42 +174,6 @@
         pintarUsuarios();
     });
 
-    var estadisticasCargadas = false;
-    function toggleEstadisticas() {
-        var panel = document.getElementById("panelEstadisticas");
-        var abierto = panel.style.display !== "none";
-        panel.style.display = abierto ? "none" : "block";
-        if (!abierto && !estadisticasCargadas) { estadisticasCargadas = true; cargarEstadisticas(); }
-    }
-
-    function cargarEstadisticas() {
-        fetch(API + "/admin/estadisticas", { headers: cab() })
-            .then(function (r) { return r.json(); })
-            .then(function (d) {
-                var tb = document.getElementById("tablaAccesos");
-                tb.innerHTML = "";
-                var lista = d.esta_semana || [];
-                if (!lista.length) tb.innerHTML = "<tr><td colspan='4'>Nadie ha entrado esta semana.</td></tr>";
-                lista.forEach(function (a) {
-                    var tr = document.createElement("tr");
-                    tr.innerHTML = "<td><b>" + a.usuario + "</b></td><td>" + (a.nombre || "") + "</td><td>" + a.entradas + "</td><td>" + fecha(a.ultimo) + "</td>";
-                    tb.appendChild(tr);
-                });
-                var ts = document.getElementById("tablaSemanas");
-                ts.innerHTML = "";
-                var semanas = d.por_semana || [];
-                if (!semanas.length) ts.innerHTML = "<tr><td colspan='3'>Sin datos todavía.</td></tr>";
-                semanas.forEach(function (s) {
-                    var tr = document.createElement("tr");
-                    tr.innerHTML = "<td>Semana " + s.semana + " de " + s.anio + "</td><td>" + s.entradas + "</td><td>" + s.usuarios + "</td>";
-                    ts.appendChild(tr);
-                });
-            })
-            .catch(function () {
-                document.getElementById("tablaAccesos").innerHTML = "<tr><td colspan='4'>No se pudieron cargar las estadísticas.</td></tr>";
-            });
-    }
-
     function crearUsuario() {
         var datos = {
             usuario: document.getElementById("nuevoUsuario").value.trim(),
@@ -250,7 +189,9 @@
                 document.getElementById("nuevoUsuario").value = "";
                 document.getElementById("nuevoNombre").value = "";
                 document.getElementById("nuevoPass").value = "";
-                cargarUsuarios();
+                todosLosUsuarios.unshift({ id: x.d.id, usuario: datos.usuario.toLowerCase(), nombre: datos.nombre || datos.usuario.toLowerCase(), rol: datos.rol, activo: 1, foto: null });
+                paginaActual = 1;
+                pintarUsuarios();
             })
             .catch(function () { msg("msgCrear", "Error de red al crear.", false); });
     }
@@ -262,7 +203,8 @@
             .then(function (x) {
                 if (!x.ok) { msg("msgUsuarios", x.d.error || "No se pudo actualizar.", false); return; }
                 msg("msgUsuarios", "Cuenta de «" + usuario + "» " + (activo ? "activada." : "bloqueada."), true);
-                cargarUsuarios(); if (estadisticasCargadas) cargarEstadisticas();
+                todosLosUsuarios.forEach(function (u) { if (u.id === id) u.activo = activo; });
+                pintarUsuarios();
             });
     }
 
