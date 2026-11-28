@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "experiencias": [
     {
       "nombre": "Mensaje Josefino",
@@ -246,6 +246,17 @@
       "titulo": "STEAM",
       "descripcion": "Enfoca el letrero STEAM y aparece el Chema inventor con su máquina de engranes.",
       "posicion": "0 0 0.01"
+    },
+    {
+      "nombre": "Maqueta arquitectónica (diseño) — La casa en 3D",
+      "marcador": "ar/marcador-maqueta-diseno.jpg",
+      "tipo": "video",
+      "contenido": "ar/casa-3d.mp4",
+      "ancho": 1.6,
+      "alto": 0.9,
+      "posicion": "0 0 0.01",
+      "titulo": "🏠 La casa en 3D",
+      "descripcion": "El diseño de la maqueta cobra vida: la casa en 3D dando la vuelta."
     }
   ]
 }
