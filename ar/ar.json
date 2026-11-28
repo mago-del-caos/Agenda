@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "experiencias": [
     {
       "nombre": "Mensaje Josefino",
@@ -252,8 +252,8 @@
       "marcador": "ar/marcador-maqueta-diseno.jpg",
       "tipo": "video",
       "contenido": "ar/casa-3d.mp4",
-      "ancho": 1.6,
-      "alto": 0.9,
+      "ancho": 1.15,
+      "alto": 0.65,
       "posicion": "0 0 0.01",
       "titulo": "🏠 La casa en 3D",
       "descripcion": "El diseño de la maqueta cobra vida: la casa en 3D dando la vuelta."

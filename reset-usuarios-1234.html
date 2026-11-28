@@ -2,54 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Restablecer claves usuario1–50 → 1234</title>
-<style>
-  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 640px; padding: 0 1rem; }
-  button { font-size: 1.1rem; padding: .7rem 1.2rem; border-radius: .5rem; border: 0; background: #2d7d2f; color: #fff; }
-  button:disabled { opacity: .5; }
-  #log { white-space: pre-wrap; background: #111; color: #9f9; padding: 1rem; border-radius: .5rem; margin-top: 1rem; min-height: 6rem; font-size: .9rem; }
-</style>
+<title>Utilidad retirada</title>
 </head>
 <body>
-<h1>Restablecer claves de acceso rápido</h1>
-<p>Cambia la contraseña de <strong>usuario1 a usuario50</strong> a <strong>1234</strong>, usando tu sesión de administrador. No toca ninguna otra cuenta.</p>
-<button id="btn">Cambiar las 50 contraseñas a 1234</button>
-<div id="log">Listo. Pulsa el botón para empezar.</div>
-<script>
-var API = "https://aglucem-api.adrian-camelot32.workers.dev";
-var token = localStorage.getItem("aglucem_token");
-var logEl = document.getElementById("log");
-function log(t) { logEl.textContent += "\n" + t; }
-function cab() { return { "Content-Type": "application/json", Authorization: "Bearer " + token }; }
-document.getElementById("btn").addEventListener("click", async function () {
-  var btn = this; btn.disabled = true;
-  logEl.textContent = "";
-  if (!token) { log("No hay sesión de admin en este navegador. Abre primero el panel de administración e inicia sesión como cifra, y vuelve a esta página."); return; }
-  if (!confirm("¿Cambiar la contraseña de usuario1 a usuario50 a «1234»?")) { btn.disabled = false; return; }
-  var lista;
-  try {
-    var r = await fetch(API + "/admin/usuarios", { headers: cab() });
-    if (!r.ok) throw new Error("HTTP " + r.status);
-    var d = await r.json();
-    lista = (d.usuarios || []).filter(function (u) { return /^usuario([1-9]|[1-4][0-9]|50)$/.test(u.usuario); });
-  } catch (e) { log("No se pudo cargar la lista de usuarios: " + e.message); return; }
-  log("Cuentas encontradas: " + lista.length + " (deben ser 50).");
-  if (lista.length !== 50) { log("ALTO: no son 50. No se cambió nada."); return; }
-  var ok = 0, fallos = [];
-  for (var i = 0; i < lista.length; i++) {
-    var u = lista[i];
-    try {
-      var rp = await fetch(API + "/admin/usuarios/" + u.id + "/password", { method: "POST", headers: cab(), body: JSON.stringify({ nueva: "1234" }) });
-      if (!rp.ok) throw new Error("HTTP " + rp.status);
-      ok++;
-    } catch (e) { fallos.push(u.usuario + " (" + e.message + ")"); }
-    log("Progreso: " + (i + 1) + "/50");
-  }
-  log("TERMINADO. Cambiadas: " + ok + "/50.");
-  if (fallos.length) log("Fallos: " + fallos.join(", "));
-  else log("Sin fallos. usuario1–usuario50 ya entran con 1234.");
-});
-</script>
+<p>Herramienta retirada.</p>
 </body>
 </html>
