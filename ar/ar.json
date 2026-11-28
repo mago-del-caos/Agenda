@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "experiencias": [
     {
       "nombre": "Open House ejemplo",
@@ -217,6 +217,17 @@
       "posicion": "0 0 0.01",
       "titulo": "🚪 La puerta a la innovación",
       "descripcion": "Al enfocar la cajita se abre la puerta: aparece el Profe Adrián sin fondo."
+    },
+    {
+      "nombre": "Letrero DIE",
+      "marcador": "ar/marcador-die-letras.jpg",
+      "tipo": "videomate",
+      "contenido": "ar/profe-mate.mp4",
+      "ancho": 1.0,
+      "alto": 0.5625,
+      "posicion": "0 -0.03 0.01",
+      "titulo": "⭐ DIE",
+      "descripcion": "Al enfocar el letrero DIE aparece el Profe Adrián sin fondo, parado sobre el pasto."
     }
   ]
 }
