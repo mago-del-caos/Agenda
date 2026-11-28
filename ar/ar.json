@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "experiencias": [
     {
       "nombre": "Open House ejemplo",
@@ -227,7 +227,11 @@
       "alto": 0.62,
       "posicion": "0 -0.02 0.01",
       "titulo": "⭐ DIE",
-      "descripcion": "Al enfocar el letrero DIE aparece el Profe Adrián sin fondo, parado sobre el pasto."
+      "descripcion": "Al enfocar el letrero DIE aparece el Profe Adrián sin fondo, parado sobre el pasto.",
+      "contenidos": [
+        "ar/profe-mate-v3.mp4",
+        "ar/profe-mate-v4.mp4"
+      ]
     }
   ]
 }

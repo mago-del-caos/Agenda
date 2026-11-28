@@ -744,7 +744,7 @@
             lista.forEach(function (e, i) {
                 if (e.tipo === 'video' || e.tipo === 'videomate') {
                     var srcV = e.contenidoBlob ? urlDe(e.contenidoBlob) : e.contenido;
-                    assetsHtml += '<video id="vid' + i + '" src="' + srcV + '" loop playsinline webkit-playsinline crossorigin="anonymous" preload="auto"></video>';
+                    assetsHtml += '<video id="vid' + i + '" src="' + srcV + '" loop playsinline webkit-playsinline crossorigin="anonymous" preload="none"></video>';
                 }
             });
             lista.forEach(function (e, i) {
@@ -997,6 +997,13 @@
                 a.style.display = 'inline-block';
             } else { a.style.display = 'none'; }
             document.getElementById('tarjetaInfo').style.display = 'block';
+            if (e.contenidos && e.contenidos.length > 1 && videos[i]) {
+                var elegido = e.contenidos[Math.floor(Math.random() * e.contenidos.length)];
+                if (videos[i].getAttribute('src') !== elegido) {
+                    videos[i].src = elegido;
+                    videos[i].load();
+                }
+            }
             var v = videos[i];
             if (v) {
                 v.muted = false;
