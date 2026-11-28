@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "experiencias": [
     {
       "nombre": "Mensaje Josefino",
@@ -230,8 +230,8 @@
       "marcador": "ar/marcador-teatro.jpg",
       "tipo": "videomate",
       "contenido": "ar/chema-teatro-mate.mp4",
-      "ancho": 1.7,
-      "alto": 1.7,
+      "ancho": 0.95,
+      "alto": 0.95,
       "titulo": "Teatro",
       "descripcion": "Enfoca el letrero de Teatro y aparece Chema con la calavera: ser o no ser.",
       "posicion": "0 0 0.01"
@@ -241,8 +241,8 @@
       "marcador": "ar/marcador-steam.jpg",
       "tipo": "videomate",
       "contenido": "ar/chema-steam-mate.mp4",
-      "ancho": 1.7,
-      "alto": 1.7,
+      "ancho": 0.45,
+      "alto": 0.45,
       "titulo": "STEAM",
       "descripcion": "Enfoca el letrero STEAM y aparece el Chema inventor con su máquina de engranes.",
       "posicion": "0 0 0.01"
