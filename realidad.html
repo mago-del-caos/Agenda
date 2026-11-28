@@ -76,8 +76,6 @@
         .carga-barra { width: min(78vw, 340px); height: 12px; background: rgba(255,255,255,0.28); border-radius: 999px; overflow: hidden; }
         #cargaProgreso { height: 100%; width: 0%; background: linear-gradient(90deg, #7ed957, #ffd23f); border-radius: 999px; transition: width 0.3s ease; }
         .carga-pct { color: rgba(255,255,255,0.85); font-size: 0.85rem; font-weight: 600; }
-        #juegoCarga { width: min(84vw, 320px); height: auto; border-radius: 16px; box-shadow: 0 10px 26px rgba(0,0,0,0.3); touch-action: none; background: #7ec8f7; }
-        .carga-juego-txt { color: rgba(255,255,255,0.9); font-size: 0.82rem; margin: 0; font-weight: 600; }
     </style>
 </head>
 <body>
@@ -85,8 +83,6 @@
         <div class="carga-frase" id="cargaFrase">Transformando la realidad…</div>
         <div class="carga-barra"><div id="cargaProgreso"></div></div>
         <div class="carga-pct" id="cargaPct"></div>
-        <canvas id="juegoCarga" width="320" height="225"></canvas>
-        <p class="carga-juego-txt">Mientras esperas, juega Chema Bird: toca el juego para volar.</p>
     </div>
     <main class="app-main" id="vistaNormal">
         <h2 class="section-title" id="tituloRA">📷 Realidad aumentada</h2>
@@ -293,7 +289,6 @@
             girarFrasesCarga();
             if (cargaTimer) { clearInterval(cargaTimer); }
             cargaTimer = setInterval(girarFrasesCarga, 1600);
-            iniciarChemaBird();
         }
         function progresoCarga(p) {
             if (p > cargaPctActual) { cargaPctActual = Math.min(100, p); }
@@ -307,7 +302,6 @@
             if (!p) { return; }
             progresoCarga(100);
             if (cargaTimer) { clearInterval(cargaTimer); cargaTimer = null; }
-            detenerChemaBird();
             setTimeout(function () {
                 p.style.opacity = '0';
                 setTimeout(function () { p.style.display = 'none'; }, 420);
@@ -318,79 +312,7 @@
             cargaInicialPendientes--;
             if (cargaInicialPendientes <= 0) { ocultarCarga(); }
         }
-        /* ---------- Chema Bird en la pantalla de carga (sin puntajes guardados) ---------- */
-        var CB = null;
-        function iniciarChemaBird() {
-            var cv = document.getElementById('juegoCarga');
-            if (!cv || CB) { return; }
-            var ctx = cv.getContext('2d');
-            if (!ctx) { return; }
-            var W = cv.width, H = cv.height;
-            var img = new Image();
-            img.src = 'ra.jpg';
-            CB = { raf: 0, y: H * 0.45, vy: 0, tubos: [], puntos: 0, estado: 'espera', t: 0 };
-            function reiniciar() { CB.y = H * 0.45; CB.vy = 0; CB.tubos = []; CB.puntos = 0; CB.t = 0; }
-            function saltar() {
-                if (!CB) { return; }
-                if (CB.estado === 'fin') { reiniciar(); }
-                CB.estado = 'jugando';
-                CB.vy = -7.4;
-            }
-            if (!cv._cbListo) {
-                cv._cbListo = true;
-                cv.addEventListener('pointerdown', function (ev) { ev.preventDefault(); saltar(); });
-            }
-            function paso() {
-                if (!CB) { return; }
-                var pantalla = document.getElementById('pantallaCarga');
-                if (pantalla && pantalla.style.display === 'none') { detenerChemaBird(); return; }
-                var g = 0.42, bx = 64, br = 16;
-                if (CB.estado === 'espera') {
-                    CB.y = H * 0.45 + Math.sin(Date.now() / 300) * 4;
-                } else if (CB.estado === 'jugando') {
-                    CB.vy += g; CB.y += CB.vy; CB.t++;
-                    if (CB.t % 100 === 1) { var hueco = 82; var gy = 30 + Math.random() * (H - hueco - 70); CB.tubos.push({ x: W + 10, gy: gy, hueco: hueco, paso: false }); }
-                    CB.tubos.forEach(function (tb) { tb.x -= 2.1; });
-                    CB.tubos = CB.tubos.filter(function (tb) { return tb.x > -60; });
-                    CB.tubos.forEach(function (tb) {
-                        if (!tb.paso && tb.x + 52 < bx - br) { tb.paso = true; CB.puntos++; }
-                        if (bx + br > tb.x && bx - br < tb.x + 52 && (CB.y - br < tb.gy || CB.y + br > tb.gy + tb.hueco)) { CB.estado = 'fin'; }
-                    });
-                    if (CB.y + br >= H - 14) { CB.y = H - 14 - br; CB.estado = 'fin'; }
-                    if (CB.y - br <= 0) { CB.y = br; CB.vy = 0; }
-                }
-                var cielo = ctx.createLinearGradient(0, 0, 0, H);
-                cielo.addColorStop(0, '#7ec8f7'); cielo.addColorStop(1, '#cfeeff');
-                ctx.fillStyle = cielo; ctx.fillRect(0, 0, W, H);
-                CB.tubos.forEach(function (tb) {
-                    ctx.fillStyle = '#2fbf71'; ctx.strokeStyle = '#1d7a46'; ctx.lineWidth = 2;
-                    ctx.fillRect(tb.x, -2, 52, tb.gy); ctx.strokeRect(tb.x, -2, 52, tb.gy + 2);
-                    ctx.fillRect(tb.x, tb.gy + tb.hueco, 52, H - tb.gy - tb.hueco); ctx.strokeRect(tb.x, tb.gy + tb.hueco, 52, H - tb.gy - tb.hueco);
-                });
-                ctx.fillStyle = '#57a639'; ctx.fillRect(0, H - 14, W, 14);
-                ctx.save();
-                ctx.translate(bx, CB.y);
-                ctx.rotate(Math.max(-0.4, Math.min(1.1, CB.vy * 0.05)));
-                ctx.beginPath(); ctx.arc(0, 0, br, 0, 6.29); ctx.clip();
-                if (img.complete && img.naturalWidth) { ctx.drawImage(img, -br, -br, br * 2, br * 2); }
-                else { ctx.fillStyle = '#ffd23f'; ctx.fillRect(-br, -br, br * 2, br * 2); }
-                ctx.restore();
-                ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(3,42,96,.55)';
-                ctx.beginPath(); ctx.arc(bx, CB.y, br, 0, 6.29); ctx.stroke();
-                ctx.fillStyle = '#032A60'; ctx.font = 'bold 20px sans-serif'; ctx.textAlign = 'center';
-                ctx.fillText(CB.puntos, W / 2, 30);
-                ctx.font = 'bold 13px sans-serif';
-                if (CB.estado === 'espera') { ctx.fillText('Toca el juego para volar', W / 2, H - 26); }
-                if (CB.estado === 'fin') { ctx.fillText('¡Chocaste! Toca para reintentar', W / 2, H - 26); }
-                CB.raf = requestAnimationFrame(paso);
-            }
-            CB.raf = requestAnimationFrame(paso);
-        }
-        function detenerChemaBird() {
-            if (CB) { cancelAnimationFrame(CB.raf); CB = null; }
-        }
-        iniciarChemaBird();
-        function avisoRastreador(texto) {
+                function avisoRastreador(texto) {
             var p = document.getElementById('pistaEscaneo');
             if (p) {
                 p.style.whiteSpace = 'normal';
@@ -532,6 +454,14 @@
         }
         function obtenerBufferAglucem() {
             if (bufferAglucem) { return Promise.resolve(bufferAglucem); }
+            return fetch('ar/targets.mind?v=' + versionAglucem).then(function (r) {
+                if (!r.ok) { throw new Error('sin paquete precompilado'); }
+                return r.arrayBuffer();
+            }).then(function (buffer) {
+                bufferAglucem = buffer;
+                progresoCarga(85);
+                return bdGuardarAglucem(versionAglucem, buffer).then(function () { return buffer; }).catch(function () { return buffer; });
+            }).catch(function () {
             return bdLeerAglucem().then(function (reg) {
                 if (reg && reg.buffer && reg.version === versionAglucem) { bufferAglucem = reg.buffer; progresoCarga(85); return bufferAglucem; }
                 progresoCarga(45);
@@ -549,6 +479,7 @@
                     bufferAglucem = buffer;
                     return bdGuardarAglucem(versionAglucem, buffer).then(function () { return buffer; });
                 });
+            });
             });
         }
 
