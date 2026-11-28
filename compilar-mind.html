@@ -1,8 +1,98 @@
 <!DOCTYPE html>
 <html lang="es">
-<head><meta charset="utf-8"><title>Compilar paquete de marcadores AR</title></head>
+<head>
+<meta charset="utf-8">
+<title>Compilar paquete de marcadores AR</title>
+<style>
+  body { font-family: sans-serif; background: #0d1522; color: #eaf2ff; margin: 2rem; }
+  #estado { font-size: 1.3rem; white-space: pre-wrap; }
+  a { color: #ffd23f; font-size: 1.2rem; }
+</style>
+</head>
 <body>
-<h1>Herramienta retirada</h1>
-<p>El paquete de marcadores ya fue compilado y publicado. Esta página queda inactiva hasta la próxima ronda de compilación.</p>
+<h1>Compilación del paquete de marcadores (23)</h1>
+<p id="estado">Cargando la librería…</p>
+<p><a id="descarga" style="display:none" download="targets.mind">Descargar targets.mind</a></p>
+<script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
+<script>
+var MARCADORES = [
+  'ar/marcador-mensaje-josefino.jpg',
+  'ar/marcador-escudo-juventud.jpg',
+  'ar/marcador-escudo-frio.jpg',
+  'ar/marcador-escudo-dia.jpg',
+  'ar/marcador-escudo-tarde.jpg',
+  'ar/marcador-escudo-noche.jpg',
+  'ar/marcador-expo-arte.jpg',
+  'ar/marcador-expo-arte-2.jpg',
+  'ar/marcador-plaza-juventud.jpg',
+  'ar/marcador-calavera.jpg',
+  'ar/marcador-panel-arte.jpg',
+  'ar/marcador-san-jose.jpg',
+  'ar/marcador-plano-casa.jpg',
+  'ar/marcador-die-letras.jpg',
+  'ar/marcador-plaza-letras.jpg',
+  'ar/marcador-plaza-fachada.jpg',
+  'ar/marcador-lona-juventud.jpg',
+  'ar/marcador-maqueta.jpg',
+  'ar/marcador-maqueta-letrero.jpg',
+  'ar/marcador-calaveras-panel.jpg',
+  'ar/marcador-soyjuventud.jpg',
+  'ar/marcador-valores-juventud.jpg',
+  'ar/marcador-teatro.jpg'
+];
+var estado = document.getElementById('estado');
+function decir(t) { estado.textContent = t; }
+function cargar640(ruta) {
+  return new Promise(function (res, rej) {
+    var img = new Image();
+    img.onload = function () {
+      var escala = Math.min(1, 640 / img.naturalWidth);
+      var w = Math.round(img.naturalWidth * escala), h = Math.round(img.naturalHeight * escala);
+      var c = document.createElement('canvas');
+      c.width = w; c.height = h;
+      c.getContext('2d').drawImage(img, 0, 0, w, h);
+      var salida = new Image();
+      salida.onload = function () { res(salida); };
+      salida.onerror = rej;
+      salida.src = c.toDataURL('image/jpeg', 0.92);
+    };
+    img.onerror = rej;
+    img.src = ruta + '?v=31';
+  });
+}
+function fnv(buffer) {
+  var b = new Uint8Array(buffer), h = 0x811c9dc5;
+  for (var i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; }
+  return ('0000000' + h.toString(23)).slice(-8);
+}
+(function () {
+  if (!window.MINDAR || !window.MINDAR.IMAGE || !window.MINDAR.IMAGE.Compiler) {
+    decir('ERROR: la librería MindAR no cargó.'); return;
+  }
+  var imagenes = [];
+  var cadena = Promise.resolve();
+  MARCADORES.forEach(function (ruta, i) {
+    cadena = cadena.then(function () {
+      decir('Cargando marcador ' + (i + 1) + ' de ' + MARCADORES.length + '…');
+      return cargar640(ruta);
+    }).then(function (img) { imagenes.push(img); });
+  });
+  cadena.then(function () {
+    decir('Compilando 0%…');
+    var compiler = new window.MINDAR.IMAGE.Compiler();
+    return compiler.compileImageTargets(imagenes, function (p) {
+      decir('Compilando ' + Math.round(p) + '%…');
+    }).then(function () { return compiler.exportData(); });
+  }).then(function (buffer) {
+    var blob = new Blob([buffer], { type: 'application/octet-stream' });
+    var a = document.getElementById('descarga');
+    a.href = URL.createObjectURL(blob);
+    a.style.display = 'block';
+    decir('LISTO\nMarcadores: ' + MARCADORES.length + '\nBytes: ' + buffer.byteLength + '\nFNV: ' + fnv(buffer));
+  }).catch(function (e) {
+    decir('ERROR: ' + (e && e.message ? e.message : e));
+  });
+})();
+</script>
 </body>
 </html>
