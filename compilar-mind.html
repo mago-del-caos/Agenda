@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Compilando marcadores…</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: sans-serif; background: #123; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; gap: 16px; margin: 0; padding: 20px; text-align: center; }
+  #estado { font-size: 1.2rem; font-weight: 700; word-break: break-all; }
+  a { color: #7ed957; font-size: 1.1rem; }
+</style>
+<script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
+</head>
+<body>
+<h1>Compilador de marcadores AR</h1>
+<div id="estado">Cargando librerías…</div>
+<script>
+var MAXD = 640;
+function cargarReducida(url) {
+  return new Promise(function (res, rej) {
+    var img = new Image();
+    img.onload = function () {
+      var esc = Math.min(1, MAXD / Math.max(img.naturalWidth, img.naturalHeight));
+      if (esc >= 1) { res(img); return; }
+      var c = document.createElement('canvas');
+      c.width = Math.round(img.naturalWidth * esc);
+      c.height = Math.round(img.naturalHeight * esc);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      var i2 = new Image();
+      i2.onload = function () { res(i2); };
+      i2.onerror = rej;
+      i2.src = c.toDataURL('image/jpeg', 0.92);
+    };
+    img.onerror = rej;
+    img.src = url;
+  });
+}
+window.addEventListener('load', async function () {
+  var estado = document.getElementById('estado');
+  try {
+    var d = await (await fetch('ar/ar.json')).json();
+    var imagenes = [];
+    for (var k = 0; k < d.experiencias.length; k++) {
+      estado.textContent = 'Cargando marcador ' + (k + 1) + '/' + d.experiencias.length + ': ' + d.experiencias[k].nombre;
+      imagenes.push(await cargarReducida(d.experiencias[k].marcador));
+    }
+    estado.textContent = 'Compilando…';
+    var compiler = new window.MINDAR.IMAGE.Compiler();
+    await compiler.compileImageTargets(imagenes, function (p) {
+      estado.textContent = 'Compilando ' + Math.round(p) + '%';
+    });
+    var data = await compiler.exportData();
+    var buf = data instanceof Uint8Array ? data : new Uint8Array(data);
+    var h = 0;
+    for (var i = 0; i < buf.length; i++) { h = ((h * 31) + buf[i]) >>> 0; }
+    var blob = new Blob([buf], { type: 'application/octet-stream' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'targets.mind';
+    a.textContent = 'Descargar targets.mind';
+    document.body.appendChild(a);
+    a.click();
+    estado.textContent = 'LISTO bytes=' + buf.length + ' hash=' + h.toString(16) + ' objetivos=' + imagenes.length;
+    document.title = 'LISTO';
+  } catch (err) {
+    estado.textContent = 'ERROR: ' + (err && err.message ? err.message : err);
+    document.title = 'ERROR';
+  }
+});
+</script>
+</body>
+</html>
