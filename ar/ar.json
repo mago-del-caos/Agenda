@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "experiencias": [
     {
       "nombre": "Mensaje Josefino",
@@ -224,6 +224,28 @@
       "youtubeId": "SD25y3h2UDs",
       "titulo": "Open House",
       "descripcion": "Enfoca la lona de valores y se reproduce el video del Open House."
+    },
+    {
+      "nombre": "Chema Hamlet — Teatro",
+      "marcador": "ar/marcador-teatro.jpg",
+      "tipo": "videomate",
+      "contenido": "ar/chema-teatro-mate.mp4",
+      "ancho": 1.7,
+      "alto": 1.7,
+      "titulo": "Teatro",
+      "descripcion": "Enfoca el letrero de Teatro y aparece Chema con la calavera: ser o no ser.",
+      "posicion": "0 0 0.01"
+    },
+    {
+      "nombre": "Chema steampunk — STEAM",
+      "marcador": "ar/marcador-steam.jpg",
+      "tipo": "videomate",
+      "contenido": "ar/chema-steam-mate.mp4",
+      "ancho": 1.7,
+      "alto": 1.7,
+      "titulo": "STEAM",
+      "descripcion": "Enfoca el letrero STEAM y aparece el Chema inventor con su máquina de engranes.",
+      "posicion": "0 0 0.01"
     }
   ]
 }
