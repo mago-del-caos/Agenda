@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "experiencias": [
     {
       "nombre": "Mensaje Josefino",
@@ -146,6 +146,84 @@
         "ar/profe-mate-v3.mp4",
         "ar/profe-mate-v4.mp4"
       ]
+    },
+    {
+      "nombre": "Plaza Juventud — Nieve en las letras",
+      "marcador": "ar/marcador-plaza-letras.jpg",
+      "tipo": "nieve",
+      "contenido": "ar/copo.png",
+      "ancho": 1.78,
+      "alto": 0.44,
+      "titulo": "❄️ Plaza Juventud",
+      "descripcion": "La nieve cae sobre las letras de Plaza Juventud. ¡Feliz Navidad!"
+    },
+    {
+      "nombre": "Plaza Juventud — Nieve en la fachada",
+      "marcador": "ar/marcador-plaza-fachada.jpg",
+      "tipo": "nieve",
+      "contenido": "ar/copo.png",
+      "ancho": 1.0,
+      "alto": 1.77,
+      "titulo": "❄️ Plaza Juventud",
+      "descripcion": "La nieve cae sobre la fachada de Plaza Juventud. ¡Feliz Navidad!"
+    },
+    {
+      "nombre": "Chema saludando — Lona Juventud",
+      "marcador": "ar/marcador-lona-juventud.jpg",
+      "tipo": "videomate",
+      "contenido": "ar/chema-navidad-mate-v2.mp4",
+      "ancho": 3,
+      "alto": 1.6875,
+      "titulo": "¡Hola! Soy Chema",
+      "descripcion": "Feliz navidad",
+      "posicion": "1.12 0 0.01"
+    },
+    {
+      "nombre": "Maqueta arquitectónica — La casa en 3D",
+      "marcador": "ar/marcador-maqueta.jpg",
+      "tipo": "video",
+      "contenido": "ar/casa-3d.mp4",
+      "ancho": 1.6,
+      "alto": 0.9,
+      "posicion": "0 0 0.01",
+      "titulo": "🏠 La casa en 3D",
+      "descripcion": "La maqueta arquitectónica cobra vida: la casa en 3D dando la vuelta."
+    },
+    {
+      "nombre": "Maqueta arquitectónica (letrero) — La casa en 3D",
+      "marcador": "ar/marcador-maqueta-letrero.jpg",
+      "tipo": "video",
+      "contenido": "ar/casa-3d.mp4",
+      "ancho": 1.6,
+      "alto": 0.9,
+      "posicion": "0 0 0.01",
+      "titulo": "🏠 La casa en 3D",
+      "descripcion": "La maqueta arquitectónica cobra vida: la casa en 3D dando la vuelta."
+    },
+    {
+      "nombre": "Calaveras del panel — Pétalos",
+      "marcador": "ar/marcador-calaveras-panel.jpg",
+      "tipo": "petalos",
+      "contenido": "ar/petalo.png",
+      "contenido2": "ar/petalo2.png",
+      "titulo": "🌼 Calaveras de colores",
+      "descripcion": "Pétalos de cempasúchil cayendo sobre las calaveras de la exposición."
+    },
+    {
+      "nombre": "Soy Juventud — Video del Open House",
+      "marcador": "ar/marcador-soyjuventud.jpg",
+      "tipo": "youtube",
+      "youtubeId": "SD25y3h2UDs",
+      "titulo": "Open House",
+      "descripcion": "Enfoca el logo Soy Juventud y se reproduce el video del Open House."
+    },
+    {
+      "nombre": "Lona de valores Juventud — Video del Open House",
+      "marcador": "ar/marcador-valores-juventud.jpg",
+      "tipo": "youtube",
+      "youtubeId": "SD25y3h2UDs",
+      "titulo": "Open House",
+      "descripcion": "Enfoca la lona de valores y se reproduce el video del Open House."
     }
   ]
 }
