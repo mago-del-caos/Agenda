@@ -1,30 +1,6 @@
 {
-  "version": 28,
+  "version": 29,
   "experiencias": [
-    {
-      "nombre": "Open House ejemplo",
-      "marcador": "ar/marcador-soyjuventud.jpg",
-      "tipo": "youtube",
-      "youtubeId": "SD25y3h2UDs",
-      "titulo": "Open House",
-      "descripcion": "Enfoca el logo Soy Juventud y se reproduce el video del Open House."
-    },
-    {
-      "nombre": "Hero Realms",
-      "marcador": "ar/marcador-herorealms.jpg",
-      "tipo": "youtube",
-      "youtubeId": "7Alvne1kKl8",
-      "titulo": "Hero Realms",
-      "descripcion": "Enfoca la carta de Hero Realms y se reproduce el video."
-    },
-    {
-      "nombre": "Opening Profe Adrian",
-      "marcador": "ar/marcador-opening.jpg",
-      "tipo": "youtube",
-      "youtubeId": "mb5qnOSqWjo",
-      "titulo": "Opening Profe Adrian",
-      "descripcion": "Enfoca la vitrina de la oficina del profe Adrian y se reproduce su opening."
-    },
     {
       "nombre": "Mensaje Josefino",
       "marcador": "ar/marcador-mensaje-josefino.jpg",
@@ -32,32 +8,6 @@
       "youtubeId": "o7N8Avmmadc",
       "titulo": "Mensaje Josefino",
       "descripcion": "Enfoca el retrato enmarcado y se reproduce el Mensaje Josefino de Juventud TV."
-    },
-    {
-      "nombre": "Open House 2026",
-      "marcador": "ar/marcador-open-house-2026.jpg",
-      "tipo": "youtube",
-      "youtubeId": "AqNhwq56uK4",
-      "titulo": "Tu VIDA en cada RANGO de la MASONERIA",
-      "descripcion": "Enfoca el cartel del Open House del Instituto Juventud (sábado 28 de noviembre) y se reproduce el video."
-    },
-    {
-      "nombre": "Geografía en Foco",
-      "marcador": "ar/marcador-geografia-en-foco.jpg",
-      "tipo": "youtube",
-      "youtubeId": "oavMtUWDBTM",
-      "titulo": "Trololo",
-      "descripcion": "Enfoca la portada de la revista Geografía en Foco — El Niño «Godzilla» 2026 — y se reproduce el video de Trololo."
-    },
-    {
-      "nombre": "Chema navideño",
-      "marcador": "ar/marcador-chema-navidad.jpg",
-      "tipo": "videomate",
-      "contenido": "ar/chema-navidad-mate-v2.mp4",
-      "ancho": 1,
-      "alto": 0.5625,
-      "titulo": "¡Feliz Navidad!",
-      "descripcion": "Feliz navidad"
     },
     {
       "nombre": "Chema saludando — Escudo Juventud",
@@ -184,39 +134,6 @@
       "posicion": "0 0 0.01",
       "titulo": "🏠 La casa en 3D",
       "descripcion": "El plano arquitectónico cobra vida: la casa en 3D dando la vuelta."
-    },
-    {
-      "nombre": "Vela de luz",
-      "marcador": "ar/marcador-vela.jpg",
-      "tipo": "videomate",
-      "contenido": "ar/vela-mate.mp4",
-      "ancho": 1.05,
-      "alto": 1.3125,
-      "posicion": "0 0 0.01",
-      "titulo": "🕯️ Vela de luz",
-      "descripcion": "Una vela encendida sin fondo: su luz sube y baja por rangos, como una flama viva."
-    },
-    {
-      "nombre": "Profe Adrián",
-      "marcador": "ar/marcador-cuadro-blanco.jpg",
-      "tipo": "videomate",
-      "contenido": "ar/profe-mate-v3.mp4",
-      "ancho": 1.6,
-      "alto": 0.9,
-      "posicion": "0 0 0.01",
-      "titulo": "👨‍🏫 Profe Adrián",
-      "descripcion": "Apunta a una hoja blanca con un marco cuadrado dibujado o impreso y el Profe Adrián aparece sin fondo, sobre la hoja."
-    },
-    {
-      "nombre": "La puerta a la innovación",
-      "marcador": "ar/marcador-cajita.jpg",
-      "tipo": "videomate",
-      "contenido": "ar/profe-mate-v3.mp4",
-      "ancho": 1.6,
-      "alto": 0.9,
-      "posicion": "0 0 0.01",
-      "titulo": "🚪 La puerta a la innovación",
-      "descripcion": "Al enfocar la cajita se abre la puerta: aparece el Profe Adrián sin fondo."
     },
     {
       "nombre": "Letrero DIE",
