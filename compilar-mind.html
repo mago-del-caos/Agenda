@@ -10,7 +10,7 @@
 </style>
 </head>
 <body>
-<h1>Compilación del paquete de marcadores (24)</h1>
+<h1>Compilación del paquete de marcadores (25)</h1>
 <p id="estado">Cargando la librería…</p>
 <p><a id="descarga" style="display:none" download="targets.mind">Descargar targets.mind</a></p>
 <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
@@ -39,7 +39,8 @@ var MARCADORES = [
   'ar/marcador-soyjuventud.jpg',
   'ar/marcador-valores-juventud.jpg',
   'ar/marcador-teatro.jpg',
-  'ar/marcador-steam.jpg'
+  'ar/marcador-steam.jpg',
+  'ar/marcador-maqueta-diseno.jpg'
 ];
 var estado = document.getElementById('estado');
 function decir(t) { estado.textContent = t; }
@@ -64,7 +65,7 @@ function cargar640(ruta) {
 function fnv(buffer) {
   var b = new Uint8Array(buffer), h = 0x811c9dc5;
   for (var i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; }
-  return ('0000000' + h.toString(24)).slice(-8);
+  return ('0000000' + h.toString(25)).slice(-8);
 }
 (function () {
   if (!window.MINDAR || !window.MINDAR.IMAGE || !window.MINDAR.IMAGE.Compiler) {
