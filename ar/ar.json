@@ -116,13 +116,10 @@
     {
       "nombre": "San José y las palomas",
       "marcador": "ar/marcador-san-jose.jpg",
-      "tipo": "videomate",
-      "contenido": "ar/palomas-mate.mp4",
-      "ancho": 2.2,
-      "alto": 1.2375,
-      "posicion": "0 0.55 0.01",
+      "tipo": "youtube",
       "titulo": "🕊️ San José",
-      "descripcion": "Palomas blancas volando alrededor de San José."
+      "descripcion": "Enfoca a San José y se reproduce el video «Padre Nuestro, Ave María y Gloria».",
+      "youtubeId": "IITaIhaImOc"
     },
     {
       "nombre": "Plano arquitectónico — La casa en 3D",
