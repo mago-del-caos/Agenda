@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "experiencias": [
     {
       "nombre": "Open House ejemplo",
@@ -200,7 +200,7 @@
       "nombre": "Profe Adrián",
       "marcador": "ar/marcador-cuadro-blanco.jpg",
       "tipo": "videomate",
-      "contenido": "ar/profe-mate.mp4",
+      "contenido": "ar/profe-mate-v3.mp4",
       "ancho": 1.6,
       "alto": 0.9,
       "posicion": "0 0 0.01",
@@ -211,7 +211,7 @@
       "nombre": "La puerta a la innovación",
       "marcador": "ar/marcador-cajita.jpg",
       "tipo": "videomate",
-      "contenido": "ar/profe-mate.mp4",
+      "contenido": "ar/profe-mate-v3.mp4",
       "ancho": 1.6,
       "alto": 0.9,
       "posicion": "0 0 0.01",
@@ -222,10 +222,10 @@
       "nombre": "Letrero DIE",
       "marcador": "ar/marcador-die-letras.jpg",
       "tipo": "videomate",
-      "contenido": "ar/profe-mate.mp4",
-      "ancho": 1.0,
-      "alto": 0.5625,
-      "posicion": "0 -0.03 0.01",
+      "contenido": "ar/profe-mate-v3.mp4",
+      "ancho": 1.1,
+      "alto": 0.62,
+      "posicion": "0 -0.02 0.01",
       "titulo": "⭐ DIE",
       "descripcion": "Al enfocar el letrero DIE aparece el Profe Adrián sin fondo, parado sobre el pasto."
     }
