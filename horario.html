@@ -121,6 +121,39 @@
             .cal2-mas { font-size: .62rem; color: #7286a3; font-weight: 700; }
             .cal2-celda.sel .cal2-mas { color: #FFD100; }
         }
+        /* ===== Reloj Juventud: temas, cuenta regresiva y efectos ===== */
+        .reloj-escena { position: relative; overflow: hidden; border-radius: 18px; padding: 34px 20px 30px; text-align: center; color: #fff; box-shadow: 0 10px 30px rgba(3,42,96,.25); transition: background .6s ease; }
+        .reloj-escena[data-tema="institucional"] { background: linear-gradient(165deg, #021c40 0%, #032A60 55%, #06407f 100%); --rj-acento: #FFD100; --rj-suave: rgba(255,255,255,.75); }
+        .reloj-escena[data-tema="navidad"] { background: linear-gradient(165deg, #062e1f 0%, #14532d 55%, #7f1d1d 130%); --rj-acento: #FFD100; --rj-suave: rgba(255,240,214,.85); }
+        .reloj-escena[data-tema="halloween"] { background: linear-gradient(165deg, #0d0616 0%, #1e1033 58%, #331803 100%); --rj-acento: #ff8a2a; --rj-suave: rgba(245,233,220,.8); }
+        .reloj-escena[data-tema="amor"] { background: linear-gradient(165deg, #3d0a20 0%, #7f1d3f 55%, #b03060 100%); --rj-acento: #ffb3c8; --rj-suave: rgba(255,224,236,.88); }
+        .reloj-escena[data-tema="patriota"] { background: linear-gradient(180deg, #03230e 0%, #14532d 55%, #7f1d1d 118%); border-bottom: 8px solid #f5f2e8; --rj-acento: #ffffff; --rj-suave: rgba(255,255,255,.92); }
+        .reloj-escena[data-tema="nino"] { background: linear-gradient(165deg, #0b4a8a 0%, #1d9bf0 52%, #f59e0b 135%); --rj-acento: #ffe45e; --rj-suave: rgba(255,255,255,.88); }
+        #relojFx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+        .reloj-contenido { position: relative; z-index: 1; }
+        .reloj-inst { margin: 0 0 6px; font-size: .82rem; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: var(--rj-acento); }
+        .reloj-hora { display: flex; align-items: baseline; justify-content: center; gap: 10px; line-height: 1; }
+        .reloj-hora .rh { font-size: clamp(3.6rem, 15vw, 7.2rem); font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: 1px; text-shadow: 0 4px 24px rgba(0,0,0,.35); }
+        .reloj-hora .rs { font-size: clamp(1.4rem, 5vw, 2.4rem); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--rj-acento); min-width: 2ch; }
+        .reloj-fecha { margin: 8px 0 0; font-size: clamp(1rem, 3.4vw, 1.3rem); color: var(--rj-suave); text-transform: capitalize; }
+        .reloj-frase { margin: 22px auto 0; max-width: 34ch; min-height: 3.2em; font-size: clamp(1.05rem, 3.6vw, 1.45rem); font-weight: 600; line-height: 1.45; transition: opacity .45s ease, transform .45s ease; }
+        .reloj-frase.cambiando { opacity: 0; transform: translateY(8px); }
+        .reloj-frase::before { content: "«"; color: var(--rj-acento); }
+        .reloj-frase::after { content: "»"; color: var(--rj-acento); }
+        .reloj-cuenta { margin-top: 24px; }
+        .reloj-cuenta-titulo { margin: 0 0 10px; font-size: .95rem; font-weight: 700; color: var(--rj-suave); }
+        .reloj-cuenta-titulo strong { color: var(--rj-acento); font-size: 1.05rem; }
+        .reloj-cajas { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+        .reloj-caja { background: rgba(255,255,255,.13); border: 1px solid rgba(255,255,255,.28); border-radius: 14px; padding: 10px 0 8px; width: 74px; backdrop-filter: blur(2px); }
+        .reloj-caja strong { display: block; font-size: 1.7rem; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.1; }
+        .reloj-caja span { font-size: .72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--rj-suave); }
+        .reloj-temas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; justify-content: center; }
+        .reloj-tema { display: inline-flex; align-items: center; gap: 8px; border: 2px solid var(--borde, #E2E8F0); background: var(--blanco, #fff); color: var(--ij-azul-fuerte, #032A60); border-radius: 999px; padding: 9px 16px; font-weight: 800; font-size: .92rem; cursor: pointer; font-family: inherit; transition: border-color .2s, transform .15s; }
+        .reloj-tema:hover { transform: translateY(-1px); }
+        .reloj-tema:focus-visible { outline: 3px solid var(--ij-celeste, #00A8FF); outline-offset: 2px; }
+        .reloj-tema.activo { border-color: var(--ij-azul-fuerte, #032A60); box-shadow: 0 3px 10px rgba(3,42,96,.18); }
+        .reloj-tema .punto { width: 12px; height: 12px; border-radius: 50%; flex: none; box-shadow: inset 0 0 0 2px rgba(0,0,0,.12); }
+        @media (max-width: 480px) { .reloj-caja { width: 64px; } .reloj-escena { padding: 26px 14px 24px; } }
         </style>
 </head>
 <body>
@@ -143,6 +176,7 @@
         <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px">
             <button type="button" onclick="window.aglucemGuardarHorario && window.aglucemGuardarHorario()" style="background:#032A60;color:#fff;border:none;border-radius:12px;padding:12px 20px;font-weight:800;font-size:1rem;cursor:pointer;font-family:inherit;box-shadow:0 4px 12px rgba(0,0,0,.15)">💾 Guardar horario</button>
             <button type="button" id="btnVistaCalendario" style="background:#00A8FF;color:#fff;border:none;border-radius:12px;padding:12px 20px;font-weight:800;font-size:1rem;cursor:pointer;font-family:inherit;box-shadow:0 4px 12px rgba(0,0,0,.15)">📅 Calendario</button>
+            <button type="button" id="btnVistaReloj" style="background:#FFD100;color:#032A60;border:none;border-radius:12px;padding:12px 20px;font-weight:800;font-size:1rem;cursor:pointer;font-family:inherit;box-shadow:0 4px 12px rgba(0,0,0,.15)">⏰ Reloj</button>
             <button type="button" id="btnVistaHorario" style="background:#ffffff;color:#032A60;border:2px solid #032A60;border-radius:12px;padding:10px 20px;font-weight:800;font-size:1rem;cursor:pointer;font-family:inherit">🕐 Horario</button>
             <span id="horarioEstado" style="color:#7286a3;font-size:.9rem">Tu horario se guarda en tu cuenta y se ve en todos tus dispositivos.</span>
         </div>
@@ -241,6 +275,35 @@
             <summary>Leyenda del calendario</summary>
             <div id="calLeyenda" style="margin-top:8px"></div>
         </details>
+        </div>
+
+        <div id="vistaReloj" style="display:none">
+            <div class="reloj-escena" id="relojEscena" data-tema="institucional">
+                <canvas id="relojFx" aria-hidden="true"></canvas>
+                <div class="reloj-contenido">
+                    <p class="reloj-inst">Instituto Juventud · Ag lucem</p>
+                    <div class="reloj-hora"><span class="rh" id="relojHora">--:--</span><span class="rs" id="relojSeg">--</span></div>
+                    <p class="reloj-fecha" id="relojFecha">Cargando fecha…</p>
+                    <p class="reloj-frase" id="relojFrase" aria-live="polite">Cada minuto cuenta: úsalo para aprender algo nuevo.</p>
+                    <div class="reloj-cuenta">
+                        <p class="reloj-cuenta-titulo" id="relojCuentaTitulo">Cuenta regresiva</p>
+                        <div class="reloj-cajas">
+                            <div class="reloj-caja"><strong id="cdDias">0</strong><span>días</span></div>
+                            <div class="reloj-caja"><strong id="cdHoras">0</strong><span>horas</span></div>
+                            <div class="reloj-caja"><strong id="cdMin">0</strong><span>min</span></div>
+                            <div class="reloj-caja"><strong id="cdSeg">0</strong><span>seg</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="reloj-temas" role="group" aria-label="Estilos del reloj">
+                <button type="button" class="reloj-tema activo" data-tema-btn="institucional"><span class="punto" style="background:#032A60"></span>Institucional</button>
+                <button type="button" class="reloj-tema" data-tema-btn="navidad"><span class="punto" style="background:#14532d"></span>Navideño</button>
+                <button type="button" class="reloj-tema" data-tema-btn="halloween"><span class="punto" style="background:#ff8a2a"></span>Halloween</button>
+                <button type="button" class="reloj-tema" data-tema-btn="amor"><span class="punto" style="background:#D31A52"></span>Amor</button>
+                <button type="button" class="reloj-tema" data-tema-btn="patriota"><span class="punto" style="background:linear-gradient(90deg,#14532d 33%,#f5f2e8 33%,#f5f2e8 66%,#b91c1c 66%)"></span>Patriota</button>
+                <button type="button" class="reloj-tema" data-tema-btn="nino"><span class="punto" style="background:#1d9bf0"></span>Día del Niño</button>
+            </div>
         </div>
     </main>
 
@@ -756,19 +819,282 @@ const LEGEND_ITEMS = [
     cargarRecordatorios();
 })();
     </script>
+    <script>
+    /* ===== Reloj Juventud: hora en vivo, frases por minuto, cuenta regresiva y efectos por tema ===== */
+    (function () {
+        var escena = document.getElementById('relojEscena');
+        if (!escena) return;
+        var elHora = document.getElementById('relojHora');
+        var elSeg = document.getElementById('relojSeg');
+        var elFecha = document.getElementById('relojFecha');
+        var elFrase = document.getElementById('relojFrase');
+        var elTitulo = document.getElementById('relojCuentaTitulo');
+        var elD = document.getElementById('cdDias'), elH = document.getElementById('cdHoras'),
+            elM = document.getElementById('cdMin'), elS = document.getElementById('cdSeg');
+        var canvas = document.getElementById('relojFx');
+        var ctx = canvas.getContext('2d');
+
+        var FESTIVIDADES = [
+            { tema: 'amor',      nombre: 'San Valentín',   mes: 2,  dia: 14 },
+            { tema: 'nino',      nombre: 'el Día del Niño', mes: 4, dia: 30 },
+            { tema: 'patriota',  nombre: 'las Fiestas Patrias', mes: 9, dia: 16 },
+            { tema: 'halloween', nombre: 'Halloween',      mes: 10, dia: 31 },
+            { tema: 'navidad',   nombre: 'la Navidad',     mes: 12, dia: 25 }
+        ];
+        var FRASES = [
+            'Cada minuto cuenta: úsalo para aprender algo nuevo.',
+            'El esfuerzo de hoy es el logro que presumirás mañana.',
+            'No necesitas ser el mejor, solo ser constante.',
+            'Aprender es la única aventura que nunca termina.',
+            'Tu futuro se construye con lo que haces en este momento.',
+            'La disciplina convierte las metas en hábitos.',
+            'Equivocarse también es una forma de avanzar.',
+            'Un libro abierto es una puerta abierta.',
+            'La curiosidad es el primer paso de todo descubrimiento.',
+            'Haz hoy lo que otros dejan para mañana.',
+            'El tiempo bien usado es el mejor maestro.',
+            'Preguntar es el principio de saber.',
+            'Lo que practicas a diario, eso llegas a ser.',
+            'Nadie nace sabiendo: todos empezamos desde cero.',
+            'La constancia vence al talento que no se esfuerza.',
+            'Cada clase es una oportunidad de ser mejor que ayer.',
+            'Tu actitud multiplica lo que sabes.',
+            'Los grandes cambios empiezan con un pequeño paso.',
+            'Estudiar es sembrar lo que cosecharás toda la vida.',
+            'Cree en tu proceso: los resultados llegan.',
+            'El mejor momento para empezar fue ayer; el segundo mejor es ahora.',
+            'Comparte lo que aprendes: enseñar también es aprender.',
+            'La paciencia y el esfuerzo hacen equipo invencible.',
+            'Sueña en grande, trabaja en serio.'
+        ];
+        var FRASES_TEMA = {
+            navidad: ['Compartir es el mejor regalo que puedes dar.', 'Que la luz de esta temporada ilumine tus metas del próximo año.'],
+            halloween: ['Atrévete a enfrentar tus miedos: detrás de ellos hay aprendizaje.', 'Ni los fantasmas pueden con quien estudia con ganas.'],
+            amor: ['Quererte a ti mismo también es una forma de amor.', 'La amistad es el tesoro que se multiplica al compartirse.'],
+            patriota: ['Amar a tu patria también es prepararte para servirla.', 'México se construye en cada salón de clases.'],
+            nino: ['Nunca dejes de jugar, de reír y de imaginar.', 'Ser niño es tener el superpoder de la curiosidad.']
+        };
+
+        var tema = 'institucional';
+        try { tema = localStorage.getItem('aglucem-reloj-tema') || 'institucional'; } catch (e) {}
+        var TEMAS_OK = ['institucional', 'navidad', 'halloween', 'amor', 'patriota', 'nino'];
+        if (TEMAS_OK.indexOf(tema) === -1) tema = 'institucional';
+        var fraseIdx = 0, ultimoMinuto = -1;
+
+        function poolFrases() {
+            var extra = FRASES_TEMA[tema] || [];
+            return FRASES.concat(extra);
+        }
+        function dos(n) { return (n < 10 ? '0' : '') + n; }
+
+        function destinoCuenta() {
+            var ahora = new Date();
+            var candidata = null;
+            if (tema !== 'institucional') {
+                for (var i = 0; i < FESTIVIDADES.length; i++) if (FESTIVIDADES[i].tema === tema) candidata = FESTIVIDADES[i];
+            }
+            function fechaDe(f, anio) { return new Date(anio, f.mes - 1, f.dia, 0, 0, 0); }
+            function siguiente(f) {
+                var d = fechaDe(f, ahora.getFullYear());
+                if (d.getTime() + 86400000 <= ahora.getTime()) d = fechaDe(f, ahora.getFullYear() + 1);
+                return { f: f, fecha: d };
+            }
+            if (candidata) return siguiente(candidata);
+            var mejor = null;
+            FESTIVIDADES.forEach(function (f) {
+                var s = siguiente(f);
+                if (!mejor || s.fecha < mejor.fecha) mejor = s;
+            });
+            return mejor;
+        }
+
+        function esHoy(fecha) {
+            var a = new Date();
+            return fecha.getDate() === a.getDate() && fecha.getMonth() === a.getMonth() && fecha.getFullYear() === a.getFullYear();
+        }
+
+        function tick() {
+            var ahora = new Date();
+            elHora.textContent = dos(ahora.getHours()) + ':' + dos(ahora.getMinutes());
+            elSeg.textContent = dos(ahora.getSeconds());
+            var f = ahora.toLocaleDateString('es-MX', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+            elFecha.textContent = f.charAt(0).toUpperCase() + f.slice(1);
+
+            if (ultimoMinuto !== ahora.getMinutes()) {
+                var primerCambio = (ultimoMinuto === -1);
+                ultimoMinuto = ahora.getMinutes();
+                var pool = poolFrases();
+                if (!primerCambio) fraseIdx = (fraseIdx + 1) % pool.length;
+                var nueva = pool[fraseIdx % pool.length];
+                if (nueva !== elFrase.textContent) {
+                    elFrase.classList.add('cambiando');
+                    setTimeout(function () { elFrase.textContent = nueva; elFrase.classList.remove('cambiando'); }, 450);
+                }
+            }
+
+            var dest = destinoCuenta();
+            var fin = dest.fecha.getTime() + 86400000;
+            var resta = Math.max(0, fin - ahora.getTime());
+            if (esHoy(dest.fecha)) {
+                elTitulo.innerHTML = 'Hoy celebramos <strong>' + dest.f.nombre + '</strong>';
+            } else {
+                elTitulo.innerHTML = 'Faltan para <strong>' + dest.f.nombre + '</strong> · ' +
+                    dest.fecha.toLocaleDateString('es-MX', { day: 'numeric', month: 'long' });
+            }
+            var s = Math.floor(resta / 1000);
+            elD.textContent = Math.floor(s / 86400);
+            elH.textContent = Math.floor(s % 86400 / 3600);
+            elM.textContent = Math.floor(s % 3600 / 60);
+            elS.textContent = s % 60;
+        }
+
+        /* ---------- Efectos en canvas según el tema ---------- */
+        var W = 0, H = 0, particulas = [], nieblas = [], reducido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var COLORES_NINO = ['#ff5d8f', '#ffd100', '#00c853', '#00a8ff', '#b388ff', '#ff8a2a'];
+        function nuevaParticula(p, inicial) {
+            p.x = Math.random() * W;
+            p.rot = Math.random() * Math.PI * 2;
+            p.vr = (Math.random() - 0.5) * 0.03;
+            p.fase = Math.random() * Math.PI * 2;
+            if (tema === 'navidad') { p.y = inicial ? Math.random() * H : -6; p.r = 1 + Math.random() * 2.6; p.vy = 0.35 + Math.random() * 0.8; p.vx = (Math.random() - 0.5) * 0.3; }
+            else if (tema === 'halloween') { p.y = Math.random() * H * 0.7; p.r = 6 + Math.random() * 7; p.vx = (0.4 + Math.random() * 0.7) * (Math.random() < 0.5 ? -1 : 1); p.vy = (Math.random() - 0.5) * 0.25; }
+            else if (tema === 'amor') { p.y = inicial ? Math.random() * H : H + 16; p.r = 5 + Math.random() * 8; p.vy = -(0.35 + Math.random() * 0.7); p.vx = (Math.random() - 0.5) * 0.3; p.color = ['#ff8fab', '#ffb3c8', '#ff5d8f', '#ffd6e0'][Math.floor(Math.random() * 4)]; }
+            else if (tema === 'patriota') { p.y = inicial ? Math.random() * H : -8; p.r = 4 + Math.random() * 4; p.vy = 0.7 + Math.random() * 1.1; p.vx = (Math.random() - 0.5) * 0.5; p.color = ['#1e7d46', '#f5f2e8', '#c0272d'][Math.floor(Math.random() * 3)]; }
+            else if (tema === 'nino') { p.y = inicial ? Math.random() * H : H + 30; p.r = 9 + Math.random() * 9; p.vy = -(0.4 + Math.random() * 0.6); p.vx = (Math.random() - 0.5) * 0.35; p.color = COLORES_NINO[Math.floor(Math.random() * COLORES_NINO.length)]; p.globo = Math.random() < 0.45; }
+            else { p.y = inicial ? Math.random() * H : H + 6; p.r = 0.8 + Math.random() * 1.9; p.vy = -(0.15 + Math.random() * 0.35); p.vx = (Math.random() - 0.5) * 0.2; p.color = Math.random() < 0.5 ? '#FFD100' : '#7fd4ff'; }
+            return p;
+        }
+        function poblar() {
+            var n = Math.round(Math.min(70, Math.max(22, W * H / 16000)));
+            particulas = [];
+            for (var i = 0; i < n; i++) particulas.push(nuevaParticula({}, true));
+            nieblas = [];
+            for (var j = 0; j < 4; j++) nieblas.push({ x: Math.random() * W, y: H * (0.55 + Math.random() * 0.4), r: 90 + Math.random() * 130, vx: 0.12 + Math.random() * 0.2 });
+        }
+        function ajustar() {
+            var r = escena.getBoundingClientRect();
+            if (r.width < 10) return;
+            var dpr = Math.min(2, window.devicePixelRatio || 1);
+            W = r.width; H = r.height;
+            canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            poblar();
+        }
+        window.aglucemRelojAjustar = ajustar;
+
+        function corazon(x, y, r, color, alfa) {
+            ctx.save(); ctx.globalAlpha = alfa; ctx.fillStyle = color;
+            ctx.beginPath();
+            ctx.moveTo(x, y + r * 0.9);
+            ctx.bezierCurveTo(x - r * 1.5, y, x - r * 0.7, y - r * 1.15, x, y - r * 0.35);
+            ctx.bezierCurveTo(x + r * 0.7, y - r * 1.15, x + r * 1.5, y, x, y + r * 0.9);
+            ctx.fill(); ctx.restore();
+        }
+        function murcielago(x, y, r, t) {
+            var a = Math.sin(t * 0.012 + x) * 0.55;
+            ctx.save(); ctx.translate(x, y); ctx.fillStyle = 'rgba(10,6,18,0.85)';
+            ctx.beginPath();
+            ctx.moveTo(0, 0);
+            ctx.quadraticCurveTo(-r * 0.7, -r * (0.5 + a), -r * 1.5, -r * 0.1);
+            ctx.quadraticCurveTo(-r * 0.9, r * 0.15, -r * 0.65, r * 0.45);
+            ctx.quadraticCurveTo(-r * 0.3, r * 0.1, 0, r * 0.4);
+            ctx.quadraticCurveTo(r * 0.3, r * 0.1, r * 0.65, r * 0.45);
+            ctx.quadraticCurveTo(r * 0.9, r * 0.15, r * 1.5, -r * 0.1);
+            ctx.quadraticCurveTo(r * 0.7, -r * (0.5 + a), 0, 0);
+            ctx.fill(); ctx.restore();
+        }
+        function globo(p, t) {
+            ctx.save(); ctx.globalAlpha = 0.9; ctx.fillStyle = p.color;
+            ctx.beginPath(); ctx.ellipse(p.x, p.y, p.r * 0.8, p.r, 0, 0, Math.PI * 2); ctx.fill();
+            ctx.beginPath(); ctx.moveTo(p.x - 3, p.y + p.r); ctx.lineTo(p.x + 3, p.y + p.r); ctx.lineTo(p.x, p.y + p.r + 5); ctx.fill();
+            ctx.strokeStyle = 'rgba(255,255,255,0.75)'; ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(p.x, p.y + p.r + 5);
+            ctx.quadraticCurveTo(p.x + Math.sin(t * 0.003 + p.fase) * 5, p.y + p.r + 16, p.x, p.y + p.r + 26);
+            ctx.stroke(); ctx.restore();
+        }
+        function dibujar(t) {
+            requestAnimationFrame(dibujar);
+            if (reducido || !W || escena.offsetParent === null) return;
+            ctx.clearRect(0, 0, W, H);
+            if (tema === 'halloween') {
+                nieblas.forEach(function (n) {
+                    n.x += n.vx; if (n.x - n.r > W) n.x = -n.r;
+                    var g = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, n.r);
+                    g.addColorStop(0, 'rgba(200,190,220,0.13)'); g.addColorStop(1, 'rgba(200,190,220,0)');
+                    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2); ctx.fill();
+                });
+            }
+            particulas.forEach(function (p) {
+                p.x += p.vx + Math.sin(t * 0.001 + p.fase) * 0.25;
+                p.y += p.vy; p.rot += p.vr;
+                if (tema === 'navidad') {
+                    if (p.y > H + 8) nuevaParticula(p, false);
+                    ctx.save(); ctx.globalAlpha = 0.55 + 0.4 * Math.sin(t * 0.002 + p.fase); ctx.fillStyle = '#fff';
+                    ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+                } else if (tema === 'halloween') {
+                    if (p.x < -30) p.x = W + 30; if (p.x > W + 30) p.x = -30; if (p.y < -20) p.y = H * 0.5; if (p.y > H) p.y = 10;
+                    murcielago(p.x, p.y, p.r, t + p.fase * 100);
+                } else if (tema === 'amor') {
+                    if (p.y < -20) nuevaParticula(p, false);
+                    corazon(p.x, p.y, p.r, p.color, 0.75);
+                } else if (tema === 'patriota') {
+                    if (p.y > H + 10) nuevaParticula(p, false);
+                    ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.globalAlpha = 0.9; ctx.fillStyle = p.color;
+                    ctx.fillRect(-p.r, -p.r * 0.45, p.r * 2, p.r * 0.9); ctx.restore();
+                } else if (tema === 'nino') {
+                    if (p.y < -40) nuevaParticula(p, false);
+                    if (p.globo) globo(p, t);
+                    else { ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.globalAlpha = 0.85; ctx.fillStyle = p.color; ctx.fillRect(-p.r * 0.5, -p.r * 0.5, p.r, p.r); ctx.restore(); }
+                } else {
+                    if (p.y < -8) nuevaParticula(p, false);
+                    ctx.save(); ctx.globalAlpha = 0.25 + 0.45 * Math.abs(Math.sin(t * 0.0015 + p.fase)); ctx.fillStyle = p.color;
+                    ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+                }
+            });
+        }
+
+        function aplicarTema(nuevo, guardar) {
+            tema = nuevo;
+            escena.setAttribute('data-tema', nuevo);
+            document.querySelectorAll('[data-tema-btn]').forEach(function (b) {
+                b.classList.toggle('activo', b.getAttribute('data-tema-btn') === nuevo);
+            });
+            if (guardar) { try { localStorage.setItem('aglucem-reloj-tema', nuevo); } catch (e) {} }
+            ultimoMinuto = -1;
+            poblar(); tick();
+        }
+        document.querySelectorAll('[data-tema-btn]').forEach(function (b) {
+            b.addEventListener('click', function () { aplicarTema(b.getAttribute('data-tema-btn'), true); });
+        });
+
+        aplicarTema(tema, false);
+        ajustar();
+        window.addEventListener('resize', ajustar);
+        tick();
+        setInterval(tick, 200);
+        requestAnimationFrame(dibujar);
+    })();
+    </script>
         <script src="/Agenda/script.js"></script>
     <script>
     function aglucemMostrarVista(v){
         var esCal = (v === 'calendario');
-        document.getElementById('vistaHorario').style.display = esCal ? 'none' : '';
+        var esReloj = (v === 'reloj');
+        document.getElementById('vistaHorario').style.display = (esCal || esReloj) ? 'none' : '';
         document.getElementById('vistaCalendario').style.display = esCal ? '' : 'none';
-        document.getElementById('tituloVista').textContent = esCal ? 'Calendario escolar 2026-2027' : 'Horario de Clases';
+        document.getElementById('vistaReloj').style.display = esReloj ? '' : 'none';
+        document.getElementById('tituloVista').textContent = esCal ? 'Calendario escolar 2026-2027' : (esReloj ? 'Reloj Juventud' : 'Horario de Clases');
         document.getElementById('btnVistaCalendario').style.opacity = esCal ? '.55' : '1';
-        document.getElementById('btnVistaHorario').style.opacity = esCal ? '1' : '.55';
+        document.getElementById('btnVistaHorario').style.opacity = (esCal || esReloj) ? '1' : '.55';
+        document.getElementById('btnVistaReloj').style.opacity = esReloj ? '.55' : '1';
+        if (esReloj && window.aglucemRelojAjustar) { setTimeout(window.aglucemRelojAjustar, 30); }
     }
     document.getElementById('btnVistaCalendario').addEventListener('click', function(){ aglucemMostrarVista('calendario'); });
     document.getElementById('btnVistaHorario').addEventListener('click', function(){ aglucemMostrarVista('horario'); });
-    if (new URLSearchParams(location.search).get('vista') === 'calendario') { aglucemMostrarVista('calendario'); }
+    document.getElementById('btnVistaReloj').addEventListener('click', function(){ aglucemMostrarVista('reloj'); });
+    var vistaInicial = new URLSearchParams(location.search).get('vista');
+    if (vistaInicial === 'calendario') { aglucemMostrarVista('calendario'); }
+    if (vistaInicial === 'reloj') { aglucemMostrarVista('reloj'); }
     </script>
 </body>
 </html>
