@@ -49,6 +49,25 @@
         .btn-yellow { background: linear-gradient(135deg, #FFE047, var(--ij-amarillo, #FFD100)); color: #1E293B !important; }
         .btn-purple { background: linear-gradient(135deg, #8E6CC8, #5B3E99); color: #fff !important; }
             .btn-esports { background: linear-gradient(135deg, #8B5CF6, #4C1D95); }
+
+        /* Ju-bits: tarjeta bloqueada con cuenta regresiva de apertura */
+        .btn-jubits { background: linear-gradient(135deg, var(--ij-celeste, #00A8FF), #5B3E99); color: #fff !important; }
+        .jb-card { position: relative; }
+        .jb-card.is-locked { cursor: not-allowed; }
+        .jb-badge {
+            position: absolute; top: 10px; right: 10px;
+            display: inline-flex; align-items: center; gap: 5px;
+            background: rgba(15, 23, 42, 0.55); color: #fff;
+            font-size: 0.68rem; font-weight: 700; letter-spacing: 0.02em;
+            padding: 4px 9px; border-radius: 999px;
+        }
+        .jb-badge svg { width: 11px; height: 11px; flex: none; }
+        .jb-sub { display: block; font-size: 0.8rem; font-weight: 600; opacity: 0.88; margin-top: 4px; }
+        .jb-count { display: flex; gap: 6px; margin-top: 12px; width: 100%; max-width: 240px; }
+        .jb-unit { background: rgba(15, 23, 42, 0.35); border-radius: 10px; padding: 6px 0 4px; flex: 1 1 0; min-width: 0; text-align: center; }
+        .jb-num { display: block; font-size: 1.05rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+        .jb-lab { display: block; font-size: 0.58rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.8; margin-top: 3px; }
+        .jb-open-note { display: block; font-size: 0.72rem; font-weight: 600; opacity: 0.88; margin-top: 10px; }
     </style>
 </head>
 <body>
@@ -124,9 +143,81 @@
                 </div>
                 Stickers
             </a>
+
+            <!-- 8. Ju-bits: bloqueado hasta el lunes 14 de diciembre de 2026, 10:00 h (Ciudad de México) -->
+            <a id="jubitsCard" class="app-btn btn-jubits jb-card is-locked" aria-disabled="true" aria-label="Ju-bits. Espacio bloqueado: abre el lunes 14 de diciembre de 2026 a las 10 de la mañana.">
+                <span class="jb-badge" id="jubitsBadge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9" rx="2" fill="#fff"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" stroke="#fff" stroke-width="2.4"/></svg>Próximamente</span>
+                <div class="icon-wrapper">
+                    <svg width="72" height="72" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="18" y="18" width="28" height="28" rx="6" stroke="#fff" stroke-width="3"/><rect x="27" y="27" width="10" height="10" rx="2" fill="#fff"/><path d="M25 18v-8M32 18v-8M39 18v-8M25 54v-8M32 54v-8M39 54v-8M18 25h-8M18 32h-8M18 39h-8M54 25h-8M54 32h-8M54 39h-8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+                </div>
+                Ju-bits
+                <span class="jb-sub">Tutores con IA para estudiar</span>
+                <div class="jb-count" id="jubitsCount" role="timer" aria-label="Tiempo restante para la apertura de Ju-bits">
+                    <div class="jb-unit"><span class="jb-num" id="jbDias">--</span><span class="jb-lab">días</span></div>
+                    <div class="jb-unit"><span class="jb-num" id="jbHoras">--</span><span class="jb-lab">horas</span></div>
+                    <div class="jb-unit"><span class="jb-num" id="jbMin">--</span><span class="jb-lab">min</span></div>
+                    <div class="jb-unit"><span class="jb-num" id="jbSeg">--</span><span class="jb-lab">seg</span></div>
+                </div>
+                <span class="jb-open-note" id="jubitsNote">Abre el lunes 14 de diciembre · 10:00 h</span>
+            </a>
         </div>
     </main>
 
     <script src="/Agenda/script.js"></script>
+    <script>
+        // Ju-bits: cuenta regresiva de apertura.
+        // Apertura: lunes 14 de diciembre de 2026, 10:00 h de Ciudad de México.
+        // Se usa el instante absoluto (con desplazamiento -06:00) para que la
+        // cuenta sea correcta en cualquier zona horaria del dispositivo.
+        (function () {
+            var DESTINO = 'https://mago-del-caos.github.io/Ju-bits/';
+            var APERTURA = new Date('2026-12-14T10:00:00-06:00').getTime();
+            var card = document.getElementById('jubitsCard');
+            if (!card) return;
+            var badge = document.getElementById('jubitsBadge');
+            var count = document.getElementById('jubitsCount');
+            var note = document.getElementById('jubitsNote');
+            var el = {
+                d: document.getElementById('jbDias'),
+                h: document.getElementById('jbHoras'),
+                m: document.getElementById('jbMin'),
+                s: document.getElementById('jbSeg')
+            };
+            var timer = null;
+
+            // Mientras esté bloqueada, ningún clic navega a ningún lado.
+            card.addEventListener('click', function (ev) {
+                if (card.classList.contains('is-locked')) { ev.preventDefault(); }
+            });
+
+            function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+            function abrir() {
+                card.classList.remove('is-locked');
+                card.removeAttribute('aria-disabled');
+                card.setAttribute('href', DESTINO);
+                card.setAttribute('target', '_blank');
+                card.setAttribute('rel', 'noopener');
+                card.setAttribute('aria-label', 'Ju-bits. Ya abrió: entra ahora.');
+                badge.textContent = '¡Ya abrió!';
+                if (count) { count.style.display = 'none'; }
+                note.textContent = 'Ya está disponible: toca para entrar';
+                if (timer) { clearInterval(timer); timer = null; }
+            }
+
+            function tick() {
+                var falta = APERTURA - Date.now();
+                if (falta <= 0) { abrir(); return; }
+                var seg = Math.floor(falta / 1000);
+                el.d.textContent = Math.floor(seg / 86400);
+                el.h.textContent = pad(Math.floor((seg % 86400) / 3600));
+                el.m.textContent = pad(Math.floor((seg % 3600) / 60));
+                el.s.textContent = pad(seg % 60);
+            }
+
+            tick();
+            if (card.classList.contains('is-locked')) { timer = setInterval(tick, 1000); }
+        })();
+    </script>
 </body>
 </html>
