@@ -156,6 +156,35 @@ document.addEventListener("DOMContentLoaded", () => {
         aglucemPastilla(e.detail);
     });
 
+    // --- BOTÓN JU-BITS EN LA NAVEGACIÓN ---
+    // Visible junto a «Novedades» en todas las páginas, pero bloqueado hasta
+    // el lunes 14 de diciembre de 2026 a las 10:00 (Ciudad de México); al
+    // llegar la hora se activa solo y enlaza al sitio de Ju-bits.
+    (function jubitsNav() {
+        const btn = document.querySelector(".jubits-nav");
+        if (!btn) return;
+        const APERTURA = new Date("2026-12-14T10:00:00-06:00").getTime();
+        const candado = '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-1px;margin-right:5px"><rect x="5" y="10.5" width="14" height="9" rx="2" fill="currentColor"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" stroke="currentColor" stroke-width="2.6"/></svg>';
+        function pintar() {
+            if (Date.now() >= APERTURA) {
+                btn.innerHTML = "Ju-bits";
+                btn.removeAttribute("aria-disabled");
+                btn.style.cssText = "background:linear-gradient(135deg,#00A8FF,#5B3E99);color:#fff;font-weight:800";
+                btn.title = "Ju-bits: entra al nuevo espacio";
+            } else {
+                btn.innerHTML = candado + "Ju-bits";
+                btn.setAttribute("aria-disabled", "true");
+                btn.style.cssText = "opacity:.65;cursor:not-allowed";
+                btn.title = "Ju-bits abre el lunes 14 de diciembre a las 10:00 h";
+            }
+        }
+        btn.addEventListener("click", (e) => {
+            if (Date.now() < APERTURA) e.preventDefault();
+        });
+        pintar();
+        setInterval(pintar, 30000);
+    })();
+
     // --- LÓGICA DEL HORARIO ---
     // Se guarda en el servidor, atado a la cuenta: el mismo horario se ve en
     // todos los dispositivos. El guardado local queda como caché instantánea.
