@@ -1,30 +1,6 @@
 {
- "actualizado": "2026-12-12 17:50",
+ "actualizado": "2026-12-13 06:24",
  "portada": [
-  {
-   "titulo": "En pleno Día de la Virgen de Guadalupe, el Papa León XIV y Sheinbaum hablan sobre narcotráfico",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTWFFcXAzWGhEYWp0YWZuMlUxd3RhV3dWU1pWczlGUG9obE1pVkdXUF9zZHpZSTh2M1JIRWJpc3E1SVJYem8xcTE0T1k0Z3R0dmFaY005ZXFjR1d0RzBOZkZpblNuVm5uZnpUNVBLNllGek1SY1NaZVI1eEYyQzNJbE5qbHlWdjM3NFpfaWQxVy0xejZQdVdxSjJaQzU1bTJhWEMtY0JFVUZVaVBLRGJfUTJZMUxBSENWM3ZzUVRVcGt4RVE?oc=5",
-   "fuente": "UnoTV",
-   "hora": "11:42"
-  },
-  {
-   "titulo": "Exalcaldesa Michelle Núñez organizaba fiesta para el narco en Valle de Bravo, acusa Fiscalía de Edomex",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbmZQYXo5UWdHOTQ1SjNMOXM4c1JWaXY2VGtRMXNCMk5XWGl5NUVwRE1BSXdhX0tEYnc1THRQM1JNWUM5QWwxY2JveTNLU1dyQ0Z2aEVfUmlKblQ0c2xsYVdCUnhLNkVsdmI5Vms5Zmlsejlfc0dNMEdLc2ZKT0twNWU4X20xM3l1cGV0M05xTG94UGVfLWRhbk5ZcHZCMjlmdWFuY0N3aXhRam4yWnNJcC1Rc3NzOUV5YXQtUm5BaXlwOVBfamtCSjdYREV0ZGtyUTBrNlNUTVdld1Yt0gH3AUFVX3lxTE1HQ0JhSE9IbXdfMXhOU2V3VlpWNlVYT2VicFNJYTM3S3hQbTFKWXF0V0pVZWJ5NXE0cEhMRUZQTHR4ZjQtQ2VvVGhBM2NOSmJoOFk4TDBJSm9zYnlHYy1MWVc4XzZadEdtMnJJS0lnMGRHdnFxSG14eFdzLThZY0lZNGk0TWJPdmd1NFh6c25FY3B0cXVLaDB1SUpsVHFDam1yMXlHYUt5aGxoQ2tMUmpqWmlXNjBjeG1RY01Md0RVZGNscm9TbElwRkFaTm9pakdzVE82aFRzZDB4X2Y3cVFfZTJzYXFPSnNpTnZ4TWRlcjlVU182U0U?oc=5",
-   "fuente": "Infobae",
-   "hora": "04:17"
-  },
-  {
-   "titulo": "Morena anuncia a sus ‘corcholatas’ para CDMX: ¿Quiénes son los virtuales candidatos a alcaldes?",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQel9KNjlOZmZjcml4NGJjUlk3aWZmdnR2UENTNEpXWUJCbXZIbUd6NTJkRE9VcjNvbWltRXJrcFhyVkdBMVVWR0lpNktmeEVuRTVvTTQtU1l0ZHU2UzF0S2RpaFBSdm5BdFRSNks1VWFQdl9ITkJ3VGU2S2szbDBJQ2NFZms0RkdjaHRDZzVlWTE0V1Nral94bVdFaG43cXV5Rk9BSlN3V0RnTnpENFVzMjcwLW1QQ0hkdGgxQ3lXSVpNUDR0R2w1bnRqNmhtR3NEZlV4NmEwUQ?oc=5",
-   "fuente": "El Financiero",
-   "hora": "10:44"
-  },
-  {
-   "titulo": "ASF denuncia ante FGR a ex funcionarios del INE y empresas proveedoras de ese organismo",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeEdFRERkNXYxTmstSEw3c3ZIY0l6QjVTb2JJOGUwTGtxU1kxaTI1R0lta1FxMDZQYmwxNk5LNWY2LWFhMjdMTFhWeU1ISEdGaVkydVRMOW5vTHRjTEV2VmE0OGRkX1hIQ2JWMWNqU25NRVY2U1VKb1FmR0FkQzJFZUwzOVVZdER1blB0VHhTVWJZMWVhV1h4NDR3UVU4UkFKbjFoQkpOeUdBbjBiM0s2VW9hUzhnTEtzTHdHZzNlRDVoWVprZFQxZGVVMWJGcE9vbmN3U2pobG4wUQ?oc=5",
-   "fuente": "La Jornada",
-   "hora": "09:01"
-  },
   {
    "titulo": "La Auditoría Superior de la Federación pide bloquear las cuentas a Rubén Rocha, Samuel García y Guadalupe Taddei",
    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOVRLRkpwZ3NqeXV1QUxBaHVGdVZDaVpsNENneGVteDJuMjRuUXFxS3dmQTVoVXhwNzdhaEtISXBELWUyV2EzWWZZTkNwSnlqaHhjdWh1Q1F4d3RCdlEybmdKUzJoeDNxVnZPX0xOSTk1RzRSUUlXUXcxbm1Wa1p4U3VpakxQSUhESUZ5NmZOTmplRUdOMGE2UzhNb3Q0d1hJR2QyWU9qS0J6QUducnV2LTNxeGY5WHNFcnJ5VDVVUVdEWDFROG1ZMEVxVGFkdm1TdGJfaFdla2FzdmpBU284X3dWVVhVcWg5?oc=5",
@@ -32,10 +8,28 @@
    "hora": "10:06"
   },
   {
-   "titulo": "Estados Unidos aleja la posibilidad de un acuerdo comercial con México y Canadá durante la cumbre del G-20",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSmVBY19pbWVIT21MMEFjNEh4X0NDUmw3cU9nUndHeGxrdjl2cXFtS0xmcmdtek5GUmExSUlYb28wdG5iUmhQMlB2bnJvS1V0am5KVkhqRGI3SDZnWk1sU2dSN3REUXJTVnZ6cjhSQldRaE1sODI5ZXpyZnFDRVVZcVBXOGZuR2NSODBpbTZmQWVrUVNtM1RyQmgzeFZZUDVXS3I1OVBYb1VNYm1fc0pGRUg5SXROaTFyNkhqSUZqMW8wcjU1dGYwWmlwbG5jb2doRm85bS0zYllfV2Y4aFl5dFFDYVd4dlY4R2RR0gH_AUFVX3lxTE9RV05RX3djN092S3hmTllRdkpHSXdQZWxESzdaNHFSSzdlMEVyZjJXay1zRmlJUHJfNGZITXdZNXFYZzZUckxrLU0tNmZCdmRFY2dVeUhzemV2ZWdlb3hGcFgtSjBybU5ONl92THhZQ1UxSmQ2NXl5LU5TbGo4MHlxdDNDYnRXOHZRR18xZ3M4OTlOUi1YbmZsTzF2UGhncExBRmNRQllRbEdfUTVHeEtMWDNUZDNIdFp1NVR6LTlQYldtTElKOWpyN3B6OHVxQUFoZl9JZTdjamhzckUtdUsyZ25HUWYzQzdLZkNRR2ZDTmNzTFB2X0xPWkVjZlhSTQ?oc=5",
-   "fuente": "EL PAÍS",
-   "hora": "10:59"
+   "titulo": "Inaugura Estado Puente La Virgen",
+   "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pX1RyNzVFU0ZPT3dWb09RMDJna05zUVdVLUh6OVNSZ0lQMHBDbFAyeGN2akpFcWlySnhEc3RvVHo2aWxlZG5WX1dlVHd5U0lZaVpoZUJaM1JNazByY1VwUGRoakJIdjkwX05xMGJOemdKVnl4?oc=5",
+   "fuente": "El Norte",
+   "hora": "00:10"
+  },
+  {
+   "titulo": "Entra este sábado: frente frio 12; alertan por 4 días de lluvias, vientos y heladas",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjIzSGxWS21RQWlwaWhZWWhFV0t0aFJQbzBoTWk0Tm1Sd3kzOHFWdV94WTR1ZEVIbXBIWkV6MmlMUFJISC0ta3djSEk3QjVFbl9nZlAyR01WQVdZdFR0S2lpY0t2UmRGTHJuSnRKaGlOeEpCRENoQUJwcEN5WVlhV0N3eHNPV1NqTkFDekd3Y2pDQkphVHc?oc=5",
+   "fuente": "UnoTV",
+   "hora": "19:05"
+  },
+  {
+   "titulo": "Liga Femenil: Rayadas elimina a Chivas y avanza a la Final",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWI3bUFHdHRrb2tiQU1qZUlNdWhxZUQ2QnpHTWl4RTFESmplT1NZUUI3dXlDYi0xekhvRnFTM3FYcGVzTGc1b2VheV9OU29aTjJkM05BTWxjUks5SnJEalR0VVhHLUFwOUVSNTZxUy1PazUyd2JxWF9WUmpEbnNaU1owdGZnN2toS3Nrb0FQc0JBblZmZU5mNkRSTHp5UlpHNDJ6c18tRWxvUE0?oc=5",
+   "fuente": "ESPN México",
+   "hora": "21:33"
+  },
+  {
+   "titulo": "Morena elige a alcaldes de Magdalena Contreras, Álvaro Obregón e Iztacalco para los Comités de la 4T",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdUVUNHJrUWE1bWU3R3lIWVZDQXEtUmlZV3pnYm9xVC1MNXNzUllIVG92NDB1UnotZUNIODlMZUdvTTJQSnZwZHMza1FNN09WVHNmMmFnV1RZMV9Jb2MxUGNDdFpNX0JMWm5WaExNS21GV29fT3FGQlQtZXpjMUNmaTBnZEJvaDJWclU2dzhFVl9sWHdlV20zdU9jTU9qTmdtLXlZWlcxTjdEUVFkM3Rtd1pFWmtEdE5iSmxUTjI1S0RXbU1pT0o1ZmhCNVVZQXhZVnBnT245aUI0Zk0wM1NJSFIxOWZLSEFQ?oc=5",
+   "fuente": "La Jornada",
+   "hora": "14:49"
   },
   {
    "titulo": "¿Nuevos aranceles para México? Gobierno de Trump considera medidas por exceso de producción",
@@ -44,10 +38,16 @@
    "hora": "11:48"
   },
   {
-   "titulo": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yTWE1X0ZxN0xXc09CdklyNGxreTVNUmItRzM3dnU5QnZsN0NsNkxTa25ueV9yaDBhZmpXdzFsQnNDVTNINmR5NGh4M0FXSWFPWlVXWXJtR214cTds0gFiQVVfeXFMTTR2SnFVR24tdTJMMGZnWUpqR0Q3cWpzU18xWTl6MFNTSVlBOVYxMU1VcUItckNMT0lIQlFfbFN3XzhjM2ducmp5WXNWcVFFSDNheWNtNzFDZEdCZ1NCMUcxVVE?oc=5",
-   "fuente": "BBC",
-   "hora": "08:54"
+   "titulo": "Juez vincula a ex edil de Valle de Bravo, Michelle Núñez, por secuestro exprés con fines de extorsión",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNUpkcURUckVoODhjV29hMDFxWnNFMDVzVlR3LUdwb3R4aUNfNUJ6TFByMTBJODNfc3lHR0FCZlRCcnNwbGxfN05MVmhlRXZNRC1fX2FqWVg5WmZhYU03dWt3QkxCbFFiNFFoQ2lwQVRCY2NsUnJseHlXZFFMUmxISVBfT0VsLU9aU25PRHY1U0RpOUJUbDlBY1BtQXdvN1UyQUtXMnZDeTR1ZV94TGRlbVM5SWdmc1hWVkU4bTVXSFRDM1Vjb2VNWmpRRTdFbl81bWxlaHVPTXdMTG1GTkdXclFGZENVSFVmYnc?oc=5",
+   "fuente": "La Jornada",
+   "hora": "14:36"
+  },
+  {
+   "titulo": "Veinte años después",
+   "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5THFrci1aQzNncEtvZ1FKX3U3c0J1NzZNS2pYdWZsYXBzSXJyVkJneXRqclpob2g0bjBieXVoZWRnU3hjcGN6OFdjZndaRTBDSGVrYWNsS0lMVnR5UFdoM0ZxMnJtektKZ1M2Qjluc1E?oc=5",
+   "fuente": "Reforma",
+   "hora": "05:10"
   }
  ],
  "temas": {
@@ -58,13 +58,13 @@
      "titulo": "Garantizamos a los jóvenes el acceso a la educación: presidenta presenta plataforma Educación Superior 2026 con 37 mil 503 espacios",
      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQlJ3aWFaWVdpdC1xZkt2VnRyVzlvTW9Ndl9PSWg0WGZ6aXlNcWotMXRXVXhxdkRtMGZVMkFrSnpPSXdfQ2ZiUFh5andIbWlrM3NJZDRIRWdrcTc3bmYySGlZMF83c1oyUUdlNDhjejRseEpva3Iwc3hYNGNmOTFYRUpscmtWZkRXVHZ6T0psel9zdGdRQkxsMkQtaHN1ZTE2a29rQlhDLTFZX2dkV3ltVEN4LTBTTFRORGxTNXBxbXF0QXJJNHJpVlJTMlNyS2pYN0JOcnljZDV4Y0NJUHNJZG96SmJ6MUVGdzN5RVlNMUR4Z0JDeXpNXzNXSy0?oc=5",
      "fuente": "Gob MX",
-     "hora": "09:50"
+     "hora": "11:56"
     },
     {
-     "titulo": "A partir del 3 de noviembre entra en vigor regulación del uso de celulares en escuelas: presidenta Claudia Sheinbaum",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNHR3TVhoNERoZ2pVS0NZWndNU1lHY1NFM01NQzZyUjc0X1hFMEpkNjhpRlVjM212bHp0SkdwNGlyVEVHemt1TUs3VmhsdmI1eVg1RHVINnRXZjB1ME9TNGtMRFBVN2JFMnZIV2x6RV91LWJpZlBOQnViMkxkMVhpb0EwVF9wNVdVWHJqTnI4cGpZeFIyTU1fZl9fS1QyM0pGZ0FjTjZFdnpLYS1KQko2NTdfZXRBN1YxTGFfcnY1a0VhQkk2bGZQZDd2YWlQYU9rYV9nU3VxUXdEdFl6SDFKRHlTX01JSHd5?oc=5",
-     "fuente": "Gob MX",
-     "hora": "09:50"
+     "titulo": "Todas las escuelas de México y sus estudiantes reciben apoyos del Gobierno Federal: SEP",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXUtT1NCaWFMS1BQWGtLd0FFeVNZaUN2VHdOdlRPcHlYejZtYWlweGIxbFRQM1c3bkJ5cWxWTExZS2hSUGUwSTJObWRodGN3UGxjZ2Y1NnZGSFVubmVWYkRmVF8xcG1YV0RQamVLWG1GZnA3X21hTnhkbGVpaGREOWJHUUZOb1FxcnlJbzlxTnRsQTE2Qm9HM0FaUEJCU1R6YlBaVERBeWxjeVBxSVhDc1NfYlRtYUc4V1E?oc=5",
+     "fuente": "Impulso Informativo |",
+     "hora": "19:24"
     },
     {
      "titulo": "Adiós a las pantallas en el sistema educativo mexicano: claves de la restricción a los celulares en escuelas primarias y secundarias",
@@ -73,10 +73,10 @@
      "hora": "01:00"
     },
     {
-     "titulo": "Todas las escuelas de México y sus estudiantes reciben apoyos del Gobierno Federal: SEP",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXUtT1NCaWFMS1BQWGtLd0FFeVNZaUN2VHdOdlRPcHlYejZtYWlweGIxbFRQM1c3bkJ5cWxWTExZS2hSUGUwSTJObWRodGN3UGxjZ2Y1NnZGSFVubmVWYkRmVF8xcG1YV0RQamVLWG1GZnA3X21hTnhkbGVpaGREOWJHUUZOb1FxcnlJbzlxTnRsQTE2Qm9HM0FaUEJCU1R6YlBaVERBeWxjeVBxSVhDc1NfYlRtYUc4V1E?oc=5",
-     "fuente": "Impulso Informativo |",
-     "hora": "19:24"
+     "titulo": "Celulares en universidades: las 10 reglas que propone la SEP para los universitarios",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWhYeXJ6Y2FNX1gtb0RmVXB2WjRBZ0M1emZMcl9sa25rekRTOVdFbVhLNDc1Q29Ea1Jwck1EdkxnT2ZmYkZELV9HT0c1cGZoTUpfb1NRSmpSaWRjc1JUNy0xN2FSV2VOQWdRSkpxSUhjYzZlVVMtUjVLVXNQUDREdE5ucXAwZl83ci10ZklSRWxmMC14NmVBbkNGUFdDbV9fX3E1Y2xyV1d1WUx0SnF5WFNIMjRMRTA2WUk2OTliUdIBxAFBVV95cUxOenlXSnlaWEotU2xkcjdJNmdEYV85MWo4ZlpGZHJ1YUkzLTBiMVpYSG9PMXRPcFBFUmRTcmE0NTNvYngtRmlsTTQwUEJ4ODdLYmVpWndFYjhoUXVkd1BVXzk0QmNMOGJmaDR5ckhzN050b25CcnRoVElVeG9IUElacU1lZF9EOXR2WFExM1ZUMU5UdEZZYzI4STU2ZGcwdzhIM2NZc25na3ktcXpuZnNSb3VJMFlBLVdpNTNZTUpud2xmLTg4?oc=5",
+     "fuente": "El Economista",
+     "hora": "01:00"
     }
    ]
   },
@@ -86,7 +86,7 @@
     {
      "titulo": "Alertan por riesgos de ciberataques con inteligencia artificial",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFV0amVqSF8zSHIwNUZVS3FnbWU2NWxQdEZURlh0SmtLWTZYSnV6SlpoVWpBdE5TV2c4Y0h0QmVlWFhZbDRsRnRFSXRhZnNRakVEd2ZFTkVYZ2podzFEYVZmZGZka3l3aWsyYU5CdzZHQWIwQVcybko3WmlfRFNuOHl6RE9TLXI2cFUycG5uZlltZHhmM05ZTGVhS29CUWFaTFJkeGlFZW95YUFWMkHSAa4BQVVfeXFMT0FxS0RSLWZEQkFFcU9mZ0hjbkQ3UEV1MEVmWkhzTUUxeFZrNUpOeXNLckY4SDJvZkZCeTJrVXFLcW90ZWZJenZKTW9kb0NKVWFWMjFGS1dLN1c5WG9HZ25pd2QwWHphNkQxTVZLamloQlZXc0paaDJpX2YtdTBKeUlld0ptaXY5M3ZNbHc0RDlvLVctaGxQOXN0YlAzZWpLdEhrN1RlWDBScXJzU0xR?oc=5",
-     "fuente": "MILENIO",
+     "fuente": "Milenio",
      "hora": "13:07"
     },
     {
@@ -96,22 +96,28 @@
      "hora": "11:00"
     },
     {
-     "titulo": "Anthropic eleva la calificación de “riesgo catastrófico” de la IA",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFFNU0tNakZGNlRUT294VF96eUV5Q25FbVBhX1diUjhXa1lYNXU2Rmh3Yk1PT2M5NVBLeWFORmxZb2ppNGVrOExfYjR3NVczY3kzNUwwWDhQS08wcGhCbHRNSGRJSnBaOWM1ZHhCQnBYVm05bkh6T19LSXZLSFNJTkNjbXhfZUE4aU1sbWFFUDNsQWt0T2ktNTF2a3FPZmhERG5Ta3JFQzJ5S19TRjdlZ0prTE9qeWxHaHc?oc=5",
-     "fuente": "La Jornada",
-     "hora": "12:37"
+     "titulo": "México prepara tecnologías con inteligencia artificial para apoyar la detección de enfermedades",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZjFoNnNId1JrVjByejEwQmc5dlNtaU1fbGJ2NU8wNlNweW84OWdwUW9rTm8zUUVaTlhRMk9kTzZQM2JsWWsyaVVBRnIzRFhEQlZkOEhvbEh2VnFCMXBaNVhYZ3Zhb01hdFpRMUhSNWtIenlvUWlaeFlrc2s0ZmRJd2c0blUxZmlUUThpN2w2dXdCZDdXbjVOSURCU2VlbEZYdXFLcGVkNjdRY0s0NkFTWjJ1Wm1nTkpuUzlYOWpWaU83ZTI4SHJvckdwTzBxSGMtaXYzYk5lRUhtay0wQWVF0gH6AUFVX3lxTE1qSV9KQ2hRLW5VUHFvRzhSa0dfcHhPM0FKLTI2YjdMX2lYX05RdW1DZzBCTW1WZmI4Ujh4Tm9vU1BvRFFrNHRzZGtxQTVVVkJBbzZJTk9JOWluRF92d2tIZGY2eWNWTExBS2NfcF9LUkdieTlYX2h2MjJZbFMzVDhxTEo0NE85TF9OU0Fpdkc3Rm16dTJQWFJoeGhKRm1qWlByc1l0aldwdVRKNG5wVzl4UE1LWjQ4elRPRjczcHJBY1hpTTBaeC1LNGduNXBhM3U2czBDemVqdDlxSjZOOS1iejgyNU9QektaaUxTSnFkTF93Q1FHaW81OFE?oc=5",
+     "fuente": "El Imparcial",
+     "hora": "23:18"
     },
     {
-     "titulo": "'Emma' tiene rostro, voz y personalidad, pero todo es producto de la inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNS190a0NDbnJQX2Fyd3VqbkxiZ3JHaTdFTnVyNVRaWkF5VHo1UkFWbzI5MksxcGxETFhaRkFOWThjQUNmcGFoQmVrSXdzZHN5aVY4V1ItaWlMczJsTVVmNUhnNUZnOW5ieDZWeHRLWGs1NWJWckk3T3JfeXdIVWtaT1hRdm9PbFNKSXEyMEExV3NwMVpXNDZmdFZiaG9FYkFtU3FSeDFxU2VldUxPQk1idzFqT3B5T01ud3lEb09IN1B0cUQ0azlROWlBY3hyYzJUcU5LY01MNF9JXzdmRjMxWU1mdk5hbTNYaUJ5Zk9uaXNoNUVMdHBSRkRqdzczTzgtUllYMURaN244S2NQNm1YZGNjcVpOX3M5eU93?oc=5",
-     "fuente": "Telemundo",
-     "hora": "02:47"
+     "titulo": "\"Diccionario político de Inteligencia Artificial\": poder definir el rumbo de la tecnología",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONWwzcWljNm9tbURtdFR2VHV1Wl9nZEhjaTNJWXdxS3Fvck5DZFdxOHg5cFpUUHp3UFNPeEZZSXBmYk4wQ0tESkJRN1NXNUxNelJ6MjNJTFJBa3hvM1poX2RCRk5oTk9ISUQyZ2FwdGlNdDhId3FCVkRyQm1VMlVibUJoNGM0ZlZrSm9Ga0NSeHBQaUhJVm5QU01URG5HMVdCSFlKRi13N2R4TkZnREkxU3pmQ1gxZ281Zl9ad3F0enoxTTl50gHKAUFVX3lxTFB6RWRlb0kyOW13MDVWZWN4RHRTTlBPSEd6WFhvaVhHUS1LZVF1bmRramtDX1VManp3cmExOE9lZnJ3anljc01PUXNyU3hxMGJiX3hIR3JJTWZpNGh3S0tLSlpDcmlxdUtfSWxuQkJqTVNRU2RvYzNMb1lLLVpNWFpmXzNWRnkwX1dZX1FRaDg0eW8zT2Nyd0EtYjJINHJUREJzQ1E0aENiSzBIY3A2V09tTVAtTkdMSHh3cjdhMC1zNkY0aFVScWdEc3c?oc=5",
+     "fuente": "Ambito",
+     "hora": "21:00"
     }
    ]
   },
   "ciencia": {
    "nombre": "Ciencia",
    "noticias": [
+    {
+     "titulo": "La IA acelera el descubrimiento matemático y reduce su coste",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZkJIWE94dTUzME1CeGRKcTFsQXJoNjA4T2xUanBVcGpYLVBSWjFDUEhuSE9ZQ1VHdFFGR3Z5RTF0UTBPaklIRkhkWVdBQVBMM01DLTNncDNMc1NVRHlvWjlkMnhNTEx0SjVfNkE1amdJSEo0OGo3YlZ3Zy1zLWkwNlNFd2pqb095Z2lsZnIwamxTeDFmMGtKRElIU1ViQjhjVXZCUVNCX0stQlU5ajB4dVBsWFl4NWxvVkFFbnM0ZUFZZmVtQ3o5Y29TYw?oc=5",
+     "fuente": "La Ecuación Digital",
+     "hora": "14:38"
+    },
     {
      "titulo": "Llega una nueva línea de investigación del Alzheimer gracias al descubrimiento del genoma completo del mono tití: la clave está en los mismos genes ancestrales",
      "enlace": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNNEtvYWhPUkZfU3BwOFRRNS1PbzFpM3dsc3ZzTF9iNWZERmJUS2gxdmVHZE5wRS05U2xSY2V2OWZQNGhzNmFndEJ1dnROMEdacnFLWDBCdEZHc1JvZFhFSDJvLTJka2M2MW9iVWprYmh4SllQUkpYRjc4YjhlS3ZtVWVfSF9GaWpJZi1YV0hwWE9obHJKU1M5YnM4WThadU84YlhJMlREUWZUMW1yUm81YTVUbGNoWnZ1eHctazNwUUkyQ3ZRT1l5Q0NBQmhibGswNk9KTjFnMzhkZ2ZVRlg5WnhISUNZMXFYcmZjaFlWZHRydk81ekpyTEV0aW1PX1FoYmJhWGprX3BCM1E3MnFSemNxRDJtUnY2cXFicjc2VUl5Wm1RdDU0ddIBwwJBVV95cUxQVW41NUNMZ21LQmpNSGpiTC1zTmxKaU5Uekp6VUxNTUk5VEhZLURlbjJnVzhsSUJlaTlCS0xXTkNKZUN6SFVIMThqTFY0UDFMdWVtWEdzTXR4YkpGZVVIbHpWckxtc2dvNE11R1UzTDBaMU1DWlR0Ym5WUlB6OGMxTFppbDBkUlVWQkJ1MWJUNHA0LXBNOWxSSEZSenhwSGpwY0o0aTlRYnFCRGVraTJUU0ttR1o2OHlxUkpOZUdUN0RJdERSNkRpak90S2FuamV0SHdJbExDdDRyMVZmOXlpUmF3M0ZUUVNLLXJFZWRMVGtYYTVfTnpLSVd3NGZPRG5JWmk1YUJUQUk0VnJFUUFfb2dJZFhoekdUOGJDY3YxOGRPTXRPWGZnb1dOSTZWX2FOYjRvS1VpSUhJeV94cmh0WXM2SQ?oc=5",
@@ -129,12 +135,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcXNUY3RkNFUtWWdFT3pNWWU0VWZxUFhudi1Qa2Vsd0RqTDFjNVBxdVcwVWU1ZE93dWl5VVNrc2RqWTNhQ0RwWDZ1ckM2TVlsT0ZZV3pwNkFCTU5qNWlXcHFMSW9jVHpQWlpMRkk2VnFtNjlHODk2Vnp0MVQ5YWo0LVNnU2p4Z0FZbjB6UGZUYk9GaEpmZl9CYnI4dmtGV0c1Q2JIX1RucXBjNU5lY0hNMURMUGxYaEFNYS10amNPVmtxcDF2bjVnTElzTGQ1b2NCMDhKMjllU3ROVjJyQUg5YnJxMTlOUdIBgAJBVV95cUxQU1gzTUMzeUxJcHJQeTFYcEQ0TVgzQzVjeG1mNVE5MGlvYlYyWVItM3QwUUE4VER5NFJSc1RvTExDVTd1aXRJSjJoZHpDYTJVOGsxVUN5bU9objl4bUxzMGVnalJsR0ZZSEhPMWdTN3NPYWhMVUdPUUNqdzJFTko3LUs1X1hlcjBJQ01ibWkxb21lUzZoWFQyS2Q0OV80cVpoT1F6WFlvNWdLTG1YSlJzejZiVi1wQnRwWlpCOHNOZE5QYmxBUWRCNTZBb0Q2NDZHWHRsaG8zVVFGQUx0OG9kWnpsYjM1c21UclpNZjBhcllhcUtsNGdOTHNKUlltWVZn?oc=5",
      "fuente": "El Cronista",
      "hora": "01:00"
-    },
-    {
-     "titulo": "Investigación en Turquía sugiere origen humano de la estructura Durupinar, posible Arca de Noé, con GPR y medidas bíblicas",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPckNialN2MFo4TVNpVGlJVnpWM2dUR0FxWHUwQ01DLXNlOXZRQWtIX0l6UVlZbkRLMTg5T0hPR1BYVFNqWUg2MnFWV0dsU00wUVRFVmswOExNY19LSmF5QWppRVRuRi1lTlQ2NXgxa1Ayck5aRU9mNWlBVm1wdWRvYUdseVBNVFNqQU1STUNnQmg5RGU5cFNKX3FhVFJfMnhISE42eFZtc9IBrAFBVV95cUxPTnJUUUZKeHQ4dDBqNWRnZ0J5MXpVZGV1OEs2eWJfZGZiMk5MR3RFUjRwQUhQUVFhcmNERTZKNWk1UVI2UE1yX0gtRjdNUTVrMXRSMUgyVWVEbXB3elZfMTlZWDRGU3MzTTQzcVExb3VySFh2dkVuQTI2RnFnb2hPR2pZMVBOZmF3aFJwMVJvVldYa0NnczBzdC1xbU91bmw5R2RpWkhNb1l4N1hv?oc=5",
-     "fuente": "Noticias Ambientales",
-     "hora": "01:00"
     }
    ]
   },
@@ -150,7 +150,7 @@
     {
      "titulo": "Facultad de Filosofía y Humanidades destaca el pensamiento crítico frente a los retos de la tecnología",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRTV5bVltTW9qQXA2MjBFSWw1bExaMm9vbFYzVEhKWUs1eXJxZUpQSF9MczBKa0RDZk1kcmt6WFh3aDNUVlY4S2JYcDZPUXNFRGdsZG44OWNvNW1VQ3QxUjRYQTdHRS1vM3BGTkp1OVBoTmhCOXhpVENLcnQ0UmdyQV90TEJKTFF6SFhWTURpVnI3T0EwZldkYWJUZzZmc1NLYjR0aHZoRjZWZ1RETEMwalBnUW9BZ2RhOEFYb3dBNE9hQ3Rpbmc?oc=5",
-     "fuente": "Universidad Nacional de San Agustin",
+     "fuente": "UNSA",
      "hora": "02:00"
     },
     {
@@ -160,9 +160,9 @@
      "hora": "01:00"
     },
     {
-     "titulo": "Alumna de Humanidades expone en un coloquio internacional sobre Platón",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUzdYUEstMncxb3IxcEprNUlOVG41WGctMzYweGR3RndaamxmcGYybW8yX0lkck5uVV9WdVFZY2xMakpUdjZZME5ob0ZnM2NNcTVIQmFQdVZYY09LYUJaOEVqblo0WGRMdVFZRzBkUjJhZXUxLU5WLXFRclZGZDVaSGxLUnNmMUhteUptSjJTQ3F5TnFnWDFDemRIenNybDU0ejEwa2dlQzhIc0k?oc=5",
-     "fuente": "Universidad de Piura - UDEP",
+     "titulo": "Daniela Alegría, académica de Filosofía y Humanidades: “La filosofía nos alienta a pensar por nosotros en una era donde se delega el pensamiento”",
+     "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNT2x5S0tLS01GU1JGMnVwTzdCTjNHd0pzLVBtSnNlZGNqS0ZtSE9tb21YeWo2TE1fYVJVYmNIVjNBaV9jYjNQc1daYmt5WTJhMXRvaW9vSVRrYUVXYms5SUlTT0ZvM01MU3RiQXp5RUNXMG9KQ1Q4bWJjbWt0RG9BUG1CaGFDSnFUZDRWVGpRUktmRGlJUEQ2LWIxUElINmVneGU1QlptSkFQbnhQaWZGbWlkM3lhV280OTJKbEpra3Fmc0VmSjBLNVdjY0pkTlVQRDNiTkJ6NFktRk85Z3QyU1ZscU55WFdfRURyazBiOUZHU2cyUGN4eWRjUTFWdDFpdW5KeU0tMW9HSnpkVG5kR2F6NzFFQ2pYbGc?oc=5",
+     "fuente": "Universidad Alberto Hurtado",
      "hora": "01:00"
     }
    ]
@@ -171,28 +171,28 @@
    "nombre": "Política de México",
    "noticias": [
     {
+     "titulo": "Vamos mejor y tenemos rumbo, porque ese rumbo lo marca el pueblo: presidenta Claudia Sheinbaum en su Segundo Informe de Gobierno",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaTlVMGc5bm96X2FvZ1hpbTF5VFJLT3Zfb1JSZndpQUVHdGNVSy1JclJVUElvM1M0TFNHVG5ZaE1aaXpRZDJ3OTk4andRQXAtbE9SdkJ6STRVXzA1Y29nNGktRUticXJ6NWNvcU1DNzZEbXI0NlZ6S3Fjb09jdTdDekpqVmVEMzhvNFJTX3h6OFBPcTdmamhHS3lRNjZiYkNjTnNrY2t2RzJlRm1vOHVhWVdKZkJYX3NFVzZwVVJ4eWNHajl4N2hRQXpNUXFyRE5YTEhKSFRrUkJtMFVlbUZNODBRMG5jeHNBT0poemN1cUNpR2VnbFZn?oc=5",
+     "fuente": "Gob MX",
+     "hora": "09:50"
+    },
+    {
      "titulo": "Rechaza México señalamientos sobre política industrial y confía en acuerdo comercial con EU",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcXFnS2hSc2hud2c3VFhPSGVwb3dRTWREZjFqU3FSZDZWc2NaVFZjQk0wcVlsWDR3RGU4c0pNaEgzWHVBTkZ5SWs4VTFUUXAyaWVGdEpWUkVfd1JIS3NVY2Vxc3Zfc0R3NFZBWUREQ0hxZXZMYjlmVEY4N2Y5ZU11LUctbWJfWVZxMnFocVp4V0lGTkQwUEktdmJ0TE9GY2JFY3VoWE0tSE5EaEVhUTlfeURiY2dFNTlsYmdUTlV6QmsyTmtLbzFWNE9mZVNoVzNqNmFrQWEybG43MExHdEZR?oc=5",
      "fuente": "La Jornada",
      "hora": "13:40"
     },
     {
+     "titulo": "Estados Unidos cuestiona la política industrial de México a dos días de una fecha clave para las negociaciones bilaterales de comercio",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNLW1YVFRhbnI3cm1vYndXYnkzU0lMNjdJTW5KdnNyU3BleE1JeFFNVjVXMXlwRjhjTnRBVTJDWjhoR05maVpYTjV4cjJNOE9NSGZMN1RmbnFzbjNJR2J6Yl9tcFdpOTNBcXpwd2M5T3JuTDY2M1pLMDdOR1JMbzhucWpjVUlUWURXeU9lMnExd0dfSWdCUlU4MnJqM3I5M1ZwYWUweHRzaHR0cWpEdGVCMkZKeFpzVXNrQzJWMHlUMm1HNmdGcTRCMnNKODJmRTd5Qm5hcVNoTTk5RXltaXhBZGZnOXprMG90SHF4dzVkbkw0SWp3WXN1a3dIOVYyTEhZazdTcGJ2T2FBYy1DRzBMbHJ5Y0FJeC1BNERTQzJfdXJXY2o4TUVMQmNn0gGvAkFVX3lxTFBSaWk1OFRLeXBKaXZxOVgxZWw5dFJQUV9VUGdkZGtXaklmUTd3Ri1UQXhUYy1mTjVzOS1VYTVvNHZHcjAyMTVnQy1DTkFfRzdjMjdoQlR3cThXXy1PUVFVTnFXeEdHdVRvWjRvMlpIOW1jM2lVLXNUVEVHZHlGZTFSTy1wR2ZVUG9uczJUWmt3TVo1eU0xcGVZeVlSVTlaTHJvYVdJbW55UHhYZXcxR3MwaVNDUlBwdlFWS0pXWWZHQzJaU21sQUFrMHgzTDlwaW16dDhtSUJlZFBNNUR2OFp4aUJtQ0lHVTZSNXJnb24zODUxMmtJVDYyZ2IwWmVBZmVEOHpxRVNBaV8wcHVzM3hXY0ZmWWE5eHBhb1Fab3lCVFphS2ZaWFRMVi15TXJxUQ?oc=5",
+     "fuente": "Diario Red",
+     "hora": "03:00"
+    },
+    {
      "titulo": "Gabinete de Seguridad del Gobierno de México informa acciones relevantes del 10 de diciembre de 2026",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOVJ4QzZHZDVmMDlPb1FFOThFN3dYVjlEajdpMXhQRXc1UnJTYmtIZm5RYXR6MWRRa0hnN2tEQmM1ZXRsOEU1UXU2YXEtTlBzWWZaQVpaU1dyQ2REVmcxcUVRSnBaR1lLeWNQZlBhd3hXSGEyYVNhNVBCUzRRWllCN1lLQ0FtcjBySUxKa2k2azk2MlJNcjg1dzVTVzlxVWFQVi1hT3J3VlJzNHJDdUkwOTBPcW5PcVZicVhya0x6U01rYWhfb1FQLTdiVjNLcDQ?oc=5",
      "fuente": "Talla Politica",
      "hora": "13:14"
-    },
-    {
-     "titulo": "Gobierno de México brinda protección a 680 periodistas y fortalece las acciones para garantizar la libertad de expresión",
-     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTV5TmM5YXAzczNiYmhHT3JEX3oxdVBYMllxUmJsX1pObnBvQVlkemhhSk13RW5GVkpoNTZLUXdhSTkwbTA0elJfMnJjcVRmcFBNRENkalZqQ3dnZkxNa3dIZC1QSmlrdThoT0JLRnpfOHY0ZEhSYWx1R0ZQZzNVNm1xMjQ1aVBxWWdadV9IcWNqZzN2cVBqcW9rdkd1QXJuTjVwY0ZpQlZuRWN2b3g0WjhMV2FkQlhpdVVRVjNTdlBxVFV4eU9ZSXZmNmhBZVhadlJ1NkpPMkpoa3hqQS1hQ2VCU3hFRjg?oc=5",
-     "fuente": "Gob MX",
-     "hora": "16:56"
-    },
-    {
-     "titulo": "Suscriben Gobierno de México y presidentas municipales Decálogo por una Vida Libre de Violencias",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZmhkUzhKSnFiWl9xTWJGM0V1TzFqbkdYY1VCUkR4dnFwdUY4S1VsZEViRVEyRjZtMXFoaGVWRnRYdGdoNVZtRndYRWhDUHRrWlNJeXc4MTRfcFVNRnhjb0VNMGVneElpX0tEZDFYOGFoa1VVOTZlN1lCMzlhX3RyWkFUbmpfMFNTVTNTNUxmd1p1WmJaYkx1Wk9uTkVZUmNLTDJTU0VZYkVwU0hub2o0NmtPZmxleWZPbWtPb2NMVzYzUVJmZDE5cmlWMTVURUhUZWRPNWJGdHBhd9IB3wFBVV95cUxQVUpZekluenlHQThibkJMcUdIVk9keHB6bUZUZUxSMjF5Z3kwT2lGX2haM3UtZ0IzREFYS3RRTWw3cUlDUWZSY3VLMGdieGRETUdWdS1PZmtVdGQyNEo5eV9NZHRFNFp4Rmota1ZqaDhUQnUzZmxIQ1FyWlBfSWZXdHNRQWljZTNoNzNFNUk0VXQwYU5jdXQta2ttZXBCdlU3ZUtmTTBxa3pCc1NPZkRfY2JjenpvNUtUc2ZQNXZJWFh1V281QS04NnZ1b3RsYlJoc1lOTmpEZzVSVEZnV1lJ?oc=5",
-     "fuente": "El Economista",
-     "hora": "17:32"
     }
    ]
   },
@@ -218,10 +218,10 @@
      "hora": "02:00"
     },
     {
-     "titulo": "Inversión Extranjera Directa en máximos históricos: Economía",
-     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelpGQ3k4bVQ4eWw1bHN5bFhUVXJmOUNjbE5UNVR1SHc5T21GWW9kMTJNUmhSSThCb0trQ3diRlhYSGVOTEYzVVlfNzVMckIySmhFWm5RLUIyNTBpS2l6ODBweWVQWFZzQWpTeWRwMnpuazVheTY2VktnZDhmbkptcGwycWxMZw?oc=5",
-     "fuente": "Dinero, Negocios y Finanzas",
-     "hora": "02:00"
+     "titulo": "¿Mejoró la actividad económica? - NEWS IMEF - Liderazgo en finanzas y negocios",
+     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TSzU3WWZuZHVfc2xZckxQS2pXNjJQWVh4UC1IRTBXd1lRRW9Ob0FZUEl0MWdEUTdsUkJZalZmVFduby0xdklsUUt1Wk1BTDBvSVQzcmtMV05Ib05vdUxNTUlRZXBJZGhaVnhfNEZrcVM3TkctNzg4OXdIbw?oc=5",
+     "fuente": "Revista IMEF",
+     "hora": "12:31"
     }
    ]
   },
@@ -270,15 +270,15 @@
      "hora": "01:00"
     },
     {
-     "titulo": "La Colección de Arte de BBVA México llega al Festival Internacional Cervantino",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZk84QmRlQWFTamxQRlZ4NXU0SzNTUEhjZldrQ3Yyc1lncElmdDR1QXZCX0pYUjVoVlFYN2NxbnJYRTh3NEdCd2Y3RDA5WF9sRmtfeDl4Qk5XajFsV2s4SkNFenk0RF9hT2FZcHkxLXVVZWl1cGFHZ0FrTXFnU1FhalJqQVUxb1B4LXNUczNhNmRiMlpiS19weEpRU0N3YXptM0E0c0FpWlNjYV9KclQ0Ml83cGpId2ZwZDNGR1B4YUNZdnRNR25NWFdkMkQ0WDYyUWN5UQ?oc=5",
-     "fuente": "BBVA",
+     "titulo": "Arte y cultura toman el centro para preservar la memoria México-americana",
+     "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NbjVNamtOU0ktZTZPRTFqVjlUSE5wY1RnNzdieGg3NUFRUTZESlNLMHZzX2w4V3hlLWVXdktRelAtTWh5dmRsMWZic0VLYV9ubWZFRDV4c3ZLU3lnU05rTzhIU1BBbUFyS0kwM2pB?oc=5",
+     "fuente": "Peninsula 360 Press",
      "hora": "01:00"
     },
     {
-     "titulo": "Protestas en México contra el traslado a España de una valiosa colección con obras de Frida Kahlo",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWtfTXJjQWhpLVVuV1lJVWo5SHpLZDZwWFloLTFERTI3VHRCTGxsX0txNFNIMVRpLWJzUGtJd2FfWnFZQ3hCaWlISE9ITVg0SjhfZWxRYnRNR1NpQS1xeV9vbkFzR3l0c0NnX3VjbGt4R3d3RkljQWlNOUVrcU10NG13VzBEOUtaUGxueDNmSm5kSXZhbTJzeFV3?oc=5",
-     "fuente": "The New York Times",
+     "titulo": "La Colección de Arte de BBVA México llega al Festival Internacional Cervantino",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZk84QmRlQWFTamxQRlZ4NXU0SzNTUEhjZldrQ3Yyc1lncElmdDR1QXZCX0pYUjVoVlFYN2NxbnJYRTh3NEdCd2Y3RDA5WF9sRmtfeDl4Qk5XajFsV2s4SkNFenk0RF9hT2FZcHkxLXVVZWl1cGFHZ0FrTXFnU1FhalJqQVUxb1B4LXNUczNhNmRiMlpiS19weEpRU0N3YXptM0E0c0FpWlNjYV9KclQ0Ml83cGpId2ZwZDNGR1B4YUNZdnRNR25NWFdkMkQ0WDYyUWN5UQ?oc=5",
+     "fuente": "BBVA",
      "hora": "01:00"
     }
    ]
@@ -286,6 +286,12 @@
   "literatura": {
    "nombre": "Libros y literatura",
    "noticias": [
+    {
+     "titulo": "Escritores, editores y críticos eligieron sus libros del año: ‘Koljós’, de Emmanuel Carrère, el más votado",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbmtYVWZJSUVlWUc2NFNETVItTVppcXM4TEptNldkOXduZnVGM241ck1VOTVhUXpqamlrSEtaYURvb3MyeEZKRUFSTl93ZGN4RUF5OU5JV003X3pkakFkc3ZyVmNoazN2alQtUS1vOVBpVWVVRGkzNUJET1FXUGNrY0lkMzJhZWJGbzl3aVNkYjdjTXBmZEdEMUVSNXlSbGtYYWdWaGZ6RnBRam1xNkdHRGJHWng3cW04ZWFHSkdrcnZDZDVVUlluN0toeW1pMkdUXzF6NVlyRzHSAfMBQVVfeXFMUHlrc2FWQ0prNjROcVZtb3dsSHNQRkp1WXBlb0I0bjlDMnBvc2tWX1hfald4N29tcnpTX2lUeUZSYXdSTjNSQ2tWYVBwTE4tR0txUi1kUHY2NTI2ek5fY0dDLUMyOVI3NjhCN1NVZFRWN1NGV3ZaVXJ3NVQwdHVRWGRjMUtuQ29tc0FIUXRSSTFqX0ZJekJ6aF9LZkFPRWJSTzFlWFZxR081am5IakxPNnZ3M2UyZTI1dlo0cWw3RUNCbm1QXzVGckpPMjYwbHllQ09MSndQUDJzaThFcnM2SjRuYzlCOUk3SzRFNmJsTndUWFpz?oc=5",
+     "fuente": "Infobae",
+     "hora": "22:00"
+    },
     {
      "titulo": "LANZA SECRETARÍA DE CULTURA CAPITALINA “ESCRITORAS Y ESCRITORES DE MI BARRIO” PARA FOMENTAR LA LECTURA Y LA CREACIÓN LITERARIA",
      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBma1RRUDNJbnlXejZOdGtqNXVTSzdxYllyV0JZamhJUDdVd0ppclFVdmQwcHBPa1VLc0lYMlpaU1lLeU43NXhQdGNxaFo1NlFGc0RQZV9OdHNSSnd2Q1NwRnBITW5vb1k?oc=5",
@@ -303,12 +309,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeC1zQUNvS0FLYm9LNktlNjk1QWo2b0x6V0J1WWZic0FETFhfWHRXd0dVYjBEQWZSRnFGNDZVSkV6UGs0VXpXdWwydlZQUkNnXzVWZl9pTjQ5Z0tmOEpPU0xEUHdlNG5ONkdMRlhjTEUyRHZQemVMZGVXWlY0c2RSdEV0eExCQTBnVkVTZDN2QkhiY25BVlc5ck5sUkpkdVdkaS1oN28zMFk0RkZVOFloN3NZa0I4Q1JxdHV3SXBfXzNXNlpmbWZIN3E3azljY0tYOGxhR0JaVmVOYUNLeGd1aWdQYmI0Z2F1U0xyX1hkRjdIM0psUUQ1bzZfb9IBjwJBVV95cUxQQ2pMbDk2ZTlyOWc3VC1TYkN6RmlFRUZRXzl4X1kwSW15NXZ5VlNEbDVhWDZjbVhpQV96WEl4MTZjdlJITzlXQ1R3VWFab1kzQTdDd3ZqbFp3QkVhU01CblJ5aGk2d0hlX0d5MHVVWDZVTXpyRkRWZEx4S1ZsbHNyWFVMZTJKeHpMcFByNGpaLTZubkJGblFGeHlYNFF2Nm1RMFNyT1FhWGlZXzh6MUxfbVV5NTlWekx4Yk9uc2ZHaFAydDJzNzBFd00xUFdMWmhVa000Nm4xbTAxUWJ4WHNqY3FJaEVaa19FMkxRbVQ4eGxlWW1IRVJudlVQa2RVcmY5SUF0ZHpQOHNoRnBEN2VJ?oc=5",
      "fuente": "Diario AS",
      "hora": "02:00"
-    },
-    {
-     "titulo": "Olga Tokarczuk, la Nobel de Literatura que usa inteligencia artificial para sus libros: “A pesar de los temores, los escritores somos los más aptos para emplear la IA”",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPSnVuZUdrS01aRWdyRlhxVjQ5ZndnYzd1dEM2SWE2TXN4MUpobFMxajFGTnZfellmanhrbF9mbmhZTl80Mi0wQ2tfS1FxaTJxUDBnNHZ3LXlSdTFLS1A0alpPbkpaV0RNeTBYcVVremg2VjZWT0F0RlFJaThJTll0X2NzR3d1dkdyNE1aeWtiMDl6OTc4TEVRajlYMHlYdjNFaTNfS1huVlpyUjhYalh6SDhhUHFMYW15UFVPZ0hXOWRBc2k4dUVpbWozYmxmTm9OeGwwQk9vUEYzZTc1SEYtRTRTeVBsWTNsc3V0bnNJMzk3dXNrcGJZbUl5RFZhMWxYRnJBSXl0dmF6TkRtMHdEUThVeFZvdHg2WTd2MDd4bmw0aEp3OG9ZazRHRzhEVHpLQ3YtbTQ1YWzSAdMCQVVfeXFMUGh0bHhRWmR5bmNpUy0ta2NKSFBCQlZzRDgxQ0ZySXAzNHdPUmxaWlFGUzdEUTRwMEJhdzRydjc3bUxOMzZmTVlSeFkxT0RXWmdTczhaYmhYdUwzNFdjaVg3ZlpNMElvY1RvYjNYOU41SWFycnFrSXJjSlRVd0xtTWJ0R2JIV0xEZEI0VTZwdi13c0t5aXRSVVZiVmdfTFY4WlpmeFczUmVlVFJlY0Vpbmw1MS1pLWR0T1VZdlZfalhWUEgwNldwRFgydEJfcDYwU0FhcjBzSkZ0dEwzUGdFQlVEendIYzd6dlRsS0R6RUp3NndJM1ZBR3g4bnU2YXZuc3p5RHRvMkJVbVNfRHR2VXBXUDY0OGVxUUJzOVNybVlMUzR5cGpCV3ZsU2ZXcm1WaUxIcW9XZFpBcHB0cm5sUXhHczBWX1ZRMXBTRTJscXotVG5r?oc=5",
-     "fuente": "Infobae",
-     "hora": "01:00"
     }
    ]
   },
@@ -322,9 +322,9 @@
      "hora": "00:11"
     },
     {
-     "titulo": "Cuba y Estados Unidos aumentan la tensión: las noticias internacionales que marcaron la semana",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVEM4TzBpa0haSWN2SzZnTTg0NWgtQmhsN29DOF8zaWEwckhPNDdOV0lId2JYSm5YRERyRE9Qd1JVSzRUcFZQX01OMkttMWdEcGt0TzZNaFJsOUd6Nk85MmNrQmQ3MXBWUVozX0l2UTVISy1LSE94R1pZLTFwaTh3bHVJSy1NVGdxdDVJQk5iS3JWTHpWUmoxUTBRTlo1SklULTVBUThLRkdpSmFRSU1VVTVzdVJtcGwxVlFPQVRpbHhFVWpzM3k3ZkdpdUJ3Q0pVYVpsTWFB0gHbAUFVX3lxTFBvSDRGZ3dvcWJvNXppQkRmd0xMcmFJVUFwQjJmVGFLNHR0WjVsM2hrYjFsNHVCZUg3NUlXNWp6MjVNVFlqWHdwbTUtR1Z5bTNUVHFyeGlKM3VjREhOTE9xM1RFWDRMeHJhNzhUZWVFbGlLM1RUZzZQLWhKdDlEdTQ1bURkcE5Xb0V0Y1p5czJ4Smt6RENaTDAzZktFa0ZiSE9BWEt3NnhsT1FENXRBZEJsNWhuVTlaUzJfVXdaX1c5V3ZjdHhhaExmODU2WDgzMGQyanRGSzdwU0RVVQ?oc=5",
-     "fuente": "Revista Semana",
+     "titulo": "Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia",
+     "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2dXdSUmo1bFItZ21wVDc2MkdrZDRTVXJyV3YxeEV0RXZfRDcxbWZVT2c2endYMWd0eVlMbllXaTFKZko5WXZVUTFfRzEzSGVoNkZQa3lQRXhXRk810gFiQVVfeXFMTUtqMHo2eldnSWJ0ZExZQm5QSlBFOE5ZVkswM0x5WE9xWERKVVVUbzNnU2ptYUVvLXRSdHZqM25jYUVkenJlOGJzeGRKYlRQS1VNMDllZ0N0OFFhbk9EeXZnVkE?oc=5",
+     "fuente": "BBC",
      "hora": "23:30"
     },
     {
@@ -334,10 +334,10 @@
      "hora": "14:41"
     },
     {
-     "titulo": "Fallece a los 117 años Ethel Caterham, considerada la persona más longeva del mundo",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzJmSDFJT0FDR0ctZ0VXbXFta0FxR3hWcnlBeElObzdkYWJiWkZ3Q01zckpWR010aVUtc1dnT18tdWxZT3RDZWIzemg0TU03Q2VTRVU4bF9nZ084bHBGZFphVnQwNV9Kd3kyV2pJU0V6RzlxOWtIVjA5WUxtU01FWW40eTQwcmxyLUxlV1dHZ1pHbzhWcUxLQ0FwNWo4S2R4Y3R4c18xdzlrOFVfUnhsWFFVek0?oc=5",
-     "fuente": "gamavisión",
-     "hora": "15:21"
+     "titulo": "El 'eje de la malicia' y las últimas brasas de 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUXVXcGQ2Zk1sMHVpekthTC1hU2lEOEJTckJsQ09UdmRwckRLa241aHRPbllSMGhXbktqTUV5YkZiQ1g5RWJjV2pJcHRwN2ljYjc1TlFQWHRFY1J3eGpwLW14Z0pNc0RuRDZmSW5SMzNiRkpkZFNLOFpYY2RjTzR6TTA3Y9IBgwFBVV95cUxNQVVGNXVNeUFva0gwTVRYdTZXa1JZNTdiVVh3TTFVN3ZxT08zTi1oTE1GdWtlNV93NjJQUWZBMkdQS1pHZldGdlFLXzYzYnhuZG9hLUVKNWtJSWZGazBRNEg5WWVEOUtQdjljNDloMUFnSHdvNUxzWDZiakloR0FNUlg4Zw?oc=5",
+     "fuente": "El Mundo",
+     "hora": "01:50"
     }
    ]
   },
@@ -345,16 +345,16 @@
    "nombre": "Medio ambiente",
    "noticias": [
     {
-     "titulo": "Avanzan en Comisiones del Congreso CDMX reformas ambientales",
-     "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNa2pHVUlJUy1ZLWpESzA0azE4Y0ZJZXFQZUtwYnd4RmJvNUtZWEp2RHJWOGlEaUJfamZ0YVZwWVJKeGV1cVg2blpVTE4wOF80SGRVcHNmNmp1ZHhZazI5d0RmQjRrRWo4Q3A1bmRIa1N0S0J2Yk5mQ0djazg4b0tkM0huc3BYeHd5STNzUjdNdjlEUDVsNGlSNEFOZVJGVkE5TWdYY1kyM0ptWUZ2ajFzNWxPSzJ0a084WFNnaGh0Z3ZqZGIxTXktNV9qeENRT3BBbDlBSTVobTdjVWFqc1k1SEN1NzZqellqRmc4S3NSNHY1SXZWbzl5anFnc3NQazRPSUdZSE9TSVV4SVRydjl0ei1JcXNSeThLQllwa3lkMjF4OW_SAbcCQVVfeXFMTmN1UFR6TUpUdGtzODlHTThJbXFUTS1wTURHMkxnS1F6ak9MTUw4cTJ1Y0cwM0I2dWxxRG55OWJyVE42RkVoN0xraVkxZU1HLUk2R2NFX3dmbnZ6blRNei1rU2huWm1NVjZwWXBpZTJhWmQ3dk5vVGVlQ1pzd1ZlM1pWRHB3U1JZdnhCbzFIV1ZnZkpNTHRHVHM4Wkt6Z2pGU3czSlBaMUFHeGFWakV4aW5rRU5FcVJZbnlkNFNEVjVqaE9WN1dROGdDT0xwdTlsYnZ0R1dEYTFtaGhQTnVrbWY4eVhxQWJjdzZHZEtKd0RnV09MeFZXMEdBNGpXSVNZdW9tak9JWGlkNEYxUTY2M1RzMVVNbnkyRUhYNEhtN2pJSG84bVAyMFpPVzBNZUJfTmNzbG5XQnM?oc=5",
-     "fuente": "El Universal",
-     "hora": "14:32"
-    },
-    {
      "titulo": "Comunicación Social - Reunión de las Comisiones Unidas de Medio Ambiente, Recursos Naturales y Cambio Climático y de Estudios Legislativos",
      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQOEpOS09KY3RGa3NmZ3dsRmRZWHpzUzI4VnVJUG95X3NNYXppd3dmUlFlOWlFYmp6R1FSSnpSRTNvQnRtbnZsRmpfX2cxbGpNa2JDZWE4c0RXaE1wUmhGQ3BCRU1uamt0cmxYbFNkRl95eVluUGp5V3hsUUVZb1c1SjdZOEc1SDZ2SjJFTUxTdU1FSlFZblNMUnBVMDZwN2dkT3JoRzBqSWltUHR1ODRZSVFVQWhEUHRJS2Y5QWJTT3JhMFRHUFpoaF95UE1qZW1mZ2dNUWtzYzVVcXg0NDZadVBtbTJkT3VsWWVNd21FWXJMTV9OZXhUN3VvbzdFby1LTUVjVHJCTWYxMEhXZlE?oc=5",
      "fuente": "Senado de la Republica",
      "hora": "14:36"
+    },
+    {
+     "titulo": "Avanzan en Comisiones del Congreso CDMX reformas ambientales",
+     "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNa2pHVUlJUy1ZLWpESzA0azE4Y0ZJZXFQZUtwYnd4RmJvNUtZWEp2RHJWOGlEaUJfamZ0YVZwWVJKeGV1cVg2blpVTE4wOF80SGRVcHNmNmp1ZHhZazI5d0RmQjRrRWo4Q3A1bmRIa1N0S0J2Yk5mQ0djazg4b0tkM0huc3BYeHd5STNzUjdNdjlEUDVsNGlSNEFOZVJGVkE5TWdYY1kyM0ptWUZ2ajFzNWxPSzJ0a084WFNnaGh0Z3ZqZGIxTXktNV9qeENRT3BBbDlBSTVobTdjVWFqc1k1SEN1NzZqellqRmc4S3NSNHY1SXZWbzl5anFnc3NQazRPSUdZSE9TSVV4SVRydjl0ei1JcXNSeThLQllwa3lkMjF4OW_SAbcCQVVfeXFMTmN1UFR6TUpUdGtzODlHTThJbXFUTS1wTURHMkxnS1F6ak9MTUw4cTJ1Y0cwM0I2dWxxRG55OWJyVE42RkVoN0xraVkxZU1HLUk2R2NFX3dmbnZ6blRNei1rU2huWm1NVjZwWXBpZTJhWmQ3dk5vVGVlQ1pzd1ZlM1pWRHB3U1JZdnhCbzFIV1ZnZkpNTHRHVHM4Wkt6Z2pGU3czSlBaMUFHeGFWakV4aW5rRU5FcVJZbnlkNFNEVjVqaE9WN1dROGdDT0xwdTlsYnZ0R1dEYTFtaGhQTnVrbWY4eVhxQWJjdzZHZEtKd0RnV09MeFZXMEdBNGpXSVNZdW9tak9JWGlkNEYxUTY2M1RzMVVNbnkyRUhYNEhtN2pJSG84bVAyMFpPVzBNZUJfTmNzbG5XQnM?oc=5",
+     "fuente": "El Universal",
+     "hora": "14:32"
     },
     {
      "titulo": "Vox presiona para retrasar la reforma del sistema que penaliza el CO₂ y anticipa el cambio de bando de España en las políticas climáticas",
@@ -374,16 +374,16 @@
    "nombre": "Deportes",
    "noticias": [
     {
-     "titulo": "Liga BBVA MX: ¿Por qué el Apertura 2026 se juega al final del año y el Clausura 2027 al principio?",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUlRlclhRZkthb1lKRm5ieU9EWlpma3IyLTVfMFoxaXNqR0hITTRlUjlwT2FNdWg2dFhVbjVQOWJMdWRhczd3SFNwOGdNaC1iaDNteUZmWlBaR0ZhdzZUTm92WTZDeVFCRW9NOVNrazhJWGYxUkZQcnhiUk5TQ3h2NUgxdUZwdHliSk9WTG5nQkJkWVBINWV3WHVWLUpyVllVS291SDB6MGlDYUpiMGtiNHYwaVN0U0VyN0l6OVAwMzdpWEtpbm9talltY3hfeEE4emc?oc=5",
-     "fuente": "TV Azteca",
-     "hora": "13:14"
+     "titulo": "¿Cruz Azul regresa al Ciudad de los Deportes? El estadio se despide de los colores del América",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWmd5em9za1NVME9oNENHeU5Oa2NLRUI4My1rTXhYWlNBTU1XeEFrYTYweW00ZWRyRlhMb1ZiVTFLUHduMnR3c1JtaEVNWWxOQXRyTG02ZldGbUg4enVHNWNwT3VMRno3TFRBc0twYVQtSWcwT2g3eGZiMnRYX25welVKWHdSczdqY0xQU0JoMTItTkVBWnpxSHBNM1BzdUdQalNTeTUxN3JQWkN0RUhWWnQ5SjY2NHRTTG5KdHNn0gG-AUFVX3lxTE52SzlvQ2RzNTBldGhOb0hBSmtLMUtqOXJMeHhadEc2MFNsQjRzVy1IZTNMR1U0Tzh3aFA0dU1NcVBfQV85SExaQVRQSU5JR2NzenRmbVlwRVhJaWFLeGk3Mm42Y2duNElKWTNVQ3ZLbXBocEpWSF9xUXFRWFJScWtraFZaaFUtd01fSGFYdjRlbE9CRjQ0a2NMRUNYb25DR0xqMkxGNnhadTZ2VUVUSmhLeWxTb1hnLVRVRWpHSUE?oc=5",
+     "fuente": "MARCA",
+     "hora": "12:09"
     },
     {
-     "titulo": "Selección Mexicana Jugará Amistoso en Querétaro: Fecha para el Partido vs Uruguay",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUHRZWDVxdzZ4NDI0cGVkS1ByNUU3a3k3VFJHQnlhY0NXbEZRVHVpMzJvcDQ3RnNON1dSb1lPUlVSM21EXzBsX3FyYlVWZHRWS2puajlnR0xieUVCZlBKYi1WZkd6c3hoLWdXY3kzMm1UZkFsS01DSnlLSXcwSjdKRVZELTdCNVUteVFrbUludndWaGIwajVoQWlqajJIdEZiTFVIV21OSnhpYnE1NThGT2tPSFM?oc=5",
-     "fuente": "N+",
-     "hora": "14:28"
+     "titulo": "La final de la Liga Mx, ejemplo de exclusión digital: Chivas-Cruz Azul, la final que será para unos cuantos",
+     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQWVBZ2tZTzItTzJWUndlUzhEZFVQZVVRdldYRDEtTHhNUC1QVlVCZDBrY2swZHlHdTljdERUeEVvLXAyR1VuLVBmMy04NEprZndHTGZRbDJKS3NTMzVndU5CSWZYREwyZC1TbGE0UEFod3h2MmVSUEpqM0EwbUtyX0FDNHdKSzk3UkptWjNteTI1aTJYNURJcV9sVjdpUVZMN2I0bmwxbmhzYmhkbTRJemhnNFVXWThWOXp6UzAtbVI2am5xMVpWWnZ2OHhVYkQtYktOamJ4MUpxR0o5b1o5MDE3Z19UeDJCSWYyTmFqMA?oc=5",
+     "fuente": "La Jornada",
+     "hora": "08:37"
     },
     {
      "titulo": "Así nació el amor de Willer Ditta por el futbol: “Mi papá me llevó a una escuelita y ahí empezó el gusto”",
@@ -392,10 +392,10 @@
      "hora": "22:05"
     },
     {
-     "titulo": "¿Hugo Camberos se perderá la final de Chivas vs. Cruz Azul? Esto dice el reglamento de la Liga MX",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaDc3bkRHc2Nvd1VsN05lWmJreG1MMG1OZzNrZXQyRUR1UGZnM3JweXEzZXNIWWZVVmVYc1JzQVlDbEpJTXVDUVJPLThIc1J3V3pCQzZmS0VYNlowbV9MeV9RMWJqeXdnUDBSVFBybHdYY3FwT2JVSHl0Ujh2VUdRdUtXMndxamJjYXZSRUtaY1RBekF2RmVEbGZqUDFuY1pXMGZHRTVWYnZmYUpObGVwMTdWUUpTSkdhR2tKdnJGdW8weTNrZHFhY28wQWNnbWpFeXNXSWYwU2dKRDZnUy1jeQ?oc=5",
-     "fuente": "El Financiero",
-     "hora": "20:10"
+     "titulo": "¿Y el futbol del pueblo? Televisa critica a Amazon, pero deja al Toluca sin TV abierta",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnY0UDVfeWhmaW9IRVRHd09PbEdaWUE4VXZFcnQ1X09QSmg2S2xoOEE5X2NlUlg5bHpMMDJDWWU2WjExQ1pqOEFodW5CYmEwZ3J2V1FFbjVleFhnTmwzaFVUMU1nUUVMbTVTY0pFRl9kT2syQnZGY0hiVl8zUktDSEtVVlpxYXczbVRmR0gwZWVIY2wzb0dQQQ?oc=5",
+     "fuente": "Grupo Animal",
+     "hora": "13:08"
     }
    ]
   },
@@ -403,22 +403,22 @@
    "nombre": "Videojuegos",
    "noticias": [
     {
-     "titulo": "Día del Gamer 2026: México lidera el mercado de videojuegos en Latinoamérica y la IA cambia las reglas",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVlpldjQtSDJobmkwTE9HUnBGcFM4R3M5Q1RaaTA0d3MtX3pJcFFaaTk4STc4a2k4RFRVWHpFTTR3OHNOSC1UUVpRdHE4a1RNR0lhaFJjZ2VjMnpxX1VUai1uY0IyZWc2TlE3ZHR3cDMwVExodjJVaXZTVUdfRWZyY2VhV2ZYWHVza2gySFFsa0hLUVVjRDhpYmRiam5pNjRXejMyUE1GcVdfcS1pajd3SGhUbVJETExRQ0R3Z3ZjbXdOek9pWUdjXzJlcnd4NWlBRUZkV1RFNHBYSknSAeABQVVfeXFMUDRJWFB1aHRRSnVUQl9CLXIzMmlRMkk0NWgwX2pzSDd0bVBzWFpzZkFKYzNJako0LTUtTWZ1WlBjU01MTHJvTFZ1Q3dvOWtiTkRmMWlYOUpBY2d6TDhkTVAwZ1hleXBjS0FxdUZ3UGxPWVFpY1U4a3BlUlFNWi05ZmdWSkZxM3VfLVRwSTh0UG5CdWdZZElJY0RLaGRRUG9YOVhJbGNxeDFpMHJ1Q0ZxY0Z3Njc3MGNPejZNdFZESm9NZWpmN055aFFPN0NBMFBPTUpsWmVyekdjaVJvSUxkZEY?oc=5",
-     "fuente": "El Economista",
-     "hora": "01:00"
-    },
-    {
-     "titulo": "Los videojuegos han muerto: esta ya no es la industria del gaming con la que crecimos",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGx2VTVnTlBQZ01IcjYxMndJNTVyLW9CRDBNLXlzb1FBUFNhdVRZT0Rxc1AwckszQjdwZlgtWkxwNGIzbHB1TmJNd3NLbktjLXdla0Z5aGdnaDFxT2dpd3ltWWZ0NE1KNVc3dnNVM00wYlo5dW52XzMwVjJpdnJfaDdGWVEzN0JWcVdhYXdKc3YyYTE3SExhdDFSRm_SAaIBQVVfeXFMTmtSY2ROSE0tSHNEMENQV2MzN1RxcjE2OVJRRGJraUtvWUxoZzhHUW5HM3Y0enYwNTV3NlpFV05CQUl4NGpySVZ1U0JhQzBBSXdxX0daYnlyOTdzamx0dmVPNVNZb2ZUQ2NfaHVLWHlLYmlzM1FpUl9EZkxES3NVNDJoc0NUQlo4dGRrOHB5VDdDTVp5TlpJelZwOFEtMXQzVnRB?oc=5",
-     "fuente": "3DJuegos México",
-     "hora": "01:00"
+     "titulo": "En medio de la locura por GTA 6, la industria nacional celebró a los desarrolladores chilenos de videojuegos",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWmRIOVRhTVJYZFJtd2c2Wl9TeTRadUVZTVc1TW1ncFNyNThpYjdpUTFONG8yV2tZbGlKVllnT1lhYjZmVjIyZlFOc1d4aTN1cTN1OE5FS0pfSUlYX2liOWZ6VjlNZUJWbFBTaGlialFfS3VfWlZLeGV4T3M2dThoam8zQjdjdWJHN1ZBajVFUV9Gd2E2amxGRjRpQ1Vaem1LWkhERUV0dzRyNDVkd0V5Rzd0a1E5TEhUV0l0YTloTEgyOHBfQTQyLXo5bjZsWjNHYUlhX1dR?oc=5",
+     "fuente": "Tarreo Gamer",
+     "hora": "02:00"
     },
     {
      "titulo": "El boom del videojuego chino: cómo la industria ha pasado del mobile gaming a reinar en consolas y en Steam",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXpkay1UUUM2QlBJSEJpS0FBQ1RwQ0RJNklzZHhBbFlGYTIxMDZCSlppT0NSN3djY0JPbG1tWDhONzAzcGlyVll2R2FlbEhRdDFwZmI1U2w5Y1VyM25lSHlWT0R4Si00dGMyWjFGNndCdG5la01BcWN4Y0szaS1ubDFnWktBTXNuc3JEaHJrMjZRUm9neEswbmFqWUJ0U3kzZ3RPRTFuU09zby1qQjhWU2F5OVI1WklWejVUdlFuUmpNUm8wWXpVYmpMQQ?oc=5",
      "fuente": "Blogthinkbig.com",
      "hora": "11:05"
+    },
+    {
+     "titulo": "Día del Gamer 2026: México lidera el mercado de videojuegos en Latinoamérica y la IA cambia las reglas",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVlpldjQtSDJobmkwTE9HUnBGcFM4R3M5Q1RaaTA0d3MtX3pJcFFaaTk4STc4a2k4RFRVWHpFTTR3OHNOSC1UUVpRdHE4a1RNR0lhaFJjZ2VjMnpxX1VUai1uY0IyZWc2TlE3ZHR3cDMwVExodjJVaXZTVUdfRWZyY2VhV2ZYWHVza2gySFFsa0hLUVVjRDhpYmRiam5pNjRXejMyUE1GcVdfcS1pajd3SGhUbVJETExRQ0R3Z3ZjbXdOek9pWUdjXzJlcnd4NWlBRUZkV1RFNHBYSknSAeABQVVfeXFMUDRJWFB1aHRRSnVUQl9CLXIzMmlRMkk0NWgwX2pzSDd0bVBzWFpzZkFKYzNJako0LTUtTWZ1WlBjU01MTHJvTFZ1Q3dvOWtiTkRmMWlYOUpBY2d6TDhkTVAwZ1hleXBjS0FxdUZ3UGxPWVFpY1U4a3BlUlFNWi05ZmdWSkZxM3VfLVRwSTh0UG5CdWdZZElJY0RLaGRRUG9YOVhJbGNxeDFpMHJ1Q0ZxY0Z3Njc3MGNPejZNdFZESm9NZWpmN055aFFPN0NBMFBPTUpsWmVyekdjaVJvSUxkZEY?oc=5",
+     "fuente": "El Economista",
+     "hora": "01:00"
     },
     {
      "titulo": "Día Mundial del Gamer: ¿Por qué se festeja este 29 de agosto?; conoce el origen de esta celebración",
@@ -444,16 +444,16 @@
      "hora": "02:00"
     },
     {
-     "titulo": "Día de Santa Catalina de Siena: la oración para tener su guía y protección este miércoles",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX3FfZERlZEZsTnZMSEhwZ21hcFRsT1RaUEJOVkxJcTRHcEZLTFV1a2tINlJlV1piTlU2V3ZoSjE3ZWNQSF9EaHpGM3ZjcjZHTjl0cVlDT3VHOV8xMV81cXpHdWJoU1NTNlFCYkYya3p0X0tnWDJIV2pPNWw2TXZ2V0UtTWlTVkNVenJlRzhiMUtQMTd1a3NEMVNoWnNKTDNYNWZMZF9Gc1RzZnR4R2dqbTR0SFUwNnBKS3l4akk0QWJKLURaLXdFdFFQdV9fLThlbkHSAewBQVVfeXFMTVRaTWpDR1NrOUxIMkV5OW1LdWtYMVJMOEdxRjdiWWtWM3A4VGVWa0pXWEJjWkxFMkJCVjAwMXFCZ1lsSzV4V1ZVU3JCVXp0U043d0ZCbmR0UFl1YjN0MVBjMnRnMHdiZHhoZW9TQU93eTZydldzdnozamNaZkpZVEc5aUQxeUdtc3lwaXI0RnNnMTlYOUZjUm05YmlmT2REODBkSTRnMUJpcTRPdm94dno1a29QQ0w1MXQ3TFFySzYwMXJ6X2NBNDdLcEZ6dHk4d0pzNURQS3hObG5Zdjl0bTh4OEJiT21nNU4xSzE?oc=5",
-     "fuente": "El Cronista",
+     "titulo": "Turismo religioso en México: una experiencia que atrae a todos",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQblpDaEdZNUl6cWdib0xEbnBBTndDQ3JMTUFsTnlESjE3X2RHRDVGTWZxSVRFV1V5WVk2bm9UM3NRUGFSMXdPaHJlYkt0SnFTUm9CRGdXWnhvUjZTdzdMWTU0aXZqMDg1a0N6enlBMmJ1OXhETndXWURMaWVLd2NUVTZ4SVFKeU5EdllrN1lmeWo1VFNCWC03TnEzVTFnQTlkcE1Qdlh4Zw?oc=5",
+     "fuente": "UNAM Global",
      "hora": "01:00"
     },
     {
-     "titulo": "¿Qué santo se celebra hoy 30 de marzo? Santoral de la iglesia católica y evangelio del día",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORVAwZTFyUkNjZXZzLXlMNmpiemU5eG9sZU15SU9teVFvUE1iOUpZelBqV3JEQm44VFl5eDFjYnYtLXdxOWMzXzRWbmJ1ZzV0TDdWT3RUc2NVSDZDNWl5emV4UHNuNFhjWGZ2eXJIMnVRT0JJbjhyeGd6SF94VmtwNFQzc2pyOF9qS09KUEp6UWxMS1JMX09VYWRuZFhDTHpqdm9COUU0aF9zVU5vZUNIY1Jkc2Q0eksweFA3c25qN3dwa3VFWGplb05GWGRJZml1Sm1VNGQtRWlrZmFRQTEwQW5QbjdKcXhf0gHuAUFVX3lxTE9YYm1qczAwSnVLWi1VZk1aTV9hTEVLZXV2TU5ROVIzVFN3WC1jelE5RFhjWXVldEZOb0lNV0hxTmdGVjlkNWVndU90a0VOQVRmcGNFZjQ2MGY0T0VCNWVFLUlILWV0VU40MzBpWDNTVE51MGNKRVZBTFdSOHNBR0hlOUVDb1RRb0kteTZ1QU1ZMnZUMFkydTB2YVkxMERSS0tBRzZ2Wjd4cFpVRTNPM29seV9fMzBEUXEwQ1VVSEVjWnlmbnR5QnpWcW1wM01wS0FkWm9VcE5sTHNrSGtSaVRoU0o5c0dqci0xb01SRWc?oc=5",
-     "fuente": "Reporte Indigo",
-     "hora": "01:00"
+     "titulo": "‘Lux’, de Rosalía, religión y lenguas. Ëëp",
+     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY05lQXlUYXBwbzY0bE1VclBtYlEtTlRBeWtVdnVPT3FfbHc5Y1FRMDdITkZRRElvV3ZTODJKRUwxVGs3YnJSd1lob2M4Z3dIczN2ZlZMWXNGNEVRc0hrQVBVaVFlVXZOS2kwYWhHcUtGbWRhdUdrUlVUX1hpVTRlYnptVVB1ZUtxUThNQ2ZBbEPSAaQBQVVfeXFMTVd1SlA2RlVESFM1VDc2Z0JLZzVwRUx2SXRVanFGcXB6RjE4ZXFneFpMQVRrMk13SE9UQnFNMUZEOUtzSFNldGxlcnFBMGJ6OXFxZ3UyNW05a2l5M24xTTZXQ3RWY0RsTm9MSkUxc0xmaEFQd05jeThOdlg3THpieWpySC02X3MtWUE4QzV0TGxlRW5nSGxodkdtTHVsa29TS3FQTmU?oc=5",
+     "fuente": "EL PAÍS",
+     "hora": "02:00"
     }
    ]
   },
@@ -467,16 +467,16 @@
      "hora": "01:00"
     },
     {
-     "titulo": "La Estrategia Nacional de Seguridad y la justicia funcionan: en 22 meses, los homicidios dolosos disminuyeron 51%: presidenta",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSHM3TFJnVjlzZWxRYVltNEZQelRPMlBPbnV5LU1OdEpJbUZvQXJpR1ExWEo0NnZ5ZktJSXVFeUhFUWt1YnJuUHZKdmFoS0p0Ym9DaDdnLTF0T1RhSmt4SlRTeXdha0RraWZJTzc0WTJFNHZPMUdkSTZtZUJmbnVKNTdCb1VXVE9LekJlczF3clUwZzhfN0ItVUJYWDFxMGNZb3NibmlDd0hUM2F6eWVWelF5cU14R0RRQ0NfSzZoRG8xcC1zMjVsbFpIRVNVelVELVE1YUZoUlVWOEJTbDZPdW1PMEtQN3FzaHZkejBkVjY?oc=5",
-     "fuente": "Gob MX",
-     "hora": "11:15"
-    },
-    {
      "titulo": "25N: ONGs denuncian impunidad y falta de acceso a la justicia para las mujeres en México",
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbFpLZVBKQzlfaE1WQVdzY1czVTJLNWhwZ0s1Ylhxb3hRN19oRUxUNG9oYmlBc3htQkdiNHd6MEg0MjBZaXNqT1JKSHM4ZUdfZ1dNNEtBRk9rZFVRMVU1b2luVkY1WmowaXo5MnZOQTBKRnRTUkgzekxkUDk4YjBaWTJqZEV4VTh6VmdzS2RsdjRvd1BZWWhnU3RDRDNxY3hCT1dVam1aVnljM1NpU2wtY0tyV1ZQbkVabWx5WXZVaWJqS1d5d05uTHVCalpBdi1Ld1lkSHlCNDVWQQ?oc=5",
      "fuente": "La Jornada",
      "hora": "02:00"
+    },
+    {
+     "titulo": "La Estrategia Nacional de Seguridad y la justicia funcionan: en 22 meses, los homicidios dolosos disminuyeron 51%: presidenta",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSHM3TFJnVjlzZWxRYVltNEZQelRPMlBPbnV5LU1OdEpJbUZvQXJpR1ExWEo0NnZ5ZktJSXVFeUhFUWt1YnJuUHZKdmFoS0p0Ym9DaDdnLTF0T1RhSmt4SlRTeXdha0RraWZJTzc0WTJFNHZPMUdkSTZtZUJmbnVKNTdCb1VXVE9LekJlczF3clUwZzhfN0ItVUJYWDFxMGNZb3NibmlDd0hUM2F6eWVWelF5cU14R0RRQ0NfSzZoRG8xcC1zMjVsbFpIRVNVelVELVE1YUZoUlVWOEJTbDZPdW1PMEtQN3FzaHZkejBkVjY?oc=5",
+     "fuente": "Gob MX",
+     "hora": "11:15"
     },
     {
      "titulo": "La caja negra de la seguridad y la justicia",
