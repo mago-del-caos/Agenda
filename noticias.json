@@ -1,12 +1,6 @@
 {
- "actualizado": "2026-12-29 16:36",
+ "actualizado": "2026-12-29 21:18",
  "portada": [
-  {
-   "titulo": "Responde Cuba a ataque de EU: aquí nadie se rinde, dice Díaz-Canel",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm5zdFJSNGxwbE9UZko5QVFYNHBEN25OcHl3UktBRlZ6cDFyRWNjdDdBUmFuNmhzWFJMTl9QTmUyMFdad3FGXzM2d0VXSksxcEgxTW5lbnYyb01VbklRWEZzUDFqelhhOXdUc3RFVDZxTkMzemRuemtpM1dQeFdjZkxwUWtZU1BWYkJTYXQyMTNTanRTMndoLWp1cjBoS2gwcTVUNVVnNTBLZw?oc=5",
-   "fuente": "El Universal",
-   "hora": "07:10"
-  },
   {
    "titulo": "Díaz-Canel reconoce solidaridad de Sheinbaum tras ataque de EU a Cuba: ‘Agradecí el respaldo de México’",
    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTDVLclBKTnl1OGlFaDZsV0lUN2xCR25mREE5Rk9OcFdyZ1FUYkV5VGktUUZxYzY4SGd0VUVCb1cxeDNuNjhNUUozUnYyeUtSZnpaMkpvdlVTN1MyU3dfRlEwV0hWWnRsTVFsR2dEMHpxVGNjNklhcmJad1BDenhlOGJ4bDhWdXBhYnpHdGlZTkpIbnNVSnNMTGIwOWdtRWNBeVdTcFBnTER4bUpQM1duUmVCRUd4cGFZaFI4QTJ0dFc0dUhHVXZoYnV2Vm0zdG9xbmVMSnZFV3A3ajFBbHl4aC1pUng?oc=5",
@@ -14,40 +8,46 @@
    "hora": "07:51"
   },
   {
-   "titulo": "Ejecutaron a familia en Mazatlán, entre ellos una niña de 10 años",
-   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUMzSDd5Nzc4OGtrYmNzcS1IT3VLYUktbnFpb1VmMnI2VW9iYUsyYjMwNEszdjhzVWFsZlhYZ3RTUHdJYk1nZmRVUks5N1dGb2Vqemtlc0VIeFQyLUtNVXVjYzhZajBIOGN0S2NrNGFaQWJUbHVOUGxJYkR4NU1QMkRR?oc=5",
-   "fuente": "Tiempo La Noticia Digital",
-   "hora": "14:51"
+   "titulo": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGRFVXo4U3BHSFotVXYxVHhMMHktdVBJUkZBTVkyTk1YVXIyemJMTGRFM0plMF9FYTF1QkV6N0ktQzlSX2VEYldlYldPeDF5YmJhVUhVd2ZfZnRKbDlaSWxxVzZCOXdNWVQ3bE9jcjVKWnAxVWpyLXlCYUI4TXFCOWtKcmZ0UE96VmNWWXI2RXBFUWhjbGhLVkF3UlQxMy1LZWVobVdwSdIBpwFBVV95cUxQdVc0UUw1OHFXTHhoeGZUSHo5VS16eEJ5cXVjSGRDZlFYRFRZOF9jbUEwN3FWbkF1c1llNXQ3dTVVcm1JTnpuT2RLRld5QkNyN1V5LUJaMDAtMmNOM2hnemJYZEtmUEI2WEF2YmhBWDhvSXUzNDE0UE1ESFI4U2F0UEYtSUZOa0NkRG51dnBRTW4xY0dqTno2RnFiVUVyWmx1LTdiWGduSQ?oc=5",
+   "fuente": "DW.com",
+   "hora": "16:38"
   },
   {
-   "titulo": "Más estricto el SAT para devoluciones; deberán comprobar operaciones🎦",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGgtODZFMXJEejIyV2J2QlJhZDNNb2U5VXhPYnBXbDI4M0kyRXNHbmlEcGhqcG81U1NYT1AyNDIxZndpUDFXenRGR29FdExhSVpZUDdHWmVSX0JwNHhkaHExMzkwQXZIaERQMTBuZTZQQ2M2dEx1TG1fV1BGUWJPSmNQT2NEcmFSbTQtZkpWVWk2WEF3cFlXN0EzbnpFcTlqeVluSHk0QW9OYVpEb05n?oc=5",
-   "fuente": "Tiempo La Noticia Digital",
-   "hora": "08:02"
+   "titulo": "Air Europa y Air China cancelan sus vuelos Madrid-La Habana",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNU9PdmUtR3FlNFIzendZb1dmd0Z2OFhzWFR3Z1pKSllzSmhHTm9DeWRmRWxjejFZWUVuQUhaMmRkdnlyZHBkU2NGSHg2em9rZVZZdmM2dzE0R2liWEFnZjVzMWctVmpQZHJnRktHOEx3eVpQd2RFNDdzdzd6N2RBcEpSelBkV3c5dk9lX09PSXZFOFdHU09GdnY5dF9rcXNkSXhSNGg0cDVmUG0tU0lj?oc=5",
+   "fuente": "La Jornada",
+   "hora": "10:33"
   },
   {
-   "titulo": "Morena convoca a movilización nacional en defensa de Cuba",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONzdIdGp1b3pXRzFHVVhDd2xHX3c3cjJhMl9jczZ5ZkdXMkJzcmpCOE1ZTGVNbm8wdklxeHlzenk0a0hZc1IxZ09nNFJTaDNra0JnZ0xVUDNDWGNsb3FiUXpRd2tEbnd6V01VdUpzdlpFdDM2WkN6dTc4cTNIal82ZXNQSkt6YzFXUkd6LWx3aGRmbFZhU1E2cXJnakNtV2s5SWlIbU5XcnRCcjk1YUR3MnJSOVBkSC0taUJidWhxRGtwTzRvVlk00gHbAUFVX3lxTE9FLUNwZ3NNM2c2VGlVSUNtZUMwencxc3dUdkpMQkxydEFyQnFYWU04UzNmeF9TcVppR0dXQ0pLcU9TVTZVbVd1eWMxTnE2WVdEUnhzQld3eldlenBYb2lpVmV4eXRQMHQ2Z0FPYmxBNFVxRlNkaXdWY3B0TnlfbURWM2VDSmttMXRRZXhUaDAxQWxxc2lwR2NQUHoySnZ4M3RUSVJ3MEpiU243b09jSzVWRkhDTC1rd09hbnpOSnBxWGpQMmhLVVdING1iczd3UE55T3prRjNHclZvaw?oc=5",
+   "titulo": "Hija de Fidel Castro respalda presión de EU contra Cuba",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMlBwU3UwV2s2dVdBU3N4OTNwVGtnN1hQTjc3X2FQZEU4RTBsNXU3SUtkY2dTa2RZUXp0d0JzdFdUVjQ3dlRLM1VfNGtyRElKZ2s1RGxSYk8tb1ZIb3NsRjYtSVBPblJVRktVeTZCTTRXeDZyRWZHb25OX2V4YkhaT3N6QTVoa3dfY01qei0yNmJnRXBENG9SRDRpaUFZMmhVcmN0ejlfdVhINzZHNFJ2aGNBWVhybElOSkpUdWlfVm01b1BTaXlHVTllT1XSAeABQVVfeXFMTkJ6U0pGU1NMeTk3d3kyanNSX0ZNVXFuZ2hORHNPTWNmZzNFOXVFczhjS25HRlpnaVJwdmVVNTljS0YwT3ZwVTZiYkdCNldNQXFpb2tseUJ2c2p0SDRnZmZ1Nnl3dDBSQWZWX1h5bFdWV25rdm1pOVFLNGU0ZnM1MGk2VmdqUjdlTGVYZDRuT2pRaEFSMHUtRUJyQmJmV0c3dFVEWk8zV3lHbHprdVEyRGNTNUk2ZVp3ZkY5eS1hUHVHWU9TZzJfanhFRmpLN0dpU0pOYXJySkk4UDZpZi1qU0U?oc=5",
    "fuente": "El Universal",
-   "hora": "12:32"
+   "hora": "13:12"
   },
   {
-   "titulo": "Conoce a Max, el nuevo cachorro chow chow que le regalaron al papa León XIV",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObzltY1hBdUNEbm5Oa1M4SUU1NXFobjIzTTRZeVdUbk80TkMzelNmU3FRWmRsMElIVXQ1YjZvLXlid0l1T3o0RmgwVERQRnlHQ05wRmRWRDRreDBjWVI5QlU2Z3J2SWpabENRZGd3eEswSUVxamVqRkR1RGVnMWVhNVZOaw?oc=5",
+   "titulo": "Asesinan a cuatro integrantes de una familia en Santa Fe, Mazatlán; hay dos niñas entre las víctimas",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZGZuWDNObEI4Y1JTakhTb2duVVpCTUk3Y3VuV2N3VkJLZ2pHUnhaWVE2MDFCWlcxbXJndVY5LVNEZm9DQ3ZQaW0tbFJOOEo3cnJPSVBmakR2RjdWeG5xVU9wamhRS3FSOTZwX2ViUDZKdmhLU1EwMDluSTlOS25pb2JVRGNpcjhvcXBrWmdyX1JjYnZpMFlRWnJvalBYZU9XMWpIYmItVWQtUmdycEFDQTlQbW9ROUcwYTlIV3NSWkZiOHRTUkNWa0thWS1aRnRBcHZia3NUWHBwSGhrc0swT3hkSWpUZXBmd2IwN1B2MWJ1Um8?oc=5",
+   "fuente": "Debate",
+   "hora": "14:07"
+  },
+  {
+   "titulo": "Trump invitó a sus aliados de América Latina a una cena en Florida. Solo algunos viajaron",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkNuRnFzOTRLWVpRakVaa0tQRGdXNzRhaDRZekN2Mkg0STUyY2Q2cHVzRFdvZmJGTkJGRTZKaEU3MzV0b1VpYk03Zl9DVEJfQWJ5MXFLZGNTOVJ6U1R1UVNTZVhWVzZFdGVBRDBUckRUUXV3MDdfOFVMTENtQ1hjM0JWSjIxWnFId0RFa3JIdTlBUmx1bmRNUQ?oc=5",
    "fuente": "CNN en Español",
-   "hora": "10:16"
+   "hora": "11:53"
+  },
+  {
+   "titulo": "ÙLTIMOS CARTONES",
+   "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02b1oyV1pzUTlEY0pIZlVwY0lHZXdVRDVBUXJ6V0UxaGdOOUdNM0g2UUlQTk1sTktNeU9uNFp0Y29aNnpZOG5yLXhiNmVBdklsMjhyeld3cHZ3V2E1eDB0djB4Z3ZjSHRpVHVLbA?oc=5",
+   "fuente": "El Sol de México",
+   "hora": "16:55"
   },
   {
    "titulo": "IMSS ya concretó contratación y basificación de médicos y otros trabajadores; se prevén más plazas",
    "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZmZxUXhtTGJ3cFg2NVVFQ3FKVWtfdXZWczYyM21hZVYxSFlDUVF6S2tpMXI1TmwwZVM2VjJMQ182OTlPVzVhMDlzSjdRLWhHTmdNUXRvTTRQRW11NkN4SXRIVThWaWdwOElzYUpablJIM05vb3R3M0toNVpTaVVnbG9lc2E3WGJSeE9xdDVsd0k5cUFpUmJRSUFRNFVtUXEzR0c3UmpKZ0JJSmZWRmxJY2pDMXZHcVVPMjZ4TDZReDlxcGN0aFA2UmVGYkd5QzlRUTV6S29VaVM5X3UtREFjZklLMTNsMkpld3RSX3ppSG5DamswaVRVcXRaU3FUNlFoaWlr?oc=5",
    "fuente": "La Jornada",
    "hora": "08:18"
-  },
-  {
-   "titulo": "Nuevo apoyo de Bienestar sin importar si tienes IMSS o ISSSTE inicia el 1 de enero 2027: requisitos y cómo registrarse",
-   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbzR5bDk2SHQzMjdtd2puMldxNU5QRjF6c2VEMWpfZEpjZXI4UEJkUm1HVkRWZlAyaGlfVGNXcXB5UThRNkk4a29kdDlXRGY0eUx4dVJHd2l2cTljVUhnYmdiOEg3eWNLU1M4R2pibzNjVnJSVllmV0JIcW43Mmg0WUpiYU5uaU1saWdWc3cyeGVLUDJDV2hOeE9zSmVXQ2YwajlPX0VCa0xqZzlodzExdGp6MkZVY3V1bF9IMVpmNGpHM1FKZUlFZEV6UERvWTlKZHlURG1NaDdycFU3ZmstdXVDamlJYjFhM0tEbVNfWkpkRTlza3k5dTJR0gH_AUFVX3lxTE9lRFpSdzVwOHZ5WmE5OHI4ZW5Qd3NOQnl1VjdRTDlObUZUUDIxWkxNamh3Z3hpUDZfejV4NjI2TEEtQjYwWEZPLW5GX09IVGlzS1lmRlFmVGpodjNxQVh2Y0UwVG1Ibk9NU3ZTQnVKQmZZcnRTU2lXWHNvOTJOU3VMWHI5b05fYnB1WjctS2pYVWF4WGxvbkNkRUJxMlNsRXZ1d1lOQTcwTFAxSWVZMWJUTVFuVWNpeVpJNF9pbHJNREp2c0ZRYjFoN3E0YW1ma1lVcEFHdW4ybWN5Yi1QT3U5S09Cb3FDMnVuUHlxUXVpN21ocUktS1EyWUZKdC1fdw?oc=5",
-   "fuente": "Ambito",
-   "hora": "13:27"
   }
  ],
  "temas": {
@@ -84,10 +84,10 @@
    "nombre": "Tecnología e IA",
    "noticias": [
     {
-     "titulo": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd05ocnBsTmFXdTMtc1RDRHZ6N3dJYWRjMFY3ZkxIUzVlNUpOb0d1RzJ5bXhMUm5oQWQ2Vmx0UVhvTXlSUGRtU0hHa2lEXzNaQlptN1JUQUo4aWhIRTRDcVpsTlBoRmZLbkpqY0MyWEdqS1RsdFRrS1I3UTI1RERCZW4wTVVyaS16SXNWWXNJdjl4Rk5aSnM5Q2s0RVVBZ25JT0xfVXBhNGx5cFoxU0FFeFFBUFBCTlJKN09nY2lDSEhyWC03aEtkMtIB3AFBVV95cUxNdWFLRGpLM05aME50M2tDdmk2azFQczFheHFZNF80bFhlekRjYW9GM01pbS1jcU44N3dzalg0ei0xQzc2dVdpSHgyeTRpTkp2YjRPVzVXQThhY1FTRDJfTFBDRWhmTDZIMkVmNGxueGE2Q0lmZ0pOdTNIY2tvbGNWUEFPWm1LRWhTMkVaREx6YjZWSW5mbThBaTgtRzRSRnFTaUprZWpYQ2xoRWNzLXhPa2w3a25ZZERUSDR4TG9BTGg5eDhiMWtQVDF5TGE4TzVlOWYzTWZnbFEzcG1O?oc=5",
+     "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT1lLczl3MEdJY3E4TThLSVdUWUlqTXNwaExucmg5Y05OblNNbHJUSmRPZEExNDRBVHBKSTQ3VmN1Q1ZCZFQwejhqa01lSDJoNzE5am1URHV1ZGpjM2Z5MDNXQ1RxTk1KeFVVVmdfSGhyWHY4cG5DRU52c0hOSkJTZHlQVXBreHNpNDh0dk1vbFJ6T29Pck9RdHZlWExDNm5DSGRsb1djbC16Si1sZlpWamNnNXNBUThyRGZhMWZwV1BTTXcxTmgtR054Snpja2JaZE16SEdIT3BRYlJ5dnpTbFp2dVBkTVXSAfsBQVVfeXFMTXh3Z3F6WVMxakd1NGZUbjE2V0FGZVlTdGZGNmwzNGNPdlVGT2lXeV9XLU1HUGVQUGZGdWdOY3hWUzFFTDctbkVNb25aVHFkWU9NY1Nsb0dKOFRFWmZ1T0xYSWNTZFVZUjJWd09tXzM3U05WTFNXSE5HLXFQUmg2eHVIR1V4UEJlNGVQcHdINHFfM05Ncm5QYUpRTEIzdThtT2RuLWVVTE52OC1nQkplMGhkUjJsbU9aZVB2WVNHT3pycEZHWjRjUlpBVzlXeHl5VTVSeUxEczFkaDVqQVdCMlVaNnk5UWRRNVYxbk1halprS0E3QU12THRYenc?oc=5",
      "fuente": "EL PAÍS",
-     "hora": "22:30"
+     "hora": "19:38"
     },
     {
      "titulo": "La IA avanzó a toda marcha en 2026, pese a advertencias catastróficas y oposición a centros de datos",
@@ -174,7 +174,13 @@
      "titulo": "Gobierno de México insiste a partidos políticos revisar perfiles de precandidatos para evitar narcopolíticos",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRWtZYVU3M0hUdDJDNWppRkU0a3V3LVFMcGwtNWIybGVyaE5ORlpPbzBKZDFPT1hUbHo5WkljRmt6UEVTTE1CQmdRSjVrZmVsS2NsTmtFazVNWWN4Y0xrYkthWFhXV2pQVldkRG9BS2E0RUZKMk55SHB0ZTlTX25HWHN5LXlRM0RVNS0wNXdKeFEzTUU2aUYzc1VIMEE3cHprX3FjcGtZdzJha0x3N3RpS1c2U3RMLVc0Z0xlVmVmb1hqdmlJdmtZd1NQQXc4N21INklsZEVxUzHSAfMBQVVfeXFMTlJPTlV1T1NQcUk5d2ZaSm1NRll6SXdBc0ZwSGtMdEJCQnM0RzdqWkhobzVJeWllOXlJTDhPaUVmeG5LV2dUWGZSXzZQVXZkOXJYWGs5em9IQXh2M1dEUlUydjNxVFlWNEk4a3VSNVlMV2xmZ2ctVmQwYUlpY3BSazFfbmFQQjJIemRzaXJCMjFqR1lUVmRWam5VRkJuQkdrak9mTmZjYWxLQmNKVVUxMVBrbkdvdElsLWQwVkFtM3MtM0NkN0JQWk55UVpfaVNsTDB0TzlwemM0Z3V6bGNyeVJsblBQNFI0emVJeHN6eW9YOHFr?oc=5",
      "fuente": "Infobae",
-     "hora": "10:03"
+     "hora": "17:28"
+    },
+    {
+     "titulo": "México consideraría ofrecer refugio a funcionarios cubanos, revela Reuters",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjFUcTBfcDc4ejRtU3lFUlo3c3VVSjY1UWZKN205cEotRG5vU2xJd19wc2pmdUVLR3JranFNM2s2WkJ1WXZQLVZtS2NlVDFLa014NHNuZ0dIUVlaX0ZuMFBXYmhjdDduXzZYdTJ4N3ppNDJTQnpERE8yMlN4bkV1Ykx6SzMwTGxaTjRWVHlzUE5NeUNIeklFaGVUd3U?oc=5",
+     "fuente": "Forbes México",
+     "hora": "16:14"
     },
     {
      "titulo": "Ataque de Trump a Cuba pone a prueba la relación de México con Estados Unidos",
@@ -187,12 +193,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMXdvNkRIMHNNLV9IbnpYSkxRQzJvYmptdXBsVkFtbURzV3V0WnZuekFaR1k3czhQT0hpN3NyeTBtS0d0ejhwNUFCZS1SQUdna0dIbENRazBzMnU5TjJ5dnJlejdtZ0YtS254dGdJbDExelVxeDdUc2VmYjl3ZHUzTFVXeDhtbEU?oc=5",
      "fuente": "Grupo Animal",
      "hora": "11:23"
-    },
-    {
-     "titulo": "Gobierno de México, Brasil y Canadá condenan ataques de Estados Unidos y defienden soberanía de Cuba",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZWY1WnFOSHZZd3pIS3M0WVEzckhxTzJPNzlCZjhZQWZjeVctY3NmeFlpN2RLQm15RWtoYlZDUTdGTHI5RmNNTU9iN280ZXNxZFVPdlM5N3FwSGhBZ3Y3ZlplQTJBcTU5Y29wZ2lJcGFPbEpaUUlLaU9uWU01Uml3S19tOG8yU0VpLWlWZEF2bUw3VF9za1RUQk5YV0JzNEsyb3hkYS00NUhtTW91dFBBZk1FYU1BbUZSbFJSV19jdjRrVVhOalJFV3pSbXoxX2l2SFZWblBIclppT0JqTW1UVURPU1NYS29xOURNejRDUXHSAfYBQVVfeXFMT3VrREs5OHhPb1hlR19rRlg0dkxyZTY2cTNsdUxlT2Rad1lGLUYwbG9NNzhVZkxpZVA1YnVpRlN0RlQzNmtzd0VwVEVjelltYk9lNEVJSW1TTEZ3b2s2RGt5ZEFlb01fcmxqazRtT2EyTEdYZGRvbXhaZy1GbFBUeThjeGVfZ3BleV9iX0pUNFJPSnctaEFId1kxUGdDVmNEc055c3pCUkk0RWZiZFhfYk95azNORFBlUTJRT2c2ZlhxZ1FWRGttRTFOb2NxZnpOSUp4cDlocUdXaVBlVVJmZzRCMnByeEt6V3lMaG9adDJaeWxIZWh3?oc=5",
-     "fuente": "Radio Fórmula",
-     "hora": "19:46"
     }
    ]
   },
@@ -322,22 +322,22 @@
      "hora": "08:12"
     },
     {
-     "titulo": "Inadmisible, “regresar a un mundo de imperios”: Brugada en rechazo a agresión de EU a Cuba",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM1NPdTBXRVpTLWNkYWZhVzNGcHFhc0hyZGp2Q0d3bmNMQXdKNDRMUGxPMFVDYnozUE9aQjkzS2NhTVRpSk1NaW5Lb056S0J6S0hCV1B4SU5NQXdnODl0N1ZaNThGQ1FUeFRXWk9TV0RjamEwdEFkUWZZOFpCMWJfRzQ2OEl1TmZvOURjN1Fkd09FTmVQWTktdjBsMmZjSGJGSDRPeExMYkNBZlRJTmZIdlI2Skh3X3JKeVBhM05MUDN4cWY2dmNZLU54ZHlwMkt5dDI5c0dMZw?oc=5",
+     "titulo": "Lo que Cuba nos dice del mundo de hoy",
+     "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02cXpTaVNWRVdLcUI2WjhVRXItMlVFRnR1cjZmSUZ0X3QxdkNCWjFkRHFvMTBrOV81OXEtdzR0Mmt5cmxfVlNKakMwSGs3TU9abHNWdF91dE1NWHhucUd4dWQ1NmRYZnNrdi1Ecmsyaw?oc=5",
+     "fuente": "Agenda Pública",
+     "hora": "17:09"
+    },
+    {
+     "titulo": "“El mundo no necesita otra guerra”: Guterres asegura que ataque de EU a Cuba viola el derecho internacional",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWlFzQ281SEtSbEZvWEdDaWc3eGRrTUFHUW43VHNMX0J4UDV4MlNfOGNQZTEzVlBFRE9uT0tEWWpTeC1qZDJrOEJGbnhLbUt2bGU5TDQyMHhET1hxOVRSWHdVaFU0bUlieWZkZnJfanpubHZycXRib1ItYnN0YzlKUkJoM3BTLXFSRkpsN1A0bDBfaVRialk4enBIOW01SHlhUkFpSzhaSmdLWGtGT285NF9faEJsd1lUZDdvekZFZWx3RkNoWUFqZmQzT3ZZTURKQ2VCcHJwd0V4bjBDMEVTRWlIY2VqbktTY0E?oc=5",
      "fuente": "La Jornada",
-     "hora": "13:40"
+     "hora": "09:33"
     },
     {
      "titulo": "Críticas internacionales a los ataques de EEUU a Cuba y llamamiento a la desescalada",
      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNXJISV9BQ1d4eHo2NmlNaHRNcWVyM0RBZmdyQXhhYzNZRFg2dnlubEFkM0trcFdWbGVXaUZYVUJDSE9EOGpUWXliR3ktLWRFV3UzNkpGN0FLdUZwV1NNeWxib0dma1ZtclY4RWpKLXNYVUVmRGtrM2F2VXRhbmxGWldKONIBgwFBVV95cUxNQUZMcmE5R1VZekZkZ0o0WGwwSjZGeW81VGVidWd0WExnMTVOR2t2MTVjZGwxSTRzTHdSekhqSm53NFpZR2NKbUVnM2lUZXR0WElrRXF6Y2l1cFBwVWZSazNqT3BEOUZoQXQ1N2FPUjBjcENtSkt5dkM5T2duZHJvMEJYcw?oc=5",
      "fuente": "El Mundo",
      "hora": "10:43"
-    },
-    {
-     "titulo": "Manifestantes alrededor del mundo protestan por el ataque de EE.UU. a Cuba",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR3RqVUppbnY1TG9mWFEyeTB3TFdSZk8zNnp2U3prS1psRVVlZUtpUUtpNGVFenpkaV9tTG9JbFVSMUZ1SzlWc2xCUkVGV3Q4VWVpcWVqZGZJZ2E0czZub3NNelpiRTNqcHlJclU0N2c3VHJEby1mMzQ0SlpPbzNkV0llYndmX3dvSXh4U1VfR3RvRmkwcmFOS2t5SVNFR2E5SktFeXppWTBHT3ppUkVHd1pvTDJKMkFpX3JBTjdnN1hlTGFIUU5QN3NKVmZSdjJwODdmbkhIZXFqdm8td0YwTw?oc=5",
-     "fuente": "Telemundo",
-     "hora": "07:07"
     }
    ]
   },
@@ -351,22 +351,22 @@
      "hora": "15:59"
     },
     {
-     "titulo": "De la avalancha en el Himalaya al fuego en España y el calor extremo global: el cambio climático marca 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ291OExiSnNfaWpzeWxUXzlGQVFiZWplVHA1OVdIYTU0SjVTSFN3a2Y4VU9PWW9YY280WFpQd2xONlB6cUJJamRZYndSdW8zTHdWMjZvSDR0Sm00MmkyRTVOQnQzSHFpYk0xX0luSkRueW9wRzMwdUJjNHVEREtjY1JYM1dEYWNmS25UYjJvczVDTDdPZTY4OGlla290VmFxcDk3U1RDdHBsbVlsYTdOVTFmdk1GSVJLT0tzeUgyM3ZOaVFEVnR3dlZSNFNxNUxTRGt0bWZOMGtwSTd2OU1maExlZ2FVT2JMd3MxOEdQM0VHUnROSm5v0gGLAkFVX3lxTFBGTk1OdlN4SlBVeFVoYjNFUnZxT0l1LUE0VmJyY25ZZllHSC1oM0JES3ZNeElxRTNLTEF2aGpObmdvOWZabTBITHJpTlZqSlcyVkxNTE1BYnY3N2xHbngxZFp2VDI2QzRTcjQ1eEQ5TGtnTHhpc1AtSGI5NE9UOVdEVkpzVFdQMzJWNVVodVJ4bm1NMUVvYUQ2ZUhKd1FjLWtXd3RzTlpwZHBYVFloRGpLMGV2RnY5VEszUjdTQmxBR3A3QzZPOFNxMlpOMHZidEl2NV9lSDhsaGZnU3BwRXN1S1lhcGpPZzZGZGZuc3JzQkExNHRERFptV1JOVmhwalVra1hSQXlNX041NA?oc=5",
+     "titulo": "Lo bueno, lo malo y lo feo del curso ambiental en México",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTlUZ2hRRFNaaXlvaFpmWFBZWE83RDE3THZfbUNZaGpuOHFEc2NaZ09ueEZ1emtITHp1NEY1OVFuRWc3Y0djMmtjaWpXMFc2bldJemprYWduTEYzWkJMUnlHWVRYU0xkNllWZGZRckR4cGI4Ynl2WVpIX2lTTUlBNXNkY1N2YXQwdjdsS1E4bGtGTFUtUTlWd20yQmluQdIBsgFBVV95cUxOQ3E3SVlnSHFnNy1mUEpYV2ZzRHlSckxWSk5oaGlRb3htVUw1QV9RQzVjeVhnWkpmSnpEY2hvc0VCUHc1WERsc1AtaWtDZkpOWWIyTUQwNE5tV2t4VkhZdlFBR1dvdzFBUlhSc29DdVM5a2xta3RFclVvNU1PMHRjMkJMaW1ubzUwMWtUU3lvbV9Kc1BkTkhpcVFTWm5OS1dIb3Nsb3E1U3J5Ym5uR0NQaXpn?oc=5",
      "fuente": "EL PAÍS",
-     "hora": "23:01"
+     "hora": "02:14"
     },
     {
-     "titulo": "Académico del CUTlajomulco contribuirá a evaluar la política climática de México",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNempjODMzR3RlcTgwNkwyNmpLQjZ0NGhsajFteU92Z3AxU3dNTzFvdE15TS03T3J4OXFHbzRkVDFWT05ZdjNfSjhldk1LYU5IQWxRWl82WW8tSEtaZndHYUhtb2lQR1RveTl2M3hkY2s2aW40VERac2FQWWdISlBNcmFDdmx6dy1ObWhjZDFyTU1jaG9TVzkzd2tmZXBnNVlqNVpXZ3R2ZlQ5cUU?oc=5",
-     "fuente": "Gaceta UDG",
-     "hora": "06:45"
+     "titulo": "Planetario de Celaya ofrecerá proyecciones sobre cambio climático del 28 al 30 de diciembre - El Sol del Bajío",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRV9EMnppcjY0VFpOVXNIZDJ3Nm4xdDNtbXJIaGhjSUJwZDZIQlpFME9tRmpnRXRpT1R1NzB3Y18wSzZKYzZFRjl6MWd6ck9QNG9UdDV6N1k0MjBkdHlaQklMZkFLWVV3VnF1RFJIYnptaml1YXlrWEpOckZrYXBJeVFOclFHcExGbmxkaDNKenNSSldHTDdpMmZoOUR0bGNsSFltNHRtNVB2RFJsX1hxVmFEXzRMRGRFaWZhZ0x1aXMwUnI2eEFmOU1YSFRtbzBTUk1vUGVR?oc=5",
+     "fuente": "El Sol de México",
+     "hora": "12:39"
     },
     {
-     "titulo": "Reporte de Acción Nacional de Cambio Climático: ministerio de Medio Ambiente da cuenta pública",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNDZLczJhMWdTblFjX0wwMHZhWGRYd19WZHJwZVMtdnVONk5sbUJTV0ZCdUxxYjNEbTNWRVdxbC0yTjI1bjNIYTdWYUVWNjZPUldHeEVEX1RYd3kwVjNWdFZPUXkyMkhvRFVmYjdBTmpqbHJJLTR6SWdqMEFRSlZOYk1mRFdnUUIzaU5FTTZoNVBhSzBuY25sU0NKM1Y2Nnl3Sl85REVwN0s3Y1h1OUZkVXpSa3dpUktNMFdzMFFn?oc=5",
-     "fuente": "Senado República de Chile",
-     "hora": "05:45"
+     "titulo": "Secretaría de Medio Ambiente y Desarrollo Sustentable",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSUh3aUpueXplaVFpZnJrRDNZQTlKczV1anptYm9NYTNMaFcwRG5yV19hQy1WMkZKaHMzRUdZRDREbnN0S3dUeW5CTW9qMjVvOHdQemtJRG02SDRETDVGUVNkTkNFYkRPME5UUWY1UzVpQlpEekpZcUNIVDV6MGgyMkNtbw?oc=5",
+     "fuente": "Gobierno de Baja California",
+     "hora": "02:00"
     }
    ]
   },
@@ -374,28 +374,28 @@
    "nombre": "Deportes",
    "noticias": [
     {
+     "titulo": "¿Y el progreso? México se queda sin jugadores en la Premier League",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOWo2T01oUWk2UDFzX2dOOUxjNlJpaFMzNGN3anp0Y2wxUDNQSTBURTZzYTZndG42RzVaajJib2RqUXYyZVJmX0c4a1Fuc2dWX2hYM2FudmVRbFowNUVsTlRia01DODJBVm1uOG9TWUpNYnRNQ1VSRDJybkZhU3p1SDFmdVpCbFNuQlpQWHRWaU9rcUxlOGE5cXg4bzFIYWI3WkYwell5UElqcndMYVJNNlVJSnFkdWIyOVh0bg?oc=5",
+     "fuente": "www.xeudeportes.mx",
+     "hora": "16:27"
+    },
+    {
      "titulo": "De Europa a la Liga MX: Julián Araujo y los mexicanos que no lograron consolidarse en el futbol europeo",
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZEtaZ09valdZdldCV3AzemVLQ25nU3k0ZDhsSFcweGw2cmZzXzBsZ1haVkdnZldJMWI5aEFubUUzeVMwT0lTeUNmMGl6aVpQUUZrcE1XbXhMdzRrWTJhUW4ydFRicWgyVEwwd052UEMzSUc2WVJiNFRCZ2NlaENIeG4ya1laVW1maTJXZXc1emdFdGg5VWVMS1AyVkRrcEhtSnZNTTlBaFdkQTJWY2ZqR05UN3hQa0p6U1JnVkhnOVJ5MnQxRGRxdkMtRVl1bFduaDRFS3oxZ1Z2OVZuVWJjY0RHb1BXWHB6THfSAYQCQVVfeXFMTkZhSWNyUDl6Y0dHZEFhWjRHQzdaaDlWRHB0cFh3X0J1VjlPNDJ1V3NFaDdVRGgxcUlKTU1oak96RDRzQUM1R1ZzTHl0bW4yWGFrZkNhQ1l5NkN6eXVPZENqcnZCMFREQi1wTVZhV2ZoUkdUUjBfSWJ1eGN2ZW9IQXpGU1VFSTRNSTJFVm5jWTNCOHZJZmViRkRDRTRFOHFPbzFSV2phQVp1R2RkcVBqaW9EaVlLWnVHQjBtb2RQV1ZZR2FYa2hadTVqVFh5Xzh3RnNwQmtEcVJqMTJlY3p4TG12eG1ZS1oxWmZDMFVNX3A5NGt1b0F5WW1rVEdOQ0dKMUJTVGI?oc=5",
      "fuente": "Infobae",
      "hora": "13:20"
     },
     {
-     "titulo": "¿Y el progreso? México se queda sin jugadores en la Premier League",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOWo2T01oUWk2UDFzX2dOOUxjNlJpaFMzNGN3anp0Y2wxUDNQSTBURTZzYTZndG42RzVaajJib2RqUXYyZVJmX0c4a1Fuc2dWX2hYM2FudmVRbFowNUVsTlRia01DODJBVm1uOG9TWUpNYnRNQ1VSRDJybkZhU3p1SDFmdVpCbFNuQlpQWHRWaU9rcUxlOGE5cXg4bzFIYWI3WkYwell5UElqcndMYVJNNlVJSnFkdWIyOVh0bg?oc=5",
-     "fuente": "www.xeudeportes.mx",
-     "hora": "10:41"
+     "titulo": "Cruz Azul: estos son los últimos 3 tricampeones del futbol mexicano",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHBLS211alhKdGlfZ21Xd25aUnExbVVFZ0V2dTBVZVpwcWZXZ3RTeFMyRlEwRHVKU3BnZlBXYzNZQm5kMmhwVUduY3phU21JWlZRTl85YzBIemw2aUsyd2ZmclhzakNIOUdyVnh1dlAtVy1UUGhmbmc1cXVraWxmWklLVzZsVU9XWUpqWDl1RVphNUpYQXE1aTRwZEFzQWRyT3hFa1I2RklhWXVQOUdJbHV5ZzN1UQ?oc=5",
+     "fuente": "TV Azteca",
+     "hora": "18:39"
     },
     {
-     "titulo": "Atlético de Madrid manda a una de sus joyas a la Liga MX; busca que sume experiencia",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWxZNUV0VXUzTWgyUWlkNWViS3MzenpSRks2OS1JTnFBWllrMk5jOFpkaVQ5anE3aGNwWG5RVHJKSDJEcEVBc1JCT1Q0UzBUZFRBOUhQT1R0NnNKTlZLd3dKbDA5N0ZBeDBOX0dRS3JUUWJ0aUMydWZ1Y3BXX21CR3VOejVqdl8waWFVRkxVRDJXczFRdlpRSzJZWFY0Z1NXZm11YkhubFBVa19OS1RZbDVpQWRQU0NPeGU0TFMweTNHd9IB1gFBVV95cUxNeEF2cVdwSU5lM0M0VjZqOEZNekZOb1ByNklVZmJqRVNfV00zaUJjNUt2ekFYYWFnb3I0UDZnMlZUNkFyejktZEdyTXdyRTVXUlRTcnF5eVhkM1Nzbk83bDg5TXJrYnd5dmxHbnF2RjRmNFhUSU9xZHNlUmp1RDE1eWktODJkUkxQbksyOVFPTF9WMFJyWERFdjhZNkJKeVoyeFRCSUV4djZ2Wm5YUzY0elptWXFBWWxaQmpjNC1UcDhmOGk1UTE5UkRmVWtHVnd2M00yeDlB?oc=5",
-     "fuente": "El Universal",
-     "hora": "15:05"
-    },
-    {
-     "titulo": "“Como si fuera a un partido o una concentración”: Bianca Sierra revela cómo vive su cambio del futbol al Hyrox",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2dYdVZNVGFIUHhBSV8zSTJ6WHRlblVjV2JqUTRZUS1KT0FhX3haNzFUQzV4WEd6UE5nenNHdUo5czFqZ3FDMmYxSWlkd1dkRDR2T0xJTlJfQTUzcFk1NDhPQlVEN2JnSGN3Zl9raHNsNFVtYXRDNFFJdzFOdjc5Z1YydldNTGtIQ3c3NzJtZWdTMWxBWEJvQmtFMnFqQlZwTXhSYXBHRmgtcElnMWRYNEJrdw?oc=5",
-     "fuente": "El Sol de México",
-     "hora": "06:06"
+     "titulo": "Gilberto Mora: La joya dejaría a Xolos para jugar en Europa en 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5Y0tyRGpwdFMzSDJENEFHS3ZYdnJ0bHdnUkRRTE5BWGYwZ1R6dkJTcE1uSmd0R3hkeWVUdjhCZG1SZWNmb1poNXFJTWM0TDZtZTVPdU1pbVVYbGVjQzdIZEpVQnFYaTdJaTNmN05kVHgxQUtDNTZQakZQTQ?oc=5",
+     "fuente": "Grupo Animal",
+     "hora": "17:52"
     }
    ]
   },
@@ -409,12 +409,6 @@
      "hora": "14:03"
     },
     {
-     "titulo": "La Fuerteventura Game Party congrega a los amantes del gaming y abre un escaparate a la industria del videojuego",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObmNTaG5nN0Q1RzljbXVNaFpUQjVETWdhMXl4OGJXT2E5QUJxNHV5ekJKZkdTVk4tMlF2U3FXWTByamNzY0duZFRRN2NwcmxVZEM0MVFVRG01c3ctMzFXcUZUc0h2MUFna1F5THNJalQ2ZWZKOGRMWUNtazVPVTQ2NmNBcTdvNzNjT0J5dmk4WDhmY3ZSNXoyeGFvNlc0MFFGLWdGUTFoQVk1MXEzWEx4TjBaeUdDQW1HMEstM3VYakpSMjlLTnBJQXlyNS1ZMzJuMklUNlRQSFdzR0I5VHEtYk9Bd0taZ08wVENNQkFUbHDSAfYBQVVfeXFMTXJOdVJsLVYtWWlkZE1LVWtXUTcwRU9SMEpKRU1FendMNFR5YXc5QjhQcWh5eVNEbVEzaVZRZVN3R3BUbmtNZmJBVjh3NGxBb3hGbTJWcnNoYU9KNEpOR19GSW01dW5iTVplSGt3aGZLdmlnVkFIcGtpOUs0Vlo5SVY0bXZTdERrbVB0TGhvME5kR1JBQmY0cVA1T2V5QU8zRUxIaTdiNE5ubUR0dUFpdWRzTXFOM240c0s4NjlucS0yRC15QWEzd1dmelg2OHZWTmFiQmIzbEgyNzM2cGJwWTlBdVdfZDZJbjFDXzRfQTNLMTF3TDBn?oc=5",
-     "fuente": "la voz de fuerteventura",
-     "hora": "05:54"
-    },
-    {
      "titulo": "\"Valve ha frenado la industria durante años\". El CEO de Epic Games sigue sumando quejas contra los dueños de Steam",
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2V0Ym1tYUdCNUFSRFFBZ21rdWppMkVzSFBJWTFYbHctODNscFRFZXdGVnJoWXVCMURVY1RwSGlieTVqYUUyMC1TRUhzZWJEWE16TTF0NDdsTzBpazlDZFoxS1JSa3dwUVpjYUN1LXZlN0pkTDhuQmZLdlFPTnFScmo5ekdIcThQMFFsdHFoUWl1ZHQtQ0w5ZkdtanM0VDZmbHUtT2p3ZzVOS3hGUktRRjUtZ0F4M1VjN25iclN3S0twSXfSAcgBQVVfeXFMTk9Ea0doUS1DOEFybHlYcWdWUkVoY1FuTENBSXRvOVhtWFdZS28xWE01eU1tV2pqeDZxZmtubEZNcktRVFFLT196X21NcHpjQTdWZlNEZUdRdmV3VzlubUVaTzlZUzN1UVdLMnFVNHdlRm45UjZVZU8zRTFlQ09IX2FKRFJHRU1tSkxKYkhYUEVQQUhoRmRjSjlNcG0tMHpsa3BCR0pWLU1uYVpPV3NmX29TN0RVNnhXejU2QzRkT1R4SjJKLV9YNFY?oc=5",
      "fuente": "3DJuegos",
@@ -424,6 +418,12 @@
      "titulo": "La industria gamer no puede permitirse más juegos del calibre de Grand Theft Auto VI",
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUtORTUtVUJSTnMyUkIzNE9SZXhxdU8xcjhFUGxQX1g1VjgwcG05bmVTWnppdjdFQTBPSjc2aFZzR1pscjBEcnpmSFAwNHNoUjBfeDRCZzFHNDl3MHJHVWNmNDFFMGxVTURiMnEyd2lOVGVsSFRQRWlabmdZV2txSDh1Y3AwQnpsSXFiVjZseHdHLW5kdkt0SVk2cE5MY19MNm9KdHRkX054M0NtZ2FVVkRmOU9RZw?oc=5",
      "fuente": "WIRED",
+     "hora": "01:00"
+    },
+    {
+     "titulo": "Los videojuegos han muerto: esta ya no es la industria del gaming con la que crecimos",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGx2VTVnTlBQZ01IcjYxMndJNTVyLW9CRDBNLXlzb1FBUFNhdVRZT0Rxc1AwckszQjdwZlgtWkxwNGIzbHB1TmJNd3NLbktjLXdla0Z5aGdnaDFxT2dpd3ltWWZ0NE1KNVc3dnNVM00wYlo5dW52XzMwVjJpdnJfaDdGWVEzN0JWcVdhYXdKc3YyYTE3SExhdDFSRm_SAaIBQVVfeXFMTmtSY2ROSE0tSHNEMENQV2MzN1RxcjE2OVJRRGJraUtvWUxoZzhHUW5HM3Y0enYwNTV3NlpFV05CQUl4NGpySVZ1U0JhQzBBSXdxX0daYnlyOTdzamx0dmVPNVNZb2ZUQ2NfaHVLWHlLYmlzM1FpUl9EZkxES3NVNDJoc0NUQlo4dGRrOHB5VDdDTVp5TlpJelZwOFEtMXQzVnRB?oc=5",
+     "fuente": "3DJuegos México",
      "hora": "01:00"
     }
    ]
